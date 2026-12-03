@@ -1,0 +1,22 @@
+name: Build Tadabbur APK
+on:
+  push:
+  workflow_dispatch:
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - uses: actions/setup-java@v4
+        with: { distribution: temurin, java-version: 17 }
+      - run: npm ci
+      - run: npx cap sync android
+      - name: Build and lint unsigned release APK
+        working-directory: android
+        run: chmod +x gradlew && ./gradlew assembleRelease lintRelease --no-daemon
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Tadabbur-unsigned-release
+          path: android/app/build/outputs/apk/release/app-release-unsigned.apk
