@@ -15,11 +15,16 @@ const assert = require('node:assert/strict');
   page.on('response', r => { if (r.url().startsWith('http://127.0.0.1:8765/') && r.status() >= 400) missing.push(r.url()); });
   const screenshots = path.resolve('docs/screenshots');
   fs.mkdirSync(screenshots, { recursive: true });
+  const screenshot = async name => {
+    await page.evaluate(() => window.scrollTo(0, 0));
+    await page.waitForTimeout(150);
+    await page.screenshot({ path: path.join(screenshots, name + '-phone.png') });
+  };
   try {
     await page.goto('http://127.0.0.1:8765/', { waitUntil: 'networkidle' });
     await page.waitForFunction(() => !document.querySelector('#intro'));
     assert.equal(await page.title(), 'Tadabbur');
-    await page.screenshot({ path: path.join(screenshots, 'home-phone.png'), fullPage: true });
+    await screenshot('home');
     checks.push('Home loads at 393 x 852');
     for (const section of ['cover', 'prayer', 'hadith', 'duas', 'tasbih', 'names', 'calendar', 'qibla']) {
       // The dock overflow changes with available width; use the actual visible menu.
@@ -32,11 +37,11 @@ const assert = require('node:assert/strict');
       await page.waitForTimeout(600);
       assert.ok(await page.locator('#stage').innerText());
       checks.push(section + ' opens');
-      await page.screenshot({ path: path.join(screenshots, section + '-phone.png'), fullPage: true });
+      await screenshot(section);
       if (section === 'cover') {
         await page.locator('#startBtn').click();
         await page.locator('[data-k="1:1"]:visible').first().waitFor();
-        await page.screenshot({ path: path.join(screenshots, 'mushaf-phone.png'), fullPage: true });
+        await screenshot('mushaf');
         await page.locator('#nextBtn').click();
         await page.locator('[data-k="2:1"]:visible').first().waitFor();
         checks.push('Mushaf opens and turns to Al-Baqarah');
