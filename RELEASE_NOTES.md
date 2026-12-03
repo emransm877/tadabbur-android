@@ -1,43 +1,49 @@
-# Tadabbur 1.0.1 ? A Richer Qur?an Reading Experience
+# Tadabbur 1.0.2 — Precise Search & Clean Android Scrolling
 
-A refined reader with 3D page turns, paper sound, clear verse context and connected Arabic listening tools.
+Explore the bundled library with a refined phone search screen, source-matched previews and direct navigation to the passage you found.
 
-## New and refined
+## Search everything
 
-- **3D page turns on phones and larger screens**, with a soft synthesized paper rustle and an On/Off sound preference.
-- **Compact reading controls:** Next, Play/Pause and Previous icons in one row, with the page slider underneath.
-- **Continuous surah recitation:** start from your selected verse and continue to the end of that surah. Pause, resume and stop controls keep you in charge.
-- **Occasion synopses:** key passages from each recorded source report, with the complete original report directly underneath. Authenticated and classical source labels stay visible.
-- **Arabic listening and transliteration:** Listen/Stop controls for hadith and other Arabic source passages, using your Android Arabic speech voice. Written transliteration follows the supplied letters and vowel marks; existing dua/name transliterations are retained.
-- **A steady intro:** the opening animation stays in place, then returns smoothly to normal content scrolling.
-- **Clean scrolling throughout:** scrollbar tracks are hidden while content remains swipe-scrollable.
+- A touch-friendly Close button, readable search status and swipeable category chips.
+- A clean phone interface with the desktop keyboard hints removed.
+- Search across Qur’an text and its English/Bengali translations, all ten hadith collections, abridged Tafsir Ibn Kathir, occasions of revelation, duas and the 99 Names.
+- English, Arabic and Bengali matching, including supplied dua chapter titles and transliterations.
+- Verse, page, Juz and hadith references: try `2:255`, `page 42`, `Juz 3`, `Bukhari 1` or `Tirmidhi 3604.02`. Arabic and Bengali digits are supported too.
+- Matching-language previews with highlighted source text and accurate per-category counts.
+- **Show more** controls to browse beyond the first forty results.
+- Exact destinations for verses, decimal hadith references, individual duas and individual names.
+- Occasion results expand the selected full report and reveal the matching passage. Tafsir results open the searched offline edition and reveal matching paragraphs.
+- Responsive query changes, clear empty results and a Retry control for interrupted content loading.
 
-## The complete Tadabbur library
+All search requests read the packaged local library. Filters select which source categories are searched, and all entered words are matched against the relevant source fields.
 
-- 604 Mushaf pages, 114 surahs and 6,236 verses.
-- Bundled English and Bengali Qur?an translations.
-- Occasions of revelation, verse-linked Bukhari citations and abridged Tafsir Ibn Kathir.
-- 36,108 narrations across 10 hadith collections.
-- Prayer times and local reminders, Qibla tools, Hijri calendar, duas, tasbih and the 99 Names.
-- Search, themes, text-size preferences and reciter selection.
+## Android scrolling
 
-Core reading content is bundled offline. Connect to the internet for recorded recitation, extra editions and online explanations. Enable an Arabic voice in Android?s text-to-speech settings for Arabic source reading. Prayer notifications use a seven-day schedule refreshed when the app opens or prayer settings change.
+Android WebView’s vertical and horizontal scrollbar indicators and overscroll effects are disabled. The intro stays still while opening, and the reader retains normal swipe scrolling for its content.
 
-## Install
+## Your complete Tadabbur experience
 
-Download **Tadabbur-1.0.1.apk** and open it on your Android phone. It uses the same signing identity as 1.0.0 for a compatible in-place update.
+- 604 Mushaf pages, 114 surahs and 6,236 Qur’an verses.
+- 3D page turns with paper sound, compact icon controls and a page slider.
+- Recorded recitation through the end of the selected surah, with Pause, Resume and Stop.
+- Source-excerpt occasion synopses with complete original reports underneath.
+- 36,108 narrations across ten hadith collections, with Arabic listening controls and written transliteration.
+- Prayer times, local reminders, Qibla, Hijri calendar, duas, tasbih and the 99 Names.
 
-Package: `app.tadabbur.mushaf`. Android version: `1.0.1`; version code: `2`. Minimum SDK: 22 (Android 5.1).
-
-Release assets include the signed APK, buildable source archive, SHA-256 checksums, these notes and phone-sized Chrome screenshots of the bundled interface.
+Enable an Arabic speech voice in Android settings for non-Qur’an Arabic narration. Written transliteration follows the supplied letters and vowel marks. Connect to the internet for recorded recitation and additional online editions and explanations.
 
 ## Verification
 
-- Android release compilation, lint, alignment and signature checks passed.
-- Intro scrolling, touch/wheel restoration and hidden scrollbar checks passed.
-- 3D turns, next/previous navigation and paper-sound/mute checks passed at phone and desktop widths, including the reduced-motion path.
-- All 748 occasion report synopses retain exact source passages; complete report text is preserved.
-- Controlled media/native-bridge integration checks passed for surah endpoints, pause/resume/stop, full Arabic reading payloads, transliteration controls and concurrent speech requests.
-- Phone navigation, search and responsive layout checks passed.
+- Independent search counts checked against 201 bundled content files.
+- All six search filters, Arabic/Bengali previews, script-digit references and decimal narration identifiers verified.
+- Exact item navigation, cold Juz-boundary destinations, searched tafsir edition and expanded matching passages verified.
+- Query cancellation, Show More, empty states and successful retry after a simulated content-loading interruption verified.
+- Phone layouts, browser regression checks, Android release compilation, lint, APK alignment and signing verified.
 
-Third-party materials keep their original attribution and applicable rights. See the repository for the full feature guide, screenshots and build instructions.
+## Install
+
+Download **Tadabbur-1.0.2.apk** and open it on your Android phone. The signing identity is shared with versions 1.0.0 and 1.0.1 for a compatible in-place update.
+
+Package: `app.tadabbur.mushaf`. Version: `1.0.2`; version code: `3`. Minimum SDK: 22 (Android 5.1).
+
+Release assets include the signed APK, buildable source archive, SHA-256 checksums, release notes and phone-sized Chrome screenshots of the bundled design. Third-party content retains its source attribution and applicable rights.

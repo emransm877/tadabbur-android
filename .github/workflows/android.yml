@@ -12,6 +12,8 @@ jobs:
       - uses: actions/setup-java@v4
         with: { distribution: temurin, java-version: 17 }
       - run: npm ci
+      - name: Verify search against bundled sources
+        run: node scripts/search-core.cjs
       - run: npx cap sync android
       - name: Build and lint unsigned release APK
         working-directory: android

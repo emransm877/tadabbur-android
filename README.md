@@ -6,7 +6,7 @@ A Qur’an reading and reflection app with a 604-page Mushaf, English and Bengal
 
 ## Install
 
-1. Open the latest release and download **Tadabbur-1.0.1.apk** from **Assets**.
+1. Open the latest release and download **Tadabbur-1.0.2.apk** from **Assets**.
 2. Open it on your Android phone. Allow installation from your browser or file manager if Android asks.
 3. Launch **Tadabbur**. Choose a city for local prayer calculations and Qibla direction. Grant optional location and notification permissions when using those features.
 
@@ -45,13 +45,25 @@ The bundled interface rendered in Chrome at a 393 × 852 phone viewport.
 | --- | --- | --- |
 | ![Occasions](docs/screenshots/occasions-phone.png) | ![Arabic guide](docs/screenshots/arabic-guide-phone.png) | ![Hadith Arabic](docs/screenshots/hadith-arabic-phone.png) |
 
+## Search the bundled library
+
+Search Arabic, English and Bengali words across the Qur’an and its core translations, all ten hadith collections, abridged Tafsir Ibn Kathir, occasion reports, duas and the 99 Names. Dua search also includes supplied chapter titles and transliterations. All entered words are matched against the selected source fields, with Arabic vowel-mark normalization and Arabic/Bengali digit support.
+
+Use references such as `2:255`, `page 42`, `Juz 3`, `Bukhari 1` or `Tirmidhi 3604.02`. Category chips scope the results. Each group shows its full match count and offers **Show more** to browse beyond the first forty results. Previews show the matching source language, and selecting a result opens the specific verse, narration, report, dua or name. Occasion reports expand to their matched passage; tafsir matches reveal the relevant paragraph in the searched offline edition.
+
+The phone search screen has a Close button, scrollable category chips and a clear result status. Search reads packaged local content, with a Retry control for a content-loading interruption.
+
+| Search | Arabic hadith matches |
+| --- | --- |
+| ![Search](docs/screenshots/search-phone.png) | ![Arabic search](docs/screenshots/search-arabic-phone.png) |
+
 ## Offline and online
 
 Qur’an text, the two core translations, local tafsir, occasions, hadith library, duas, names, fonts and the interface are packaged in the APK. Reading them does not depend on a remote website. Prayer calculations use the selected location locally.
 
 Connect to the internet to stream EveryAyah recitations through the end of the selected surah and explore extra translations, tafsir, Bengali hadith translations and HadeethEnc explanations. Pause, resume or stop from the player.
 
-For hadith and other Arabic source passages, enable an Arabic voice in Android?s text-to-speech settings, then tap **Listen to Arabic**. The written transliteration guide follows the supplied Arabic letters and vowel marks. Duas and names retain their supplied transliterations. Qur?an verse popups also offer a letter-based guide alongside recorded recitation.
+For hadith and other Arabic source passages, enable an Arabic voice in Android?s text-to-speech settings, then tap **Listen to Arabic**. The written transliteration guide follows the supplied Arabic letters and vowel marks. Duas and names retain their supplied transliterations. Qur’an verse popups also offer a letter-based guide alongside recorded recitation.
 
 Enable local prayer notifications for a rolling seven-day schedule, refreshed when the app opens or relevant settings change. Qibla tools combine your selected location with supported device compass sensors.
 

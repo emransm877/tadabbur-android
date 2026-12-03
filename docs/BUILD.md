@@ -35,6 +35,8 @@ node scripts/intro-scroll.cjs
 node scripts/page-turn.cjs
 node scripts/reading-features.cjs
 node scripts/arabic-race.cjs
+node scripts/search-core.cjs
+node scripts/search-ui.cjs
 ```
 
 The script uses installed Google Chrome; set `CHROME_PATH` for another installation path. It writes screenshots under `docs/screenshots/`. Playwright Core is a development dependency and is not bundled in the APK.
@@ -46,3 +48,5 @@ The signed artifact passed compilation, Android lint, APK alignment and signatur
 The GitHub Actions workflow builds an unsigned release artifact for build validation. Published installable releases use the app’s dedicated signing identity.
 
 The reading integration check uses a controlled media element and native speech bridge stub to verify surah boundaries, pause/resume/stop, full Arabic payloads and control behavior. The independent source check validates exact excerpts against all 748 occasion reports.
+
+Search verification independently scans 201 bundled content files and compares exact result counts, then checks all six category filters, matching-language previews, script digits, decimal narration references, exact destinations, Juz-boundary loading, expanded source passages, cancellation, Show More and recovery from a simulated source-file failure. Android WebView scrollbars and overscroll are disabled in MainActivity.
