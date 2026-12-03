@@ -1,0 +1,119 @@
+{
+  "reviewDate": "2026-12-04",
+  "timezone": "Asia/Dhaka",
+  "scope": "Archived-source integrity, persistent device-cache and in-place recovery checks, deterministic API transport/outage checks and explicit fixture browser API responses only; live provider integration must run separately. Source and browser only; Android compilation, installation and app publication prohibited. Privacy-only hosting is recorded separately.",
+  "checks": [
+    {
+      "name": "source-integrity",
+      "passed": true,
+      "seconds": 2.7
+    },
+    {
+      "name": "content-cache",
+      "passed": true,
+      "seconds": 1
+    },
+    {
+      "name": "fast-content",
+      "passed": true,
+      "seconds": 5.5
+    },
+    {
+      "name": "online-content",
+      "passed": true,
+      "seconds": 1.9
+    },
+    {
+      "name": "dua-references",
+      "passed": true,
+      "seconds": 2
+    },
+    {
+      "name": "dua-reader",
+      "passed": true,
+      "seconds": 4.7
+    },
+    {
+      "name": "dua-deck",
+      "passed": true,
+      "seconds": 5
+    },
+    {
+      "name": "privacy-policy",
+      "passed": true,
+      "seconds": 1
+    },
+    {
+      "name": "reading-features",
+      "passed": true,
+      "seconds": 2.8
+    },
+    {
+      "name": "reminders",
+      "passed": true,
+      "seconds": 3.7
+    },
+    {
+      "name": "quran-pronunciation",
+      "passed": true,
+      "seconds": 6
+    },
+    {
+      "name": "pronunciation-languages",
+      "passed": true,
+      "seconds": 2.8
+    },
+    {
+      "name": "hadith-languages",
+      "passed": true,
+      "seconds": 2.1
+    },
+    {
+      "name": "mushaf-opening",
+      "passed": true,
+      "seconds": 10
+    },
+    {
+      "name": "search-core",
+      "passed": true,
+      "seconds": 4.1
+    },
+    {
+      "name": "search-ui",
+      "passed": true,
+      "seconds": 30.8
+    },
+    {
+      "name": "smoke",
+      "passed": true,
+      "seconds": 10.6
+    },
+    {
+      "name": "intro-scroll",
+      "passed": true,
+      "seconds": 3.9
+    },
+    {
+      "name": "page-turn",
+      "passed": true,
+      "seconds": 13.7
+    },
+    {
+      "name": "app-updates",
+      "passed": true,
+      "seconds": 8.9
+    },
+    {
+      "name": "design-settings",
+      "passed": true,
+      "seconds": 10.4
+    },
+    {
+      "name": "update-designs",
+      "passed": true,
+      "seconds": 19.9
+    }
+  ],
+  "externalLimits": [],
+  "resumedAfterTestAdjustment": "Dua deep-theme test reveals the selected card before checking it, matching the new single-card reader."
+}

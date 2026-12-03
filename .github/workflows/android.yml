@@ -4,17 +4,21 @@ on:
   workflow_dispatch:
 jobs:
   build:
+    # Native compilation is held until the owner explicitly enables it.
+    if: ${{ vars.TADABBUR_NATIVE_BUILDS_ENABLED == 'true' }}
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
-        with: { node-version: 20 }
+        with: { node-version: 22 }
       - uses: actions/setup-java@v4
         with: { distribution: temurin, java-version: 17 }
       - run: npm ci
-      - name: Verify search against bundled sources
+      - name: Prepare pinned test snapshots outside the app bundle
+        run: node scripts/prepare-content-fixtures.cjs --original
+      - name: Verify search against exact source snapshots
         run: node scripts/search-core.cjs
-      - run: npx cap sync android
+      - run: npm run sync
       - name: Build and lint unsigned release APK
         working-directory: android
         run: chmod +x gradlew && ./gradlew assembleRelease lintRelease --no-daemon

@@ -1,0 +1,1658 @@
+{
+  "checked": "2026-12-04",
+  "commit": "ef592ee9e807ba962cba094fec61277f2124e4b1",
+  "method": "Earlier same-task live GET of each URL returned200, JSON parsed and remote bytes equaled original local file. SHA256 values were subsequently computed from identical committed Git blobs; raw HTTP bodies were not separately persisted.",
+  "count": 206,
+  "totalBytes": 75359327,
+  "failures": 0,
+  "records": [
+    {
+      "path": "www/data/asbab.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/asbab.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 1297174,
+      "sha256": "aa644466a645e959b8a2bc8444933c088c6c26fa908b730e6d3de7decaacc984"
+    },
+    {
+      "path": "www/data/cities.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/cities.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 645782,
+      "sha256": "cf7dd7fdf5713fcc1d6f188891d5b2b16281df422abd6a309a3d85a680f09b64"
+    },
+    {
+      "path": "www/data/duas.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/duas.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 552420,
+      "sha256": "91bd2c60674785cfcfa1cd2e9b7dc6a86d43a594da012a9b8e2a1a4baace70e7"
+    },
+    {
+      "path": "www/data/hadith.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/hadith.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 512733,
+      "sha256": "c15d15912242b4ceb550f37d92e9032f6dafe08df2857273e44fe2d9d42de428"
+    },
+    {
+      "path": "www/data/hadith/abudawud/0.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/hadith/abudawud/0.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 1190127,
+      "sha256": "de2bd20dc8a26f8c163206fb3a144b0d364564d791440673a7f76393b234bf31"
+    },
+    {
+      "path": "www/data/hadith/abudawud/1.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/hadith/abudawud/1.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 1191206,
+      "sha256": "10f80b2648c800fbd43a7412b2409de71a10742c2c37a81cdbc2dd2922bef41a"
+    },
+    {
+      "path": "www/data/hadith/abudawud/2.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/hadith/abudawud/2.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 1191351,
+      "sha256": "a4ee24a1e1906bfbfa14c1b4f724cf13289092b5d53b43769bf4850ee37b739b"
+    },
+    {
+      "path": "www/data/hadith/abudawud/3.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/hadith/abudawud/3.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 1189488,
+      "sha256": "10acbcd2cb259da0c96d08765b29c2011001672c65a8c39cfc986f907e9c7fd2"
+    },
+    {
+      "path": "www/data/hadith/abudawud/4.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/hadith/abudawud/4.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 1190980,
+      "sha256": "a9fb62ef24a358185def65197c6d83a525c747bc0ecbe3d4705b5873120cfea4"
+    },
+    {
+      "path": "www/data/hadith/abudawud/5.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/hadith/abudawud/5.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 1191434,
+      "sha256": "9e845abcc94c0fee6578d1df677e9cf08d2f1c40475325ea15a7a0c099368c24"
+    },
+    {
+      "path": "www/data/hadith/abudawud/6.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/hadith/abudawud/6.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 911749,
+      "sha256": "34a0575968b7b9294ec2c403f30edecfc3a3784abea44ce9f49c9e8734c04b74"
+    },
+    {
+      "path": "www/data/hadith/bukhari/0.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/hadith/bukhari/0.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 1195988,
+      "sha256": "9929020e37b110cf2d41a0c28ca5dfd3aae7df988b8a15ba9f14363402f1e506"
+    },
+    {
+      "path": "www/data/hadith/bukhari/1.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/hadith/bukhari/1.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 1195969,
+      "sha256": "a923721762d127bed175da5da4acd7f2866ce9fc85ca2c5056c8215b643896fc"
+    },
+    {
+      "path": "www/data/hadith/bukhari/10.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/hadith/bukhari/10.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 905998,
+      "sha256": "6c8148c3c64769c1cb7e6104a3635a1a6394d5685175ddcaf6d08633b5a6936e"
+    },
+    {
+      "path": "www/data/hadith/bukhari/2.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/hadith/bukhari/2.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 1196631,
+      "sha256": "f44d6c845106f751f59811247698970e6f365bfb46e9fbc3313a7ed61d553439"
+    },
+    {
+      "path": "www/data/hadith/bukhari/3.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/hadith/bukhari/3.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 1197174,
+      "sha256": "ce44784be266824141d3c114d8c327382fcb56a46851cb83fd25238a974dd0be"
+    },
+    {
+      "path": "www/data/hadith/bukhari/4.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/hadith/bukhari/4.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 1195870,
+      "sha256": "0fb5f766bf6342abb67e28b7af4786021313b84564f2b15f4e970174ea3fd1fe"
+    },
+    {
+      "path": "www/data/hadith/bukhari/5.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/hadith/bukhari/5.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 1196345,
+      "sha256": "f3ea5b215cf7d86b3c3df9633b9d3e8d45b0dd81fccaad1c0deed147b736e575"
+    },
+    {
+      "path": "www/data/hadith/bukhari/6.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/hadith/bukhari/6.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 1181373,
+      "sha256": "3dc6d8263c3f1d6b877bf2d526ca405a977834c6747e6627d7e7d47fa9178655"
+    },
+    {
+      "path": "www/data/hadith/bukhari/7.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/hadith/bukhari/7.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 1197012,
+      "sha256": "18733efbed9fa797bf32e9ae4ad7e1ec5af1c8ba9e44cc708a595cfdc0b64317"
+    },
+    {
+      "path": "www/data/hadith/bukhari/8.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/hadith/bukhari/8.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 1196402,
+      "sha256": "c3ae12ae29c36ac6f067b53641bd01d59f29dfdabcb4a27f23dae34ad93376ad"
+    },
+    {
+      "path": "www/data/hadith/bukhari/9.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/hadith/bukhari/9.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 1196438,
+      "sha256": "be97f550eeaf011b5f3384c378612c017ffc38ae1534b93432fa8f41375f819a"
+    },
+    {
+      "path": "www/data/hadith/collections.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/hadith/collections.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 44178,
+      "sha256": "2a6a485b48303c754c06b79269520160204faaab9564d700018edca2ccf867be"
+    },
+    {
+      "path": "www/data/hadith/dehlawi/0.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/hadith/dehlawi/0.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 5780,
+      "sha256": "95989c89704c62a83d34bb345dac9e09945096d90bcbdd4e779740332cd5fb28"
+    },
+    {
+      "path": "www/data/hadith/ibnmajah/0.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/hadith/ibnmajah/0.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 1189808,
+      "sha256": "385507608b4f3fb07501865e05df208daba29dcb1924a4b3e090d4fedd486f65"
+    },
+    {
+      "path": "www/data/hadith/ibnmajah/1.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/hadith/ibnmajah/1.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 1190569,
+      "sha256": "9ffa3fec675d2b342b3daac75650579097d933e43b5e697bca003a90a5a8165b"
+    },
+    {
+      "path": "www/data/hadith/ibnmajah/2.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/hadith/ibnmajah/2.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 1189272,
+      "sha256": "34262d4f3cd69b47e19d6e4113eacb70749638859217a988fbf244eaac7b3a28"
+    },
+    {
+      "path": "www/data/hadith/ibnmajah/3.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/hadith/ibnmajah/3.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 1189633,
+      "sha256": "69a300ec72f44bdf92034d1c730c14d8337f7db383b79e842aac16aa115faa4e"
+    },
+    {
+      "path": "www/data/hadith/ibnmajah/4.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/hadith/ibnmajah/4.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 1078946,
+      "sha256": "4a2ad3bac03d25dd9f540e7bf6c6aee26c7631d77c40b9e2dd6329c6ca6d77f4"
+    },
+    {
+      "path": "www/data/hadith/malik/0.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/hadith/malik/0.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 1195624,
+      "sha256": "f3fcb162e3645d09fbcbbd4117901247f5358444aa4f0e9aca96ae74d035efb8"
+    },
+    {
+      "path": "www/data/hadith/malik/1.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/hadith/malik/1.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 1184078,
+      "sha256": "cb078a83d5a256ce69f61a5f301192862ab238fae4ae168aa33e02d69d055506"
+    },
+    {
+      "path": "www/data/hadith/malik/2.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/hadith/malik/2.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 644066,
+      "sha256": "2598a1e1518fd0a4658b1b817b82708bbcf6602a315f85e869d981af74694dc0"
+    },
+    {
+      "path": "www/data/hadith/muslim/0.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/hadith/muslim/0.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 1196716,
+      "sha256": "4d388bf7a402bc2cea9e866d66de66eb4a4fddd2376f7d3c413e2425cf660cfa"
+    },
+    {
+      "path": "www/data/hadith/muslim/1.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/hadith/muslim/1.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 1195308,
+      "sha256": "e58b30556478a39c2812125d40da64180e0952ba320f4c7043a069244ef3b291"
+    },
+    {
+      "path": "www/data/hadith/muslim/2.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/hadith/muslim/2.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 1196567,
+      "sha256": "115464a0c05fedabb9fd293360d8dc70f102d46aa523253cc909e824b6cf7e8d"
+    },
+    {
+      "path": "www/data/hadith/muslim/3.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/hadith/muslim/3.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 1195998,
+      "sha256": "aff7ef09a4f1a082dc1633ad342e5c43efffeb3f52bfab8596de3b9e55c12b13"
+    },
+    {
+      "path": "www/data/hadith/muslim/4.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/hadith/muslim/4.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 1195266,
+      "sha256": "817c92f0a5a1f9cd50ffc05f7fa7ea3d1e4c8e662f2ed92ea28086985471ab17"
+    },
+    {
+      "path": "www/data/hadith/muslim/5.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/hadith/muslim/5.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 1196910,
+      "sha256": "ac5493f57b421a207182c79976672f701300ad89fbbccb1fbda21bd35f935fe4"
+    },
+    {
+      "path": "www/data/hadith/muslim/6.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/hadith/muslim/6.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 1195495,
+      "sha256": "2306c9c6bfcf8adb9f8e4bb80e0357053c4f0ae0d24fb173c6585b2b3f92fb99"
+    },
+    {
+      "path": "www/data/hadith/muslim/7.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/hadith/muslim/7.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 1196381,
+      "sha256": "535ef51560eedac5064500964b767a3ecc755a142b2300ce31e70684c186f3fa"
+    },
+    {
+      "path": "www/data/hadith/muslim/8.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/hadith/muslim/8.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 1181784,
+      "sha256": "f7e322439d33deae385d19d8342dcbefd966f5e19fea71688d31be9d71c06e19"
+    },
+    {
+      "path": "www/data/hadith/muslim/9.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/hadith/muslim/9.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 105308,
+      "sha256": "4cb7ee2c196ce169e138b9012611c1747148eb8223f3200c9c3fdedc9eb9950f"
+    },
+    {
+      "path": "www/data/hadith/nasai/0.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/hadith/nasai/0.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 1191770,
+      "sha256": "42a2d591ba07980f0b3d6fefa82797d02ee55a2064215a9619e9f346487bc142"
+    },
+    {
+      "path": "www/data/hadith/nasai/1.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/hadith/nasai/1.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 1192183,
+      "sha256": "9927a2614f4c086e7b8e2e5fea29b10f96dd9e0d4304317a47649a1b10d6ff78"
+    },
+    {
+      "path": "www/data/hadith/nasai/2.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/hadith/nasai/2.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 1191348,
+      "sha256": "c232e184644b09bf506010fbbdd031b2767aefc75f1753f051ec58873e85f6cd"
+    },
+    {
+      "path": "www/data/hadith/nasai/3.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/hadith/nasai/3.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 1191690,
+      "sha256": "f647d3532c14f253f8c178147f5684b3b3f9920e62abeb16f44ab7b4fcf24961"
+    },
+    {
+      "path": "www/data/hadith/nasai/4.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/hadith/nasai/4.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 1191864,
+      "sha256": "5f078bc031984ce079d714f965b0f868a693b048366b0a4911c67a1e6e0bf84e"
+    },
+    {
+      "path": "www/data/hadith/nasai/5.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/hadith/nasai/5.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 1191134,
+      "sha256": "17c88d35e3fd8ddc55ade25d21db1f41fad97ac4e59ce1a411efa0777a768d09"
+    },
+    {
+      "path": "www/data/hadith/nasai/6.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/hadith/nasai/6.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 620992,
+      "sha256": "de30e76d85c32fd1b1baaff4d59bfa8314ed431c308ad10351c0ed206267fac7"
+    },
+    {
+      "path": "www/data/hadith/nawawi/0.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/hadith/nawawi/0.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 73392,
+      "sha256": "e041e43e41b0cdb36ac5ffabe8951f33b403cb4f697c379418c3179ab31a9992"
+    },
+    {
+      "path": "www/data/hadith/qudsi/0.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/hadith/qudsi/0.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 85258,
+      "sha256": "3fadde0aa51ff8443f23e3feecc853c2bb0fcb4ce767d95b1c456090581cb050"
+    },
+    {
+      "path": "www/data/hadith/tirmidhi/0.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/hadith/tirmidhi/0.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 1189786,
+      "sha256": "8d5e9a57ac77e182e3e0823509b51a09fb15fd3d73e49b835c3be606d01293af"
+    },
+    {
+      "path": "www/data/hadith/tirmidhi/1.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/hadith/tirmidhi/1.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 1192352,
+      "sha256": "05d3289187a9dbde9a3983d383a4eb1df908b9d53a5b8fcb47607d753a298d0f"
+    },
+    {
+      "path": "www/data/hadith/tirmidhi/2.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/hadith/tirmidhi/2.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 1193357,
+      "sha256": "510355598f556ac38323f80b9ee9eaf2c35e37a69c8528aee3a223183c8a540a"
+    },
+    {
+      "path": "www/data/hadith/tirmidhi/3.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/hadith/tirmidhi/3.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 1193198,
+      "sha256": "3a1da7abe3680a97283a1dfdbce6b1bd2b66cadfa94823836f1a8d312dbddf76"
+    },
+    {
+      "path": "www/data/hadith/tirmidhi/4.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/hadith/tirmidhi/4.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 1193826,
+      "sha256": "f312b89b94561ebcf6abb1bcb323ace469b268a9164f7d3d65f62637e60b9fd1"
+    },
+    {
+      "path": "www/data/hadith/tirmidhi/5.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/hadith/tirmidhi/5.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 1194590,
+      "sha256": "a7a8066118a0914db883798bb00375f1820281f993aced3dd8941d83caf5ec43"
+    },
+    {
+      "path": "www/data/hadith/tirmidhi/6.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/hadith/tirmidhi/6.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 447741,
+      "sha256": "bf2e0a46114eac65f986fbc6e5eb53eaf38503643831fe5c79492b02fd92f099"
+    },
+    {
+      "path": "www/data/juz/1.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/juz/1.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 145489,
+      "sha256": "753007f666d01d0eabdb20642351cd78bc030ddc7e87ddadf65105fd9419ae47"
+    },
+    {
+      "path": "www/data/juz/10.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/juz/10.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 141382,
+      "sha256": "2e15b9f5fa4bec2c7a4b9d5743f919257d3bdef7f0ed2aec414ca65827a10b34"
+    },
+    {
+      "path": "www/data/juz/11.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/juz/11.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 150308,
+      "sha256": "f1e0a984b15a2ad14530ddd3588c2368068fdd0eda3571b563c83036e75a3341"
+    },
+    {
+      "path": "www/data/juz/12.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/juz/12.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 153638,
+      "sha256": "a8f92f70f85a23e193629cc1bb999815abd5aab090d3f9bee9483ae9b1330196"
+    },
+    {
+      "path": "www/data/juz/13.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/juz/13.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 147128,
+      "sha256": "c5da426e93b3b6ccc054345c7d1b6540b84319014fba990bf23ccb9cb1172ef5"
+    },
+    {
+      "path": "www/data/juz/14.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/juz/14.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 144676,
+      "sha256": "9393f56826ee7603f3d5b1145a9cf3c99ffae16523c0f9e07a15dda1a0591a18"
+    },
+    {
+      "path": "www/data/juz/15.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/juz/15.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 156843,
+      "sha256": "69b4b1a0844b5cbcd30af7cfa5cfbc0a25bb1e8f5db462280f2c38457393e17e"
+    },
+    {
+      "path": "www/data/juz/16.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/juz/16.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 160068,
+      "sha256": "c20a36f7191ce404583b93f9a9b2034812bd3bb8f846cf584b05ff83d0695c90"
+    },
+    {
+      "path": "www/data/juz/17.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/juz/17.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 140040,
+      "sha256": "60e7c6d1a5acb998bc6400819587d35e6c765c2b54c45aa00507f86c87b1300e"
+    },
+    {
+      "path": "www/data/juz/18.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/juz/18.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 148653,
+      "sha256": "47d56cc1258d57a14e3f225fc247749af436bc79729bf7dd03b393628896ae6c"
+    },
+    {
+      "path": "www/data/juz/19.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/juz/19.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 153317,
+      "sha256": "d42b7ca71bb6b283841550037b0b09dc360065bd3d1e23d6eb2a5e54d722bc39"
+    },
+    {
+      "path": "www/data/juz/2.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/juz/2.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 153786,
+      "sha256": "5a092f78657acb3a73d6b55460d8b64662a08d40f55128ec479c457076a2ba9d"
+    },
+    {
+      "path": "www/data/juz/20.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/juz/20.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 142375,
+      "sha256": "82ddb667b321c2929b0a41f7ca5239e314b7a308704cfc4ab4032e59a51ec2c6"
+    },
+    {
+      "path": "www/data/juz/21.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/juz/21.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 141972,
+      "sha256": "6ef3207a30ebc70e8db64ff2256a042479104261f4772e3f0e80bf5d7673e877"
+    },
+    {
+      "path": "www/data/juz/22.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/juz/22.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 144998,
+      "sha256": "7bf6eedaf58b367155aeac645b0fbf722cdf6b49f8ba99371d998da367632d60"
+    },
+    {
+      "path": "www/data/juz/23.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/juz/23.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 155281,
+      "sha256": "a9fe9504661c306e1be3d633ba795b0ec58456f2bfa8269e5a1b82867e00a0fe"
+    },
+    {
+      "path": "www/data/juz/24.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/juz/24.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 141045,
+      "sha256": "70ebd6e87e3c2ab61e1076c2c8947bbd5e052020b70d56dd844df642d7692a91"
+    },
+    {
+      "path": "www/data/juz/25.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/juz/25.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 151244,
+      "sha256": "dbfee0e6501722da1eb3ce60ea4f24533e3a9f2cff0efc909cb0f56112887f68"
+    },
+    {
+      "path": "www/data/juz/26.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/juz/26.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 150584,
+      "sha256": "afc53e6fe08cbee1f57896a83ef5a1b5f855a0f6975f0f1c3ba1b6e7becefeff"
+    },
+    {
+      "path": "www/data/juz/27.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/juz/27.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 153364,
+      "sha256": "5870fd27b657b28b93b2940bc0adbf972ee00b480ad542eb1b21d9b04937ac1c"
+    },
+    {
+      "path": "www/data/juz/28.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/juz/28.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 148559,
+      "sha256": "0732c35aac8531d08ab816268aeaebc8c94038d1c7f99e11eb8728c92d114c71"
+    },
+    {
+      "path": "www/data/juz/29.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/juz/29.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 157216,
+      "sha256": "dcfd332b2302fea707aa4cb592466dd068e24fa53fc103de38d5a7c70196a817"
+    },
+    {
+      "path": "www/data/juz/3.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/juz/3.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 148560,
+      "sha256": "05cc5c14a7692f0cf19ec7c7647dd6f480776a5237c7be7b7c18ecdf0127ada1"
+    },
+    {
+      "path": "www/data/juz/30.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/juz/30.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 140955,
+      "sha256": "af69dfca7a62a0f309ad8d2a7c6142618d5b887d599e99e45292b4f2b0e9a7c9"
+    },
+    {
+      "path": "www/data/juz/4.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/juz/4.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 146142,
+      "sha256": "4f69ee921b13b938d3fa13a45333556981473e250d4093c11a043dc067599a45"
+    },
+    {
+      "path": "www/data/juz/5.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/juz/5.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 146804,
+      "sha256": "d7d78d58f6c730ebdb9519723467be6c7d80736336c97272482fa26323ff1485"
+    },
+    {
+      "path": "www/data/juz/6.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/juz/6.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 142718,
+      "sha256": "5042e68693cddc96f75d8bcd95d7936b7ccb857cc34c4f294a2f8c1c34951010"
+    },
+    {
+      "path": "www/data/juz/7.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/juz/7.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 157458,
+      "sha256": "40923f8c2faa29b7500442417a956ab5c43829cbbf62315f21f8992d235f44c6"
+    },
+    {
+      "path": "www/data/juz/8.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/juz/8.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 148265,
+      "sha256": "fbe698e10acb68545ea603b1039f075f0cdf95cae50170d3c452cb479b33f651"
+    },
+    {
+      "path": "www/data/juz/9.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/juz/9.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 150906,
+      "sha256": "d7d38aca31e52aedecc3e4d316f2c581df617073d07af86bed900ec30f3cd0d9"
+    },
+    {
+      "path": "www/data/meta.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/meta.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 40869,
+      "sha256": "df780592951c6d46777c0b39b92f09c2dd3edcd245838a370668273c20903265"
+    },
+    {
+      "path": "www/data/names99.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/names99.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 7589,
+      "sha256": "1a4b79c65092ad1cd210e7709f27b33a45f9e8485056a2e057326392f222beef"
+    },
+    {
+      "path": "www/data/quran_editions.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/quran_editions.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 22412,
+      "sha256": "4a69c0edc53270a29a058b492ac09c29a2eb865c82a024b186b6dc63ff55d335"
+    },
+    {
+      "path": "www/data/tafsir/1.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/tafsir/1.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 110809,
+      "sha256": "2b0c11b790aca5e5ac8d1331cd57a631c00f270e72959d9c8fa76cde050340ee"
+    },
+    {
+      "path": "www/data/tafsir/10.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/tafsir/10.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 205223,
+      "sha256": "171b1237c27c18fe2a2d6b7a223af3500f2067ddeccccb84ab47f12e6a0989b2"
+    },
+    {
+      "path": "www/data/tafsir/100.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/tafsir/100.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 6424,
+      "sha256": "125125d74c03cd40b35713b992f10838460bf47e83794e1b3abbc149e312c969"
+    },
+    {
+      "path": "www/data/tafsir/101.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/tafsir/101.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 7311,
+      "sha256": "dea145a1b69fdef251a857369ba6a64c8cfa7f4eb3f25a7cdbaef4a8a1bf684a"
+    },
+    {
+      "path": "www/data/tafsir/102.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/tafsir/102.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 10567,
+      "sha256": "98bf238b27a2b2ec2105227befa9a99c6076c59742221f47e7fa97d7b518f046"
+    },
+    {
+      "path": "www/data/tafsir/103.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/tafsir/103.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 3921,
+      "sha256": "b61fcf783dd5e618f79d72833726380806b23a288c646179b1f841ae847bb0a0"
+    },
+    {
+      "path": "www/data/tafsir/104.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/tafsir/104.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 4345,
+      "sha256": "737b82515916ac12fd459cfe569bd4964862d801f9b5a7230b72aec4fe1d65fb"
+    },
+    {
+      "path": "www/data/tafsir/105.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/tafsir/105.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 23253,
+      "sha256": "01871fb28db153041b11b3c9a2fc70c0dc11dae38658fea8313b6a2ef735328f"
+    },
+    {
+      "path": "www/data/tafsir/106.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/tafsir/106.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 5552,
+      "sha256": "15ae2b99273562727ef5183e2a8acbb606122b2df79512741ce94c7b43075880"
+    },
+    {
+      "path": "www/data/tafsir/107.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/tafsir/107.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 7242,
+      "sha256": "d828da37c7547a390709fc342f95fd1dc237b10e122df4e42501d709c73733ec"
+    },
+    {
+      "path": "www/data/tafsir/108.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/tafsir/108.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 10923,
+      "sha256": "f286d9efd954aca9f3660993edf6523a8d5365d4f355d042498035701d87929a"
+    },
+    {
+      "path": "www/data/tafsir/109.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/tafsir/109.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 6566,
+      "sha256": "3c73c5d9751ba33e378a5c4f69ecc69f4cc63621470b4223769b19ee00eb792d"
+    },
+    {
+      "path": "www/data/tafsir/11.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/tafsir/11.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 202664,
+      "sha256": "3a4f9c726507d433dce466d060af70e1dfa31f31e972e2024db5cc49fadb8798"
+    },
+    {
+      "path": "www/data/tafsir/110.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/tafsir/110.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 7673,
+      "sha256": "7f56c0a8b9a16acc6a91b6a2fa5b78e9a62664cc645c16192fd3eb7950ef98f3"
+    },
+    {
+      "path": "www/data/tafsir/111.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/tafsir/111.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 8918,
+      "sha256": "e30ebbfcc68579ab36d017a17708f2a271f79df22e78e69fe59d639ab6c1ded9"
+    },
+    {
+      "path": "www/data/tafsir/112.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/tafsir/112.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 16628,
+      "sha256": "70fa38ec32509cef56463b84f57675bde57713cdefc747533124007739ae8df4"
+    },
+    {
+      "path": "www/data/tafsir/113.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/tafsir/113.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 13029,
+      "sha256": "e916f6c82b3ac11eedcd6d4ac8bcb934dcd19a37930a25006870baeb0ac1c42f"
+    },
+    {
+      "path": "www/data/tafsir/114.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/tafsir/114.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 5866,
+      "sha256": "5468632b221766bac8072406c12d47d0b86876cfea6c459892c98299f080e982"
+    },
+    {
+      "path": "www/data/tafsir/12.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/tafsir/12.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 159762,
+      "sha256": "fa13527262874b6de3c4a61da11f9c017ea010b8315529c00220eeccdec7de22"
+    },
+    {
+      "path": "www/data/tafsir/13.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/tafsir/13.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 139746,
+      "sha256": "0447d0939d8fa46930167dbf610249028cd5721dcfdc82ff9df089ca89936257"
+    },
+    {
+      "path": "www/data/tafsir/14.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/tafsir/14.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 144109,
+      "sha256": "7f10e8867210066e231af6f58d88d10b4f4d5f6fc95584c99da5c9028266d5f8"
+    },
+    {
+      "path": "www/data/tafsir/15.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/tafsir/15.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 82205,
+      "sha256": "81db92b34481ecc6bcfdec41902a2f281a8520e8bb31e9d39f256eb18cb7bd3d"
+    },
+    {
+      "path": "www/data/tafsir/16.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/tafsir/16.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 219008,
+      "sha256": "a27b5dbd3f591b892accfc8a9e137479e81b71a8c84b6264b5cacad972ced683"
+    },
+    {
+      "path": "www/data/tafsir/17.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/tafsir/17.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 326788,
+      "sha256": "fa1b1ce28983d22cd9f058417dea2dd5f997ef6f60677ca9d628602d6310602f"
+    },
+    {
+      "path": "www/data/tafsir/18.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/tafsir/18.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 208113,
+      "sha256": "12cd26bf939b1db30f610d028b6f789e265e82d58d87efb946e054962953b494"
+    },
+    {
+      "path": "www/data/tafsir/19.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/tafsir/19.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 163861,
+      "sha256": "ee965657bbc9a2efb0492b73efdfd3f323448de59180892ca90a32bacbee4901"
+    },
+    {
+      "path": "www/data/tafsir/2.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/tafsir/2.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 1315588,
+      "sha256": "7f66324441e7e3c826c56fbe7520d6b51da54462f48676f87022314681e4e74d"
+    },
+    {
+      "path": "www/data/tafsir/20.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/tafsir/20.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 177588,
+      "sha256": "00afcb7c811bd68081b779b5cf4713960d082538cf8888b89f149f85913a8baa"
+    },
+    {
+      "path": "www/data/tafsir/21.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/tafsir/21.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 171023,
+      "sha256": "72132cd4cc01f649e02d523357ccb00ceb66ef5c89902f0890e84c352c40a19a"
+    },
+    {
+      "path": "www/data/tafsir/22.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/tafsir/22.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 195467,
+      "sha256": "923d4af9f50a8871eec3277800959609c9e778d1d94ad6170f5470e0ae21eb3c"
+    },
+    {
+      "path": "www/data/tafsir/23.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/tafsir/23.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 133651,
+      "sha256": "0fc89dd094cdd42a03e1d915842839eee31322e6162122ec9c0147db5035bec1"
+    },
+    {
+      "path": "www/data/tafsir/24.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/tafsir/24.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 220065,
+      "sha256": "c8c26d9d897eb80e6a1032dddfc69675f054061545db6f5a4b2f2a9a00cb7300"
+    },
+    {
+      "path": "www/data/tafsir/25.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/tafsir/25.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 131378,
+      "sha256": "1d3bb644a38dae53b726c2e31dd088903c422123db6fdb50147e3102a9328166"
+    },
+    {
+      "path": "www/data/tafsir/26.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/tafsir/26.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 150803,
+      "sha256": "a3ab0f72e8428f0a473bec134557aa67492496e9bb26fc928e48fb542b8eab32"
+    },
+    {
+      "path": "www/data/tafsir/27.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/tafsir/27.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 137932,
+      "sha256": "c010ca74bf8c6aee5319255f9b36f187300d996f48a297b74dc9de856bcb9746"
+    },
+    {
+      "path": "www/data/tafsir/28.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/tafsir/28.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 145049,
+      "sha256": "56a3958334a88352007e4a111b271e5dcf43d5458c0d25f89f0a3cb48dd6786d"
+    },
+    {
+      "path": "www/data/tafsir/29.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/tafsir/29.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 110984,
+      "sha256": "7a2198afa31f37954dee75f65160baf618d2422d3d7dccce2b15aec52d520769"
+    },
+    {
+      "path": "www/data/tafsir/3.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/tafsir/3.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 480901,
+      "sha256": "0819fbec4d0a3f2624367274442e87c408b844026ef1f7d8948b58a04e080dcb"
+    },
+    {
+      "path": "www/data/tafsir/30.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/tafsir/30.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 93377,
+      "sha256": "48eb6cc353393315fee5a5b9a29ce555ff9a793bfb7037f64dd80f3c801436b3"
+    },
+    {
+      "path": "www/data/tafsir/31.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/tafsir/31.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 61115,
+      "sha256": "cebc681de6b8c56f0bce0e768433eef89c8c438de5c90c3b5134d274b0f1f221"
+    },
+    {
+      "path": "www/data/tafsir/32.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/tafsir/32.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 43847,
+      "sha256": "9b23155856a2a731c20a2d7ccf92bd9eac87b573fadd90a0bda1c27451a0e547"
+    },
+    {
+      "path": "www/data/tafsir/33.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/tafsir/33.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 249553,
+      "sha256": "f76a606e23265798f9fa5b3d0d1e30b129aa1acec24cf78560e715c27e2f5d06"
+    },
+    {
+      "path": "www/data/tafsir/34.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/tafsir/34.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 110768,
+      "sha256": "44aa306dc1c2f48f092a75d7c273e6130612e75f7b7f14517c5f49199258b8cd"
+    },
+    {
+      "path": "www/data/tafsir/35.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/tafsir/35.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 84147,
+      "sha256": "85df66b87d9e672efaf419595bb0c8cdc2487d4b824021a5d008b71c3a0fe065"
+    },
+    {
+      "path": "www/data/tafsir/36.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/tafsir/36.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 114136,
+      "sha256": "affa2d3c77a9aee00ed812e6240dbb18fed0df9b2520e3f0483d0df693460f3b"
+    },
+    {
+      "path": "www/data/tafsir/37.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/tafsir/37.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 126560,
+      "sha256": "94a4de26656890042e952b65026ae0b80003af1fd3be2e9e7a408465462d61cb"
+    },
+    {
+      "path": "www/data/tafsir/38.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/tafsir/38.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 90432,
+      "sha256": "79bccefc17d6403146672d70b63b18d79efb921737a8b3cd3033005edd04e8de"
+    },
+    {
+      "path": "www/data/tafsir/39.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/tafsir/39.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 159320,
+      "sha256": "db9b3dc083497a912ce0c01db702fd2901d990c699916d09dead47fcc1a7610b"
+    },
+    {
+      "path": "www/data/tafsir/4.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/tafsir/4.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 569600,
+      "sha256": "ba8b377080ac532175114d38869930529c1b7de2ed3323162d2c3f70b3faba0b"
+    },
+    {
+      "path": "www/data/tafsir/40.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/tafsir/40.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 126746,
+      "sha256": "c2bb47289a0fff9a710108e3bf3db0b4a0edd865dbfcc0adb02c61d23f5e2283"
+    },
+    {
+      "path": "www/data/tafsir/41.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/tafsir/41.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 86014,
+      "sha256": "8ca53edce090e886f927eae99c3d4aff8496da0b31a358a84512a8c4573f177d"
+    },
+    {
+      "path": "www/data/tafsir/42.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/tafsir/42.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 91902,
+      "sha256": "637b10ac7c5905c198596c236022a153ee60d0b8030f50e86166803e24eba4ec"
+    },
+    {
+      "path": "www/data/tafsir/43.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/tafsir/43.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 90931,
+      "sha256": "31d354f6b2e0ba3becf2f2cfe18129e1e63b03f523d5bd3e38424c74c872ac7e"
+    },
+    {
+      "path": "www/data/tafsir/44.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/tafsir/44.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 52203,
+      "sha256": "90551caa9ec38b0a17b825bbf372a5476f606dc8339d392d87097e5dcb8fb708"
+    },
+    {
+      "path": "www/data/tafsir/45.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/tafsir/45.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 42348,
+      "sha256": "376baaa1d717f42c74bb71ce6a87dc67a5a206047ca9ec7d6e8f90e1d767291d"
+    },
+    {
+      "path": "www/data/tafsir/46.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/tafsir/46.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 73238,
+      "sha256": "15ea61db98e758e9b329444bf6e1a26c8623f17b3f6227ac36c6946c3ec52899"
+    },
+    {
+      "path": "www/data/tafsir/47.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/tafsir/47.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 69268,
+      "sha256": "c72a94b86b4310c7a4c9fd3255e9dd48b9f229cc89f0eaf00bf28cc6e08bcb66"
+    },
+    {
+      "path": "www/data/tafsir/48.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/tafsir/48.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 113233,
+      "sha256": "67aaa375e606e041c7ccbaab674a218526fe515e1983e43019797021b1f21149"
+    },
+    {
+      "path": "www/data/tafsir/49.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/tafsir/49.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 68279,
+      "sha256": "7a95cf5b0c0768ff984da8101f637d5af89a0e5463e05f6a6b46d77dbdec6ebd"
+    },
+    {
+      "path": "www/data/tafsir/5.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/tafsir/5.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 441791,
+      "sha256": "d8e5ff6306742e8e449c921d9a307a075349c7d5f1ca09a4456ddb87e2d698ba"
+    },
+    {
+      "path": "www/data/tafsir/50.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/tafsir/50.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 64892,
+      "sha256": "2d81218105ca32592e80161cf06753b5a38be7fedfffc4c3e34690138cf6df56"
+    },
+    {
+      "path": "www/data/tafsir/51.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/tafsir/51.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 42009,
+      "sha256": "7d2c08a0039b9a9b22b9669942f5ffd29833facd319208a7254586266d4e7077"
+    },
+    {
+      "path": "www/data/tafsir/52.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/tafsir/52.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 45043,
+      "sha256": "2dc18523f4ed154e193d42579fd87ffda4747b813a7a200fc48b4aa508c5ccbd"
+    },
+    {
+      "path": "www/data/tafsir/53.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/tafsir/53.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 65176,
+      "sha256": "db2f47a19f1544beabb217068a2d2bf8c6ad4106fb03cde3868f187f98034ed2"
+    },
+    {
+      "path": "www/data/tafsir/54.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/tafsir/54.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 49261,
+      "sha256": "69188e5e89b545798c03b91148f81ba333ff94b25b9122b27b245b1e84ee64e2"
+    },
+    {
+      "path": "www/data/tafsir/55.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/tafsir/55.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 55171,
+      "sha256": "b538af31111485f68720de3c76aeb52847555ca51d21c7b015b8e6843e9993cf"
+    },
+    {
+      "path": "www/data/tafsir/56.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/tafsir/56.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 90179,
+      "sha256": "5ea2a7d9f932e630b152c60667cc7ad0198cabdf6db4572beff7482f57d0475d"
+    },
+    {
+      "path": "www/data/tafsir/57.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/tafsir/57.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 94601,
+      "sha256": "c7739e4e08a00feea9f67ec5457fe4016bcd6387dc429070e4671052f7ab1cd9"
+    },
+    {
+      "path": "www/data/tafsir/58.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/tafsir/58.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 57901,
+      "sha256": "a88bdd851300b8cf5feee02214213b0f9fc2b08d779dac8a3b54f6e26c0f4f35"
+    },
+    {
+      "path": "www/data/tafsir/59.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/tafsir/59.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 76464,
+      "sha256": "74f8b218a4d9260509e0744f799327f9505b8d0aa1dacbe33e92028d1b3cadf4"
+    },
+    {
+      "path": "www/data/tafsir/6.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/tafsir/6.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 452264,
+      "sha256": "37a772be02602ea111dda58309560a2101987b14964822df6b0795bfe2998a60"
+    },
+    {
+      "path": "www/data/tafsir/60.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/tafsir/60.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 55774,
+      "sha256": "caf3a45a6f5d97a1a7f0fbabd0a5bb3b11a038237e04a04fc8d06103131f7789"
+    },
+    {
+      "path": "www/data/tafsir/61.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/tafsir/61.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 31111,
+      "sha256": "a96881eadccbd500098cce1da48eacb92a77fa347cfc2ce52ca92dbc1eac0e2e"
+    },
+    {
+      "path": "www/data/tafsir/62.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/tafsir/62.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 37762,
+      "sha256": "ccd9d3a34e2ce1899c987178527fd0a9d0e530a887112230730aca6d6d596554"
+    },
+    {
+      "path": "www/data/tafsir/63.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/tafsir/63.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 23227,
+      "sha256": "77b8124b8d0df729cda75682d6f006a3995f16b83eb40d2e79dea1b7ca549ce9"
+    },
+    {
+      "path": "www/data/tafsir/64.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/tafsir/64.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 26404,
+      "sha256": "affac7a715211f81048cd211817cb58f8651dad13937e087727304dac1896d12"
+    },
+    {
+      "path": "www/data/tafsir/65.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/tafsir/65.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 44110,
+      "sha256": "603f87681021f3011e4f230e0056df605efcfb479c80feef5f8efe341edc6111"
+    },
+    {
+      "path": "www/data/tafsir/66.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/tafsir/66.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 38354,
+      "sha256": "44fe01d6ea4b5c21937a2a9dff21a9435ed1485338f0af882514fc5014761c0d"
+    },
+    {
+      "path": "www/data/tafsir/67.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/tafsir/67.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 37285,
+      "sha256": "808e7f7a3e8ca4fdb87a32e52787ec78b7d6eb8d1beb7dbb9a23a81d8b2c3359"
+    },
+    {
+      "path": "www/data/tafsir/68.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/tafsir/68.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 54331,
+      "sha256": "dfe738e0d66fe72cb100d63488f6908041e4c986172662d680c534c814a4fb45"
+    },
+    {
+      "path": "www/data/tafsir/69.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/tafsir/69.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 36968,
+      "sha256": "86c3b639491e9770c665be1c478e78d73e53350fd01ad6681a4df45ba4936f1f"
+    },
+    {
+      "path": "www/data/tafsir/7.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/tafsir/7.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 428359,
+      "sha256": "23c881e23aff414ac877973301e369f26f3d7d71ed3a5e89a148f7d390aae4cc"
+    },
+    {
+      "path": "www/data/tafsir/70.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/tafsir/70.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 44487,
+      "sha256": "cd87ad8357cd921486bfbf9095f3a9163fb1f8a2205614b56f7fe1d09aeb35c5"
+    },
+    {
+      "path": "www/data/tafsir/71.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/tafsir/71.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 26345,
+      "sha256": "75389fe8d1361087415f1ab9d6f5dc1872a08aacb251bf26435bcb8ce9e01f36"
+    },
+    {
+      "path": "www/data/tafsir/72.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/tafsir/72.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 41864,
+      "sha256": "d744381ad9c4fe224e96f300f37f8adb4901f33fd453a1820fa0b6f25fac72c3"
+    },
+    {
+      "path": "www/data/tafsir/73.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/tafsir/73.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 37865,
+      "sha256": "1bfd2ce8c164d12d548e92b7cefb71d8bf8993605c23b9b6e4e66e3aa93cc6a8"
+    },
+    {
+      "path": "www/data/tafsir/74.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/tafsir/74.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 34761,
+      "sha256": "62cfae9d3c566f1dc988bdf34030bb89d7dbe1b2344bd646f42354ec529b6db5"
+    },
+    {
+      "path": "www/data/tafsir/75.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/tafsir/75.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 38080,
+      "sha256": "59d9dea4e96d29e4aec4a1260163c8bdafc58405f328a50b1a3a8a7df1bdb757"
+    },
+    {
+      "path": "www/data/tafsir/76.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/tafsir/76.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 35672,
+      "sha256": "e9eaec08e50cf04cb1fafa57ef42dc794a18d1bdb86daee6caab403e010f4a31"
+    },
+    {
+      "path": "www/data/tafsir/77.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/tafsir/77.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 25443,
+      "sha256": "146c3af5dbcbabc5266afc6705fb9c3198e2daf76b730d69a00b5b20cb75df7c"
+    },
+    {
+      "path": "www/data/tafsir/78.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/tafsir/78.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 29600,
+      "sha256": "a84b011e7242807c64979fdb9982584795106d817b3b29a7e098b38c80270c7c"
+    },
+    {
+      "path": "www/data/tafsir/79.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/tafsir/79.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 25581,
+      "sha256": "f533e7170d02ad3ff6f2542e54ac29f056ef1707a30141f2961330b3d67c43ad"
+    },
+    {
+      "path": "www/data/tafsir/8.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/tafsir/8.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 222772,
+      "sha256": "c90681916e70c3f77146df061898fc8dd4b9f01329b58887538793e6706acfdf"
+    },
+    {
+      "path": "www/data/tafsir/80.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/tafsir/80.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 22983,
+      "sha256": "f75c164fddb98641e99aacd0baade52d21a83959f582d002b26448cbff63ef70"
+    },
+    {
+      "path": "www/data/tafsir/81.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/tafsir/81.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 28490,
+      "sha256": "c0097c6d90d7e93361e66e95ad0e62ca2a446a8b1f25e0b98afe003b0ffa7b45"
+    },
+    {
+      "path": "www/data/tafsir/82.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/tafsir/82.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 13425,
+      "sha256": "d3c5c71a88fb0aba97f70727e49ecc241efb1b5d1e1a2ab1d07dad4b7b705eb9"
+    },
+    {
+      "path": "www/data/tafsir/83.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/tafsir/83.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 27927,
+      "sha256": "d3c66dca431777bab06af5dbc75aa58b77b43b201837db902697263f35a5196a"
+    },
+    {
+      "path": "www/data/tafsir/84.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/tafsir/84.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 15288,
+      "sha256": "a707fb6a739a8e3dbf5d427e7da878b43e40e343bfeab6fdc60935439e6e7465"
+    },
+    {
+      "path": "www/data/tafsir/85.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/tafsir/85.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 31370,
+      "sha256": "6cb393b1860df4ed4eeb463c4356bdb73113894a6883534ad197d2cfafc25bae"
+    },
+    {
+      "path": "www/data/tafsir/86.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/tafsir/86.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 9408,
+      "sha256": "0dc160568c61ccb6b0c13c58d47d46982972190cefadf2daed7159f2013a5e44"
+    },
+    {
+      "path": "www/data/tafsir/87.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/tafsir/87.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 20652,
+      "sha256": "73af50b19a8c73c2adf631d6b5dd810c4b638863ac7a7902ab4c3f0201bd3546"
+    },
+    {
+      "path": "www/data/tafsir/88.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/tafsir/88.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 17053,
+      "sha256": "1e7b2376cc89719b27ad09b9aceebae7deb741e56577c912b5b4bae34abde699"
+    },
+    {
+      "path": "www/data/tafsir/89.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/tafsir/89.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 22965,
+      "sha256": "7e3475e9129cf348597493455f9a3ce6de183f62367e72fc5dec86f34230b0b6"
+    },
+    {
+      "path": "www/data/tafsir/9.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/tafsir/9.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 342616,
+      "sha256": "619d23a27d60da954930303e547801c5324f3f06561db2779f6a92eef96af46e"
+    },
+    {
+      "path": "www/data/tafsir/90.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/tafsir/90.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 20146,
+      "sha256": "30199e12d112ab4217b9af1c70c7ac9728757f50dd930e712e191d5921f7be5a"
+    },
+    {
+      "path": "www/data/tafsir/91.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/tafsir/91.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 16208,
+      "sha256": "b5a70f3d2e67b6925da1536304ed695bfffadb7f5640d8239f1429313bf0971e"
+    },
+    {
+      "path": "www/data/tafsir/92.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/tafsir/92.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 21535,
+      "sha256": "10d7269413bd45b6f1962346e21cec1155f29764f9932e406b72e93702261850"
+    },
+    {
+      "path": "www/data/tafsir/93.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/tafsir/93.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 12785,
+      "sha256": "eb6ffe79ffa8920f5b91c47caee13379525826ca9eac994f122f74a635d944a0"
+    },
+    {
+      "path": "www/data/tafsir/94.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/tafsir/94.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 4517,
+      "sha256": "9803af5b6dad5fc1bb6e704ad8e1b64cae69e66c50484ad9d0bb361eba24d994"
+    },
+    {
+      "path": "www/data/tafsir/95.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/tafsir/95.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 6654,
+      "sha256": "eaf2d5222955ea1f1f237c0bbd8495c16956a56a6079f8d42a837d1c29efcf22"
+    },
+    {
+      "path": "www/data/tafsir/96.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/tafsir/96.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 13026,
+      "sha256": "8d1d56ee68d620d71ab4966ea9285c21ffcc92e9f70f233baf5731988baf1c8c"
+    },
+    {
+      "path": "www/data/tafsir/97.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/tafsir/97.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 15789,
+      "sha256": "0af7e9d8babf47779630b78a332d08259d874191f8da0702544336a714211ceb"
+    },
+    {
+      "path": "www/data/tafsir/98.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/tafsir/98.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 12191,
+      "sha256": "4ee64ecb3f5ed1f7fc3dd647a61c408c80f0b58d2103f5fe244dd629a0642d31"
+    },
+    {
+      "path": "www/data/tafsir/99.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/tafsir/99.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 16127,
+      "sha256": "116b81ea0549aabeadbcd53ee06228ba2be8f5e4041a9ab7c7ebef67979908af"
+    },
+    {
+      "path": "www/data/tafsir_editions.json",
+      "url": "https://raw.githubusercontent.com/emransm877/tadabbur-android/ef592ee9e807ba962cba094fec61277f2124e4b1/www/data/tafsir_editions.json",
+      "status": 200,
+      "exactByteMatchAtLiveCheck": true,
+      "bytes": 12857,
+      "sha256": "76b6d6e0945230e7722c31a8401cd457ba1d9a5914ef01eb503e37ec44165eba"
+    }
+  ]
+}

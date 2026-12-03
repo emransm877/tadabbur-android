@@ -1,3 +1,5 @@
+const {appOrigin}=require('./content-api-fixtures.cjs');
+const {routeContentApis}=require('./content-api-fixtures.cjs');
 const { chromium } = require('playwright-core');
 const assert = require('node:assert/strict');
 (async () => {
@@ -5,7 +7,8 @@ const assert = require('node:assert/strict');
   try {
     const context = await browser.newContext({ viewport: { width: 393, height: 852 }, isMobile: true, hasTouch: true, reducedMotion: 'no-preference' });
     const page = await context.newPage();
-    await page.goto('http://127.0.0.1:8765/', { waitUntil: 'domcontentloaded' });
+    await routeContentApis(page);
+  await page.goto(appOrigin+'/', { waitUntil: 'domcontentloaded' });
     await page.locator('#intro').waitFor({ state: 'visible' });
     const scrollbars = await page.evaluate(() => [...document.querySelectorAll('html,body,.rail,.bp-body,.peek,.db')].map(el => ({ element: el.id || el.tagName, width: getComputedStyle(el).scrollbarWidth })));
     assert.ok(scrollbars.length >= 4);

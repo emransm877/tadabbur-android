@@ -9,3 +9,4 @@ android/local.properties
 *.keystore
 *password*.txt
 *.log
+/test-fixtures/content/

@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-04",
+  "scope": "Actual public-provider browser requests; no content fixtures installed",
+  "checks": [
+    {
+      "name": "Original source and package boundaries",
+      "passed": true,
+      "originalFiles": 206
+    },
+    {
+      "name": "API failover, request coalescing and bounded timeout",
+      "passed": true
+    },
+    {
+      "name": "Live Quran and English pronunciation",
+      "passed": true,
+      "verse": "5:1",
+      "exactCoreTranslations": true
+    },
+    {
+      "name": "Live hadith Arabic/English/Bengali",
+      "passed": true,
+      "hadith": "Abu Dawud392"
+    },
+    {
+      "name": "Live original Ibn Kathir response and full reader",
+      "passed": true,
+      "exactResponse": true,
+      "fullPassageRendered": true
+    },
+    {
+      "name": "Live Bengali pronunciation image",
+      "available": true,
+      "canvasReadable": true,
+      "width": 625
+    }
+  ],
+  "externalLimits": [],
+  "passed": true
+}

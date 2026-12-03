@@ -1,9 +1,11 @@
+const {appOrigin}=require('./content-api-fixtures.cjs');
+const {readFixture,routeContentApis}=require('./content-api-fixtures.cjs');
 const { chromium } = require('playwright-core');
 const assert = require('node:assert/strict');
 const fs = require('node:fs');
 const core = require('../www/lib/search-core.js');
-const read = file => JSON.parse(fs.readFileSync('www/' + file, 'utf8'));
-const origin = 'http://127.0.0.1:8765';
+const read = file => JSON.parse(readFixture(file));
+const origin = appOrigin;
 const expected = { quran: 143, hadith: 559, tafsir: 450, asbab: 10, duas: 24 };
 const type = { quran: 'v', hadith: 'h', tafsir: 'f', asbab: 'a', duas: 'd', names: 'n' };
 (async () => {
@@ -13,6 +15,7 @@ const type = { quran: 'v', hadith: 'h', tafsir: 'f', asbab: 'a', duas: 'd', name
     const page = await context.newPage(), errors = [], external = [], files = new Set();
     page.on('pageerror', error => { errors.push(error.message); console.error(error.message); });
     page.on('request', request => { const url = request.url(); if (/^https?:/.test(url) && !url.startsWith(origin)) external.push(url); if (url.includes('/data/')) files.add(url); });
+    await routeContentApis(page);
     await page.goto(origin);
     await page.waitForFunction(() => !document.querySelector('#intro'));
     assert.equal(await page.locator('#sov .frame').count(), 0);
@@ -102,13 +105,14 @@ const type = { quran: 'v', hadith: 'h', tafsir: 'f', asbab: 'a', duas: 'd', name
       const close = await page.locator('#searchClose').boundingBox(); assert.ok(close.x >= 0 && close.x + close.width <= width + 1);
     }
     await page.locator('#searchClose').click();
-    assert.deepEqual(errors, []); assert.deepEqual(external, []);
-    console.log('PASS: phone controls, all six filters, Arabic/Bengali source previews, script digits, decimal hadith refs, exact item routes, stale cancellation, zero state; all queries used local content.');
+    assert.deepEqual(errors, []); assert.ok(external.some(url=>url.includes('/www/data/juz/')), 'Search fetches the pinned public corpus URL'); assert.ok(external.every(url=>require('./content-api-fixtures.cjs').corpusPath(url)||/^https:\/\/api\.alquran\.cloud\/v1\/(?:juz\/\d+|quran)\/en\.transliteration$/.test(url)||url.startsWith('https://quranapibn.sayed.app/images/bengaliP/')), 'Only verified content providers are requested');
+    console.log('PASS: phone controls, all six filters, Arabic/Bengali source previews, script digits, decimal hadith refs, exact item routes, stale cancellation, zero state; all queries used explicit fixtures for real content API URLs.');
 
     // Cold start with an online tafsir preference and no cached Juz 4 verses.
     const cold = await browser.newContext({ viewport: { width: 393, height: 852 }, reducedMotion: 'reduce' });
     await cold.addInitScript(() => localStorage.setItem('tdb.taf', JSON.stringify('ar-tafsir-ibn-kathir')));
     const boundary = await cold.newPage(); boundary.on('pageerror', error => errors.push(error.message));
+    await routeContentApis(boundary);
     await boundary.goto(origin);
     await boundary.waitForFunction(() => !document.querySelector('#intro'));
     await boundary.locator('#searchBtn').click();
@@ -139,15 +143,16 @@ const type = { quran: 'v', hadith: 'h', tafsir: 'f', asbab: 'a', duas: 'd', name
     assert.equal(await boundary.locator('.occasion-report.search-target details').evaluate(el => el.open), true);
     await boundary.locator('.occasion-report.search-target .full-report mark').waitFor();
     assert.deepEqual(errors, []);
-    console.log('PASS: Juz-boundary tafsir/occasion destinations and offline searched edition.');
+    console.log('PASS: Juz-boundary tafsir/occasion destinations and pinned API searched edition.');
     await cold.close(); await context.close();
     const recovery = await browser.newContext({ viewport: { width: 393, height: 852 }, reducedMotion: 'reduce' });
-    let failedOnce = false;
-    await recovery.route('**/data/juz/2.json', async route => {
-      if (!failedOnce) { failedOnce = true; await route.fulfill({ status: 503, body: 'Temporary test failure' }); }
-      else await route.continue();
+    let failedOnce = false,failSource=true;
+    const failureRoute=async()=>recovery.route(/^https:\/\/(?:cdn\.jsdelivr\.net|raw\.githubusercontent\.com)\/.*\/www\/data\/juz\/2\.json$/, async route => {
+      if (failSource) { failedOnce = true; await route.fulfill({ status: 503, body: 'Temporary test failure' }); }
+      else await route.fallback();
     });
     const retryPage = await recovery.newPage();
+    await routeContentApis(retryPage);await failureRoute();
     await retryPage.goto(origin);
     await retryPage.waitForFunction(() => !document.querySelector('#intro'));
     await retryPage.locator('#searchBtn').click();
@@ -155,7 +160,7 @@ const type = { quran: 'v', hadith: 'h', tafsir: 'f', asbab: 'a', duas: 'd', name
     await retryPage.locator('#sin').fill('mercy');
     await retryPage.locator('#searchRetry').waitFor({ state: 'visible' });
     assert.match(await retryPage.locator('#sres').innerText(), /could not load/);
-    await retryPage.locator('#searchRetry').click();
+    assert.equal(failedOnce,true,'Remote source failure was exercised');failSource=false;await retryPage.locator('#searchRetry').click();
     await retryPage.waitForFunction(() => document.querySelector('#sstat').textContent === '143 results', null, { timeout: 90000 });
     assert.equal(await retryPage.locator('#searchRetry').isVisible(), false);
     await recovery.close();

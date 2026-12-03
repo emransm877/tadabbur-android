@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-04",
+  "scope": "Frozen published text and metadata, explicit provider fixtures, actual Edge Audio decoding of genuine publisher recording1; no native-phone/audio-acoustic certification",
+  "mappedRecordings": 267,
+  "checks": [
+    "All267 Arabic fields and219 published Latin fields unchanged; all267 reviewed recording mappings, including72/149/153.",
+    "TL125 remains absent from pronunciation; source input is preserved.",
+    "Quran-derived dua75 displays exact published2:255 Latin and the corresponding Bengali source plate.",
+    "Genuine recording decodes/advances; Play/Pause/Resume/Seek/Stop/natural-ended/navigation work; Pause label fits320/393px.",
+    "Full reload and offline replay use genuine persisted Dua audio without an audio-provider request or intro; unrelated startup guide attempts are recorded separately."
+  ],
+  "unvisitedStartupGuideRequestsBlocked": [
+    "https://api.alquran.cloud/v1/juz/1/en.transliteration",
+    "https://api.alquran.cloud/v1/juz/15/en.transliteration",
+    "https://api.alquran.cloud/v1/quran/en.transliteration",
+    "https://api.alquran.cloud/v1/quran/en.transliteration"
+  ],
+  "passed": true
+}

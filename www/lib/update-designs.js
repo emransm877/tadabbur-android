@@ -1,0 +1,19 @@
+(()=>{
+ 'use strict';
+ const styles=[['Bell','A gentle, settling chime'],['Crescent','A luminous crescent orb'],['Lantern','A suspended golden lantern'],['Portal','Nested orbital rings'],['Minaret','A rising architectural spire'],['Prism','Faceted violet geometry'],['Scroll','An ivory parchment reveal'],['Ripples','Expanding golden light'],['Constellation','A gathering of stars'],['Horizon','A rising sculptural platform']];
+ const pop=document.querySelector('#pop');if(!pop)return;
+ const entry=document.createElement('div');entry.className='update-design-entry';entry.innerHTML='<h5>Update popup style</h5><button type="button" class="update-design-open" aria-haspopup="dialog"><span><b>Preview update styles</b><small data-update-style-current>10 styles with motion</small></span><i aria-hidden="true">✧</i></button>';
+ const anchor=pop.querySelector('.design-settings-entry');if(anchor)anchor.after(entry);else pop.prepend(entry);
+ const trigger=entry.querySelector('button');let dialog=null;
+ const chosen=()=>Number(window.TadabburUpdates?.getDesign?.())||1;
+ function refresh(){const selected=chosen();entry.querySelector('[data-update-style-current]').textContent='Random for each update · 10 styles';dialog?.querySelectorAll('[data-update-style]').forEach(button=>button.setAttribute('aria-pressed',String(Number(button.dataset.updateStyle)===selected)))}
+ function close(){if(!dialog?.open)return;dialog.close();pop.hidden=false;document.querySelector('#setBtn').setAttribute('aria-expanded','true');trigger.focus({preventScroll:true})}
+ async function preview(id){if(!window.TadabburUpdates?.preview)return;window.TadabburUpdates.setDesign(id);refresh();close();await window.TadabburUpdates.preview(id)}
+ function open(){
+  if(!dialog){dialog=document.createElement('dialog');dialog.className='update-design-picker';dialog.setAttribute('aria-labelledby','updateDesignTitle');dialog.setAttribute('aria-describedby','updateDesignDescription');dialog.innerHTML='<header class="update-design-heading"><div><span>VIOLET &amp; GOLD</span><h2 id="updateDesignTitle">A new arrival</h2></div><button type="button" class="update-design-close" aria-label="Close update styles">×</button></header><p id="updateDesignDescription">All 10 styles are included. Each new update gets a random style, kept the same when you reopen it. Tap any style to preview.</p><div class="update-design-grid">'+styles.map(([name,description],index)=>'<button type="button" class="update-design-card" data-update-style="'+(index+1)+'" aria-pressed="false" aria-label="'+name+' · Preview this style"><span class="update-style-mini update-style-mini-'+(index+1)+'" aria-hidden="true"><i></i><i></i><em>✦</em><b></b><small></small></span><span class="update-design-caption"><b>'+name+'</b><small>'+description+'</small></span><span class="update-design-preview">Preview <i aria-hidden="true">↗</i></span></button>').join('')+'</div><footer>Previews show a sample notice. Real update notices appear only for a newer release.</footer>';
+   document.body.append(dialog);dialog.querySelector('.update-design-close').onclick=close;dialog.addEventListener('click',event=>{event.stopPropagation();const button=event.target.closest('[data-update-style]');if(button)preview(Number(button.dataset.updateStyle))});dialog.addEventListener('cancel',event=>{event.preventDefault();close()});dialog.addEventListener('keydown',event=>{if(event.key==='Escape'){event.preventDefault();event.stopPropagation();close()}});
+  }
+  refresh();pop.hidden=true;document.querySelector('#setBtn').setAttribute('aria-expanded','false');dialog.showModal();const selected=dialog.querySelector('[aria-pressed="true"]');selected?.focus({preventScroll:true});selected?.scrollIntoView({block:'nearest'});
+ }
+ trigger.onclick=open;document.addEventListener('tadabbur-update-design-change',refresh);refresh();window.TadabburUpdateDesigns={open,close,isOpen:()=>Boolean(dialog?.open),refresh};
+})();

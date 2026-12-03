@@ -1,0 +1,22 @@
+.arabic-tools{display:flex;align-items:center;gap:7px;flex-wrap:wrap;margin:12px 0 16px;padding-top:10px;border-top:1px solid var(--line);direction:ltr}
+.arabic-tools .btn{min-height:38px;padding:8px 12px;font-size:11px;border-radius:11px;box-shadow:0 2px 0 var(--line)}
+.arabic-tools .stop-arabic{display:none}.arabic-tools.speaking .stop-arabic{display:inline-flex}
+.arabic-transliteration{font-size:13px;text-align:left;overflow-wrap:anywhere;margin-top:9px}
+.arabic-tools .arabic-transliteration{flex-basis:100%}
+.arabic-transliteration summary{cursor:pointer;min-height:36px;line-height:1.6;padding:8px 0;color:var(--accent);font-weight:600}
+.arabic-transliteration p{margin:8px 0;line-height:1.9;color:var(--fg);font-family:var(--f-ui)}
+.arabic-transliteration small,.arabic-tools [role=status]{font-size:10px;line-height:1.7;color:var(--muted)}
+.quran-pronunciation{direction:ltr;text-align:left;margin:9px 0 10px;padding:10px 12px;border-inline-start:2px solid var(--gold);background:var(--gold-soft);border-radius:0 10px 10px 0;white-space:normal;overflow-wrap:anywhere;font-family:var(--f-ui)}
+.quran-pronunciation-label{display:block;font-size:9px;font-weight:700;line-height:1.5;letter-spacing:.07em;text-transform:uppercase;color:var(--muted);margin-bottom:5px}
+.quran-pronunciation p{margin:0;font-size:13px;line-height:1.85;font-weight:500;color:var(--fg);font-family:var(--f-ui)}
+.bp .quran-pronunciation p{font-size:12px;line-height:1.8}
+#vday .quran-pronunciation p{font-size:12px;line-height:1.85}
+.quran-pronunciation-bn{background:#fff;color:#151321;border-color:var(--gold);padding:12px}
+.quran-pronunciation-bn .quran-pronunciation-label{color:#626075;font-family:var(--f-bn);text-transform:none;font-size:11px;letter-spacing:0}
+.quran-pronunciation-bn img{display:block;width:100%;height:auto;margin:5px 0 0;background:#fff}
+.hadith-language{padding:14px;margin-bottom:20px;border:1px solid var(--line-2);border-radius:18px;background:var(--glass);box-shadow:0 3px 0 var(--line)}
+.hadith-language>span{display:block;font-size:11px;line-height:1.7;color:var(--muted);margin-bottom:9px}
+.hadith-language .seg button{min-height:42px}
+.bn-pronunciation-flow{display:flex;flex-wrap:wrap;align-items:flex-end;gap:7px 5px;direction:ltr;padding:6px 0 3px}
+.bn-pronunciation-word{display:block;flex:none;background-repeat:no-repeat;max-width:100%}
+.arabic-guide-availability{flex-basis:100%;font-size:11px;line-height:1.7;color:var(--muted)}

@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-04",
+  "scope": "Local browser integration with explicit exact-source API fixtures; not an Android device benchmark",
+  "checks": [
+    {
+      "name": "Persistent source cache after reload",
+      "passed": true,
+      "cachedQuranGuideAndImageReadyMs": 125,
+      "providerRequests": 0,
+      "hadithAndTafsirExact": true
+    },
+    {
+      "name": "Retry stays in the narration",
+      "passed": true,
+      "reloaded": false,
+      "introReplayed": false,
+      "drawerAndScrollPreserved": true
+    },
+    {
+      "name": "Returning startup skips completed intro",
+      "passed": true
+    }
+  ],
+  "passed": true
+}

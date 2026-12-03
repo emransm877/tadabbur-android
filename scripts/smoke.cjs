@@ -1,3 +1,5 @@
+const {appOrigin}=require('./content-api-fixtures.cjs');
+const {routeContentApis}=require('./content-api-fixtures.cjs');
 const { chromium } = require('playwright-core');
 const fs = require('node:fs');
 const path = require('node:path');
@@ -12,7 +14,7 @@ const assert = require('node:assert/strict');
   const context = await browser.newContext({ viewport: { width: 393, height: 852 }, reducedMotion: 'reduce' });
   const page = await context.newPage();
   page.on('pageerror', e => errors.push(e.message));
-  page.on('response', r => { if (r.url().startsWith('http://127.0.0.1:8765/') && r.status() >= 400) missing.push(r.url()); });
+  page.on('response', r => { if (r.url().startsWith(appOrigin+'/') && r.status() >= 400) missing.push(r.url()); });
   const screenshots = path.resolve('docs/screenshots');
   fs.mkdirSync(screenshots, { recursive: true });
   const screenshot = async name => {
@@ -21,7 +23,8 @@ const assert = require('node:assert/strict');
     await page.screenshot({ path: path.join(screenshots, name + '-phone.png') });
   };
   try {
-    await page.goto('http://127.0.0.1:8765/', { waitUntil: 'networkidle' });
+    await routeContentApis(page);
+  await page.goto(appOrigin+'/', { waitUntil: 'networkidle' });
     await page.waitForFunction(() => !document.querySelector('#intro'));
     assert.equal(await page.title(), 'Tadabbur');
     await screenshot('home');

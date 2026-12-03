@@ -43,13 +43,20 @@
   }
   function createLoader(fetcher, base, budget = 12 * 1024 * 1024) {
     const cache = new Map(), pending = new Map(); let used = 0;
+    // The content client coalesces requests but retains no corpus cache of its own.
+    const content = root.TadabburContent, client = content && content.createClient(fetcher);
     return async function load(path) {
       if (cache.has(path)) { const entry = cache.get(path); cache.delete(path); cache.set(path, entry); return entry.value; }
       if (pending.has(path)) return pending.get(path);
       const task = (async () => {
-        const response = await fetcher(new URL(path, base).href);
-        if (!response.ok) throw new Error('Could not load ' + path);
-        const text = await response.text(), value = JSON.parse(text), bytes = text.length * 2;
+        let value, bytes;
+        if (client && content.isContent(path)) {
+          value = await client.json(path); bytes = JSON.stringify(value).length * 2;
+        } else {
+          const response = await fetcher(new URL(path, base).href);
+          if (!response.ok) throw new Error('Could not load ' + path);
+          const text = await response.text(); value = JSON.parse(text); bytes = text.length * 2;
+        }
         if (bytes <= budget) {
           while (used + bytes > budget && cache.size) { const key = cache.keys().next().value; used -= cache.get(key).bytes; cache.delete(key); }
           cache.set(path, { value, bytes }); used += bytes;
@@ -60,6 +67,22 @@
       try { return await task; } finally { pending.delete(path); }
     };
   }
+  async function scanBatches(items, loadItem, consume, current) {
+    // Fetch only five chunks at a time; process in source order to preserve ranking.
+    for (let offset = 0; offset < items.length && current(); offset += 5) {
+      const batch = items.slice(offset, offset + 5);
+      const results = await Promise.allSettled(batch.map(loadItem));
+      for (let index = 0; index < results.length; index++) {
+        if (!current()) return;
+        const result = results[index];
+        if (result.status === 'rejected') throw result.reason;
+        consume(result.value, batch[index]);
+      }
+      // Cached loads can otherwise keep the worker in a microtask-only loop and
+      // prevent queued query/cancel messages from being handled until it finishes.
+      await new Promise(resolve => setTimeout(resolve, 0));
+    }
+  }
   async function search(request, load, emit, current = () => true) {
     const words = tokens(request.q), cats = request.cats, errors = [];
     if (!words.length) { emit({ done: true, errors }); return; }
@@ -69,20 +92,20 @@
       const progress = (label, done, total) => { if (current()) emit({ prog: [label, done, total] }); };
       try {
         if (cat === 'quran') {
-          for (let part = 1; part <= 30 && current(); part++) {
-            for (const row of await load('data/juz/' + part + '.json')) {
+          await scanBatches(Array.from({ length: 30 }, (_, index) => index + 1), part => load('data/juz/' + part + '.json'), (source, part) => {
+            for (const row of source) {
               const fields = [row[3], row[4], row[5]];
               if (matches(fields.join(' '), words)) acc.add({ t: 'v', k: row[0] + ':' + row[1], p: row[2], txt: preview(fields, words) }, fields.join(' '));
             }
             progress('Qur’an', part, 30);
-          }
+          }, current);
         } else if (cat === 'asbab') {
           const source = await load('data/asbab.json');
           source.items.forEach((item, index) => { if (matches(item.t, words)) acc.add({ t: 'a', k: item.s + ':' + item.a[0], src: item.src, report: index, verses: item.a, txt: item.t }, item.t); });
         } else if (cat === 'duas') {
           const source = await load('data/duas.json');
           for (const chapter of source.chapters) for (const item of chapter.items) {
-            const fields = [item.ar, item.en, item.bn, item.tl, chapter.en, chapter.bn, chapter.ar].filter(x => typeof x === 'string');
+            const fields = [item.ar, item.en, item.bn, item.id === 125 ? null : item.tl, chapter.en, chapter.bn, chapter.ar].filter(x => typeof x === 'string');
             if (matches(fields.join(' '), words)) acc.add({ t: 'd', ch: chapter.id, id: item.id, title: chapter.en, txt: preview(fields, words) }, fields.join(' '));
           }
         } else if (cat === 'names') {
@@ -92,22 +115,23 @@
             if (matches(fields.join(' '), words)) acc.add({ t: 'n', n: item.n, ar: item.ar, tr: item.tr, en: item.en, txt: preview(fields, words) }, fields.join(' '));
           }
         } else if (cat === 'tafsir') {
-          for (let surah = 1; surah <= 114 && current(); surah++) {
-            const source = await load('data/tafsir/' + surah + '.json'), coverage = new Map();
+          await scanBatches(Array.from({ length: 114 }, (_, index) => index + 1), surah => load('data/tafsir/' + surah + '.json'), (source, surah) => {
+            const coverage = new Map();
             source.i.forEach((index, verse) => { if (index >= 0) { if (!coverage.has(index)) coverage.set(index, []); coverage.get(index).push(verse + 1); } });
             source.t.forEach((text, index) => { const verses = coverage.get(index); if (verses && matches(text, words)) acc.add({ t: 'f', k: surah + ':' + verses[0], verses, txt: text }, text); });
             progress('Tafsir Ibn Kathir', surah, 114);
-          }
+          }, current);
         } else if (cat === 'hadith') {
           const collections = await load('data/hadith/collections.json'), total = collections.reduce((n, collection) => n + collection.chunks.length, 0); let done = 0;
-          for (const collection of collections) for (let chunk = 0; chunk < collection.chunks.length && current(); chunk++) {
-            for (const row of await load('data/hadith/' + collection.key + '/' + chunk + '.json')) {
+          const chunks = collections.flatMap(collection => collection.chunks.map((_, chunk) => ({ collection, chunk })));
+          await scanBatches(chunks, ({ collection, chunk }) => load('data/hadith/' + collection.key + '/' + chunk + '.json'), (source, { collection }) => {
+            for (const row of source) {
               const fields = [row[1], row[2]].filter(x => typeof x === 'string');
               if (matches(fields.join(' '), words)) acc.add({ t: 'h', col: collection.key, cn: collection.en, num: row[0], txt: preview(fields, words) }, fields.join(' '));
             }
             progress('Hadith · ' + collection.en, ++done, total);
             if (current()) emit({ cat, ...acc.result(), partial: done < total });
-          }
+          }, current);
         }
         if (current()) emit({ cat, ...acc.result() });
       } catch (error) { if (current()) { errors.push(cat); emit({ catError: cat, message: String(error.message || error) }); } }

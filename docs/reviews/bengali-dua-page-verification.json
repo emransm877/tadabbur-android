@@ -1,0 +1,534 @@
+{
+  "checked": "2026-12-04",
+  "method": "Approved read-only public webpage retrieval. NFC + whitespace normalization; web-reader line labels and citation link markup removed. No religious words rewritten.",
+  "publisher": "https://hisnmuslim.com",
+  "previouslyMatched": 180,
+  "rechecked": 87,
+  "matched": 87,
+  "overallMatched": 267,
+  "format": "Published Bengali HTML, not the publisher's Arabic/English JSON API",
+  "results": [
+    {
+      "chapter": 28,
+      "id": 99,
+      "source": "https://hisnmuslim.com/i/bn/0",
+      "matched": true
+    },
+    {
+      "chapter": 28,
+      "id": 100,
+      "source": "https://hisnmuslim.com/i/bn/0",
+      "matched": true
+    },
+    {
+      "chapter": 28,
+      "id": 101,
+      "source": "https://hisnmuslim.com/i/bn/0",
+      "matched": true
+    },
+    {
+      "chapter": 28,
+      "id": 102,
+      "source": "https://hisnmuslim.com/i/bn/0",
+      "matched": true
+    },
+    {
+      "chapter": 28,
+      "id": 103,
+      "source": "https://hisnmuslim.com/i/bn/0",
+      "matched": true
+    },
+    {
+      "chapter": 28,
+      "id": 104,
+      "source": "https://hisnmuslim.com/i/bn/0",
+      "matched": true
+    },
+    {
+      "chapter": 28,
+      "id": 105,
+      "source": "https://hisnmuslim.com/i/bn/0",
+      "matched": true
+    },
+    {
+      "chapter": 28,
+      "id": 106,
+      "source": "https://hisnmuslim.com/i/bn/0",
+      "matched": true
+    },
+    {
+      "chapter": 28,
+      "id": 107,
+      "source": "https://hisnmuslim.com/i/bn/0",
+      "matched": true
+    },
+    {
+      "chapter": 28,
+      "id": 108,
+      "source": "https://hisnmuslim.com/i/bn/0",
+      "matched": true
+    },
+    {
+      "chapter": 28,
+      "id": 109,
+      "source": "https://hisnmuslim.com/i/bn/0",
+      "matched": true
+    },
+    {
+      "chapter": 28,
+      "id": 110,
+      "source": "https://hisnmuslim.com/i/bn/0",
+      "matched": true
+    },
+    {
+      "chapter": 28,
+      "id": 111,
+      "source": "https://hisnmuslim.com/i/bn/0",
+      "matched": true
+    },
+    {
+      "chapter": 1,
+      "id": 1,
+      "source": "https://hisnmuslim.com/i/bn/28",
+      "matched": true
+    },
+    {
+      "chapter": 1,
+      "id": 2,
+      "source": "https://hisnmuslim.com/i/bn/28",
+      "matched": true
+    },
+    {
+      "chapter": 1,
+      "id": 3,
+      "source": "https://hisnmuslim.com/i/bn/28",
+      "matched": true
+    },
+    {
+      "chapter": 1,
+      "id": 4,
+      "source": "https://hisnmuslim.com/i/bn/28",
+      "matched": true
+    },
+    {
+      "chapter": 6,
+      "id": 10,
+      "source": "https://hisnmuslim.com/i/bn/6",
+      "matched": true
+    },
+    {
+      "chapter": 7,
+      "id": 11,
+      "source": "https://hisnmuslim.com/i/bn/7",
+      "matched": true
+    },
+    {
+      "chapter": 8,
+      "id": 12,
+      "source": "https://hisnmuslim.com/i/bn/8",
+      "matched": true
+    },
+    {
+      "chapter": 2,
+      "id": 5,
+      "source": "https://hisnmuslim.com/i/bn/2",
+      "matched": true
+    },
+    {
+      "chapter": 3,
+      "id": 6,
+      "source": "https://hisnmuslim.com/i/bn/3",
+      "matched": true
+    },
+    {
+      "chapter": 4,
+      "id": 7,
+      "source": "https://hisnmuslim.com/i/bn/4",
+      "matched": true
+    },
+    {
+      "chapter": 4,
+      "id": 8,
+      "source": "https://hisnmuslim.com/i/bn/4",
+      "matched": true
+    },
+    {
+      "chapter": 5,
+      "id": 9,
+      "source": "https://hisnmuslim.com/i/bn/5",
+      "matched": true
+    },
+    {
+      "chapter": 9,
+      "id": 13,
+      "source": "https://hisnmuslim.com/i/bn/9",
+      "matched": true
+    },
+    {
+      "chapter": 9,
+      "id": 14,
+      "source": "https://hisnmuslim.com/i/bn/9",
+      "matched": true
+    },
+    {
+      "chapter": 9,
+      "id": 15,
+      "source": "https://hisnmuslim.com/i/bn/9",
+      "matched": true
+    },
+    {
+      "chapter": 10,
+      "id": 16,
+      "source": "https://hisnmuslim.com/i/bn/10",
+      "matched": true
+    },
+    {
+      "chapter": 10,
+      "id": 17,
+      "source": "https://hisnmuslim.com/i/bn/10",
+      "matched": true
+    },
+    {
+      "chapter": 11,
+      "id": 18,
+      "source": "https://hisnmuslim.com/i/bn/11",
+      "matched": true
+    },
+    {
+      "chapter": 12,
+      "id": 19,
+      "source": "https://hisnmuslim.com/i/bn/12",
+      "matched": true
+    },
+    {
+      "chapter": 13,
+      "id": 20,
+      "source": "https://hisnmuslim.com/i/bn/13",
+      "matched": true
+    },
+    {
+      "chapter": 14,
+      "id": 21,
+      "source": "https://hisnmuslim.com/i/bn/14",
+      "matched": true
+    },
+    {
+      "chapter": 15,
+      "id": 22,
+      "source": "https://hisnmuslim.com/i/bn/15",
+      "matched": true
+    },
+    {
+      "chapter": 15,
+      "id": 23,
+      "source": "https://hisnmuslim.com/i/bn/15",
+      "matched": true
+    },
+    {
+      "chapter": 15,
+      "id": 24,
+      "source": "https://hisnmuslim.com/i/bn/15",
+      "matched": true
+    },
+    {
+      "chapter": 15,
+      "id": 25,
+      "source": "https://hisnmuslim.com/i/bn/15",
+      "matched": true
+    },
+    {
+      "chapter": 15,
+      "id": 26,
+      "source": "https://hisnmuslim.com/i/bn/15",
+      "matched": true
+    },
+    {
+      "chapter": 16,
+      "id": 27,
+      "source": "https://hisnmuslim.com/i/bn/16",
+      "matched": true
+    },
+    {
+      "chapter": 16,
+      "id": 28,
+      "source": "https://hisnmuslim.com/i/bn/16",
+      "matched": true
+    },
+    {
+      "chapter": 16,
+      "id": 29,
+      "source": "https://hisnmuslim.com/i/bn/16",
+      "matched": true
+    },
+    {
+      "chapter": 16,
+      "id": 30,
+      "source": "https://hisnmuslim.com/i/bn/16",
+      "matched": true
+    },
+    {
+      "chapter": 16,
+      "id": 31,
+      "source": "https://hisnmuslim.com/i/bn/16",
+      "matched": true
+    },
+    {
+      "chapter": 16,
+      "id": 32,
+      "source": "https://hisnmuslim.com/i/bn/16",
+      "matched": true
+    },
+    {
+      "chapter": 17,
+      "id": 33,
+      "source": "https://hisnmuslim.com/i/bn/17",
+      "matched": true
+    },
+    {
+      "chapter": 17,
+      "id": 34,
+      "source": "https://hisnmuslim.com/i/bn/17",
+      "matched": true
+    },
+    {
+      "chapter": 17,
+      "id": 35,
+      "source": "https://hisnmuslim.com/i/bn/17",
+      "matched": true
+    },
+    {
+      "chapter": 17,
+      "id": 36,
+      "source": "https://hisnmuslim.com/i/bn/17",
+      "matched": true
+    },
+    {
+      "chapter": 17,
+      "id": 37,
+      "source": "https://hisnmuslim.com/i/bn/17",
+      "matched": true
+    },
+    {
+      "chapter": 18,
+      "id": 38,
+      "source": "https://hisnmuslim.com/i/bn/18",
+      "matched": true
+    },
+    {
+      "chapter": 18,
+      "id": 39,
+      "source": "https://hisnmuslim.com/i/bn/18",
+      "matched": true
+    },
+    {
+      "chapter": 18,
+      "id": 40,
+      "source": "https://hisnmuslim.com/i/bn/18",
+      "matched": true
+    },
+    {
+      "chapter": 19,
+      "id": 41,
+      "source": "https://hisnmuslim.com/i/bn/19",
+      "matched": true
+    },
+    {
+      "chapter": 19,
+      "id": 42,
+      "source": "https://hisnmuslim.com/i/bn/19",
+      "matched": true
+    },
+    {
+      "chapter": 19,
+      "id": 43,
+      "source": "https://hisnmuslim.com/i/bn/19",
+      "matched": true
+    },
+    {
+      "chapter": 19,
+      "id": 44,
+      "source": "https://hisnmuslim.com/i/bn/19",
+      "matched": true
+    },
+    {
+      "chapter": 19,
+      "id": 45,
+      "source": "https://hisnmuslim.com/i/bn/19",
+      "matched": true
+    },
+    {
+      "chapter": 19,
+      "id": 46,
+      "source": "https://hisnmuslim.com/i/bn/19",
+      "matched": true
+    },
+    {
+      "chapter": 19,
+      "id": 47,
+      "source": "https://hisnmuslim.com/i/bn/19",
+      "matched": true
+    },
+    {
+      "chapter": 20,
+      "id": 48,
+      "source": "https://hisnmuslim.com/i/bn/20",
+      "matched": true
+    },
+    {
+      "chapter": 20,
+      "id": 49,
+      "source": "https://hisnmuslim.com/i/bn/20",
+      "matched": true
+    },
+    {
+      "chapter": 21,
+      "id": 50,
+      "source": "https://hisnmuslim.com/i/bn/21",
+      "matched": true
+    },
+    {
+      "chapter": 21,
+      "id": 51,
+      "source": "https://hisnmuslim.com/i/bn/21",
+      "matched": true
+    },
+    {
+      "chapter": 22,
+      "id": 52,
+      "source": "https://hisnmuslim.com/i/bn/22",
+      "matched": true
+    },
+    {
+      "chapter": 23,
+      "id": 53,
+      "source": "https://hisnmuslim.com/i/bn/23",
+      "matched": true
+    },
+    {
+      "chapter": 23,
+      "id": 54,
+      "source": "https://hisnmuslim.com/i/bn/23",
+      "matched": true
+    },
+    {
+      "chapter": 24,
+      "id": 55,
+      "source": "https://hisnmuslim.com/i/bn/24",
+      "matched": true
+    },
+    {
+      "chapter": 24,
+      "id": 56,
+      "source": "https://hisnmuslim.com/i/bn/24",
+      "matched": true
+    },
+    {
+      "chapter": 24,
+      "id": 57,
+      "source": "https://hisnmuslim.com/i/bn/24",
+      "matched": true
+    },
+    {
+      "chapter": 24,
+      "id": 58,
+      "source": "https://hisnmuslim.com/i/bn/24",
+      "matched": true
+    },
+    {
+      "chapter": 24,
+      "id": 59,
+      "source": "https://hisnmuslim.com/i/bn/24",
+      "matched": true
+    },
+    {
+      "chapter": 24,
+      "id": 60,
+      "source": "https://hisnmuslim.com/i/bn/24",
+      "matched": true
+    },
+    {
+      "chapter": 24,
+      "id": 61,
+      "source": "https://hisnmuslim.com/i/bn/24",
+      "matched": true
+    },
+    {
+      "chapter": 24,
+      "id": 62,
+      "source": "https://hisnmuslim.com/i/bn/24",
+      "matched": true
+    },
+    {
+      "chapter": 24,
+      "id": 63,
+      "source": "https://hisnmuslim.com/i/bn/24",
+      "matched": true
+    },
+    {
+      "chapter": 24,
+      "id": 64,
+      "source": "https://hisnmuslim.com/i/bn/24",
+      "matched": true
+    },
+    {
+      "chapter": 24,
+      "id": 65,
+      "source": "https://hisnmuslim.com/i/bn/24",
+      "matched": true
+    },
+    {
+      "chapter": 25,
+      "id": 66,
+      "source": "https://hisnmuslim.com/i/bn/25",
+      "matched": true
+    },
+    {
+      "chapter": 25,
+      "id": 67,
+      "source": "https://hisnmuslim.com/i/bn/25",
+      "matched": true
+    },
+    {
+      "chapter": 25,
+      "id": 68,
+      "source": "https://hisnmuslim.com/i/bn/25",
+      "matched": true
+    },
+    {
+      "chapter": 25,
+      "id": 69,
+      "source": "https://hisnmuslim.com/i/bn/25",
+      "matched": true
+    },
+    {
+      "chapter": 25,
+      "id": 70,
+      "source": "https://hisnmuslim.com/i/bn/25",
+      "matched": true
+    },
+    {
+      "chapter": 25,
+      "id": 71,
+      "source": "https://hisnmuslim.com/i/bn/25",
+      "matched": true
+    },
+    {
+      "chapter": 25,
+      "id": 72,
+      "source": "https://hisnmuslim.com/i/bn/25",
+      "matched": true
+    },
+    {
+      "chapter": 25,
+      "id": 73,
+      "source": "https://hisnmuslim.com/i/bn/25",
+      "matched": true
+    },
+    {
+      "chapter": 26,
+      "id": 74,
+      "source": "https://hisnmuslim.com/i/bn/26",
+      "matched": true
+    }
+  ]
+}

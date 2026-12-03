@@ -1,6 +1,8 @@
 # Tadabbur for Android
 
-A Qur’an reading and reflection app with a 604-page Mushaf, English and Bengali translations, verse-linked occasions of revelation, hadith and tafsir. This Android release packages the final design supplied in **Tadabbur.zip** using Capacitor.
+A Qur’an reading and reflection app with a 604-page Mushaf, English and Bengali translations, verse-linked occasions of revelation, hadith and tafsir, using Capacitor.
+
+The current source contains an **unreleased redesign and API-based reading with on-demand device caching**. The published 1.0.2 APK does not contain these source changes. No Android compilation or installation has been performed for this revision.
 
 [Download the APK](https://github.com/emransm877/tadabbur-android/releases/latest) · [Release notes](RELEASE_NOTES.md) · [Build instructions](docs/BUILD.md)
 
@@ -17,13 +19,17 @@ Built for **Android 5.1 / API 22 or newer**, using Android System WebView. Downl
 | Area | Included |
 | --- | --- |
 | Qur’an | 114 surahs, 6,236 verses and 604 pages; 3D page turns with paper sound, compact icon controls, surah/Juz navigation, reading view and remembered position |
-| Translations | Bundled Saheeh International English and Muhiuddin Khan Bengali; extra translations through public APIs |
+| Translations | The original Saheeh International English and Muhiuddin Khan Bengali fetched from pinned public JSON; extra translations through public APIs |
 | Verse context | Source-excerpt occasion synopses with full reports underneath, verse-linked Bukhari narrations and abridged English Tafsir Ibn Kathir |
-| Hadith | 36,108 narrations across 10 bundled collections, with Arabic audio controls, written transliteration, references and available grading information |
+| Hadith | 36,108 narrations across 10 online collections, with Arabic source text, references and available grading information |
 | Search | Qur’an, hadith, tafsir, occasions, duas and the 99 Names; verse/page shortcuts |
 | Prayer | City selection, calculation method and madhab settings, prayer times and local notification reminders |
 | Daily tools | Qibla direction, Hijri calendar, duas and adhkar, tasbih counter and the 99 Names |
 | Preferences | Translation modes, text size, light/dark/system themes and reciter selection |
+| Design themes | Fifteen app-wide designs with visual previews, immediate application and a saved selection |
+| Pronunciation | Published Quran guides in বাংলা, English, Both or Off, independent of the translation language |
+| Bengali hadith | Eight source editions fetched through the public API; বাংলা / English / Both inside each narration |
+| Updates | Installed-version comparison with the official GitHub release, an after-intro notice for a newer APK-ready release, and manual checks in About |
 
 ## Screenshots
 
@@ -41,29 +47,35 @@ The bundled interface rendered in Chrome at a 393 × 852 phone viewport.
 | --- | --- | --- |
 | ![99 Names](docs/screenshots/names-phone.png) | ![Calendar](docs/screenshots/calendar-phone.png) | ![Qibla](docs/screenshots/qibla-phone.png) |
 
-| Occasions | Arabic reading guide | Hadith audio & transliteration |
-| --- | --- | --- |
-| ![Occasions](docs/screenshots/occasions-phone.png) | ![Arabic guide](docs/screenshots/arabic-guide-phone.png) | ![Hadith Arabic](docs/screenshots/hadith-arabic-phone.png) |
+| Occasions | Arabic hadith |
+| --- | --- |
+| ![Occasions](docs/screenshots/occasions-phone.png) | ![Hadith Arabic](docs/screenshots/hadith-arabic-phone.png) |
 
-## Search the bundled library
+## Search the online library
 
 Search Arabic, English and Bengali words across the Qur’an and its core translations, all ten hadith collections, abridged Tafsir Ibn Kathir, occasion reports, duas and the 99 Names. Dua search also includes supplied chapter titles and transliterations. All entered words are matched against the selected source fields, with Arabic vowel-mark normalization and Arabic/Bengali digit support.
 
-Use references such as `2:255`, `page 42`, `Juz 3`, `Bukhari 1` or `Tirmidhi 3604.02`. Category chips scope the results. Each group shows its full match count and offers **Show more** to browse beyond the first forty results. Previews show the matching source language, and selecting a result opens the specific verse, narration, report, dua or name. Occasion reports expand to their matched passage; tafsir matches reveal the relevant paragraph in the searched offline edition.
+Use references such as `2:255`, `page 42`, `Juz 3`, `Bukhari 1` or `Tirmidhi 3604.02`. Category chips scope the results. Each group shows its full match count and offers **Show more** to browse beyond the first forty results. Previews show the matching source language, and selecting a result opens the specific verse, narration, report, dua or name. Occasion reports expand to their matched passage; tafsir matches reveal the relevant paragraph in the searched original edition.
 
-The phone search screen has a Close button, scrollable category chips and a clear result status. Search reads packaged local content, with a Retry control for a content-loading interruption.
+The phone search screen has a Close button, scrollable category chips and a clear result status. Search fetches the selected collections online, with progress, cancellation and Retry. It processes five source chunks at a time and keeps a bounded 12 MiB session cache in the worker. A first full-library search may download substantial data; select a category to narrow it.
 
 | Search | Arabic hadith matches |
 | --- | --- |
 | ![Search](docs/screenshots/search-phone.png) | ![Arabic search](docs/screenshots/search-arabic-phone.png) |
 
-## Offline and online
+## Online content and local tools
 
-Qur’an text, the two core translations, local tafsir, occasions, hadith library, duas, names, fonts and the interface are packaged in the APK. Reading them does not depend on a remote website. Prayer calculations use the selected location locally.
+Quran reading text, both core translations, the original Ibn Kathir edition, verse-linked occasion/hadith reports, all hadith collections, duas, names and pronunciation guides load from public JSON APIs/image endpoints. The 206 original JSON files were checked byte for byte against the pinned public snapshot to preserve wording and links. They are no longer inside `www`, the APK web bundle. See [the exact source map](docs/reviews/online-api-source-map.md).
 
-Connect to the internet to stream EveryAyah recitations through the end of the selected surah and explore extra translations, tafsir, Bengali hadith translations and HadeethEnc explanations. Pause, resume or stop from the player.
+The interface, fonts, navigation/layout metadata, preferences, city lookup, prayer calculation code, Qibla calculations and tasbih controls remain local. Uncached content requires a connection. Fetched JSON, pronunciation images and requested Dua recordings are stored in a bounded 64 MiB payload cache on the device and reused across sessions. Pinned original editions are cache-first; moving source responses revalidate after 24 hours with cached content remaining available. Least-used content is evicted as needed. Recorded Quran recitation still streams online.
 
-For hadith and other Arabic source passages, enable an Arabic voice in Android?s text-to-speech settings, then tap **Listen to Arabic**. The written transliteration guide follows the supplied Arabic letters and vowel marks. Duas and names retain their supplied transliterations. Qur’an verse popups also offer a letter-based guide alongside recorded recitation.
+The prior corpus was moved unchanged into ignored `test-fixtures/content/data/`, outside Capacitor's web directory. These snapshots are for explicit tests only, never a runtime fallback. For a fresh clone, provision them with `node scripts/prepare-content-fixtures.cjs --all`; source hashes must match before tests accept them. No new Android build or installation has been performed.
+
+Quran pronunciation uses published source editions, not a generated letter conversion. Bengali guides retain the publisher’s original image pixels and reflow them for phone reading. Full hadith and tafsir Arabic passages retain device read-aloud; labels, grades, collectors and counters have no injected audio controls. Device speech is distinct from recorded Quran recitation. Dua cards include published Latin-letter guides where supplied, and source Quran pronunciation in English/Bengali for mapped Quran readings. Full-Dua recordings come from HisnMuslim chapter APIs; only requested recordings are downloaded and cached. Missing or misfiled pronunciation is never filled with generated text.
+
+The Android/desktop app checks the public GitHub release on launch; browser previews offer manual checks. A newer stable version prompts only after the intro, when an APK asset is ready. The button opens the fixed official repository release page. The app does not download or install updates itself. A commit push alone is not an app release: publish a versioned GitHub release containing the signed APK. Google Play distribution requires its own store update path before switching channels.
+
+See [the review checklist](docs/REVIEW-CHECKLIST.md), [source review](docs/reviews/content-source-review.md) and [security/release review](docs/reviews/security-release-review.md) for evidence and pending release gates.
 
 Enable local prayer notifications for a rolling seven-day schedule, refreshed when the app opens or relevant settings change. Qibla tools combine your selected location with supported device compass sensors.
 
@@ -80,3 +92,5 @@ Third-party texts, datasets, fonts and libraries retain their respective rights 
 ## Validation
 
 Android release build and lint completed successfully. APK alignment and v1/v2/v3 signatures passed verification. An independent source/data review confirmed all 206 JSON files, 6,236 unique verses, 114 offline tafsir files, hadith chunks, fonts and libraries. Chrome checks passed for phone navigation, Mushaf page turning, verse search and responsive widths. See [build and validation details](docs/BUILD.md).
+
+Retry now recovers content in the current screen without reloading the document or replaying the intro. The completed intro is skipped on returning startup. The repeated unavailable-transliteration notice was removed from hadith/tafsir controls; original Arabic speech remains available.

@@ -1,0 +1,12 @@
+(()=>{
+ const loading=new Set(),failed=new Set(),status=document.createElement('aside');status.className='content-network-status';status.hidden=true;status.setAttribute('role','status');status.setAttribute('aria-live','polite');
+ status.innerHTML='<span class="content-network-orbit" aria-hidden="true"><i class="content-network-halo"></i><i class="content-network-track"></i><i class="content-network-gem"></i></span><span class="content-network-message"></span><button type="button" aria-label="Content unavailable. Retry content" title="Content unavailable. Retry content" hidden><span aria-hidden="true">↻</span></button><span class="content-network-hint" aria-hidden="true">Content unavailable · retry</span>';
+ let showTimer=null,retrying=false;
+ document.body.append(status);const button=status.querySelector('button'),message=status.querySelector('.content-network-message');
+ button.onclick=async()=>{if(retrying)return;const paths=[...failed];retrying=true;render();try{await window.TadabburRetryContent?.(paths)}catch{paths.forEach(path=>failed.add(path))}finally{retrying=false;render()}};
+ function update(){const error=failed.size>0;status.classList.toggle('content-network-error',error);status.classList.toggle('content-network-retrying',retrying);message.textContent=retrying?'Retrying content…':error?'Content unavailable. Use Retry content to try again.':'Loading content…';button.hidden=!error;button.disabled=retrying;button.setAttribute('aria-busy',String(retrying));button.setAttribute('aria-label',retrying?'Retrying content':'Content unavailable. Retry content');}
+ function render(){const error=failed.size>0;if(!error&&!retrying&&loading.size&&status.hidden){if(!showTimer)showTimer=setTimeout(()=>{showTimer=null;if(loading.size){status.hidden=false;update()}},180);return}clearTimeout(showTimer);showTimer=null;status.hidden=!error&&!loading.size&&!retrying;update();}
+ const visibility=()=>status.classList.toggle('content-network-paused',document.hidden);document.addEventListener('visibilitychange',visibility);visibility();
+ document.addEventListener('tadabbur-content-state',({detail})=>{if(detail.state==='loading'){loading.add(detail.path);failed.delete(detail.path)}else{loading.delete(detail.path);if(detail.state==='error')failed.add(detail.path);else failed.delete(detail.path)}render()});
+ window.addEventListener('unhandledrejection',event=>{if(event.reason?.code==='TADABBUR_CONTENT_UNAVAILABLE')event.preventDefault()});
+})();

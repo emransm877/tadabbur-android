@@ -1,9 +1,10 @@
+const {readFixture}=require('./content-api-fixtures.cjs');
 const assert = require('node:assert/strict');
 const fs = require('node:fs');
 const path = require('node:path');
 const core = require('../www/lib/search-core.js');
 const root = path.resolve('www');
-const load = async file => JSON.parse(fs.readFileSync(path.join(root, file), 'utf8'));
+const load = async file => JSON.parse(readFixture(file));
 const categories = ['quran', 'hadith', 'tafsir', 'asbab', 'duas', 'names'];
 
 (async () => {
@@ -31,6 +32,21 @@ const categories = ['quran', 'hadith', 'tafsir', 'asbab', 'duas', 'names'];
     if (item.t === 'h') assert.equal(typeof item.num, 'number');
     if (item.t === 'f') assert.ok(item.verses.length && item.verses[0] > 0);
   }
+  // Network-style completions arrive out of order. Counts/order must match the source scan.
+  let active=0,maxActive=0;const concurrentEvents=[];
+  await core.search({q:'mercy',cats:Object.fromEntries(categories.map(cat=>[cat,true]))},async file=>{
+    active++;maxActive=Math.max(maxActive,active);
+    try{await new Promise(resolve=>setTimeout(resolve,file.endsWith('0.json')?7:1));return await load(file)}finally{active--}
+  },event=>concurrentEvents.push(event));
+  assert.ok(maxActive>1&&maxActive<=5,'Remote source loads use bounded concurrency of at most five');
+  assert.deepEqual(concurrentEvents.at(-1).errors,[]);
+  for(const category of categories){const result=concurrentEvents.filter(event=>event.cat===category).at(-1);assert.equal(result.n,counts[category]);assert.deepEqual(result.items,groups[category].items,'Completion order does not reorder '+category+' results')}
+  let keepSearching=true,cancelLoads=0;const cancelledEvents=[];
+  await core.search({q:'mercy',cats:{quran:true}},async file=>{
+    cancelLoads++;await new Promise(resolve=>setTimeout(resolve,2));keepSearching=false;return load(file);
+  },event=>cancelledEvents.push(event),()=>keepSearching);
+  assert.ok(cancelLoads>0&&cancelLoads<=5,'Cancellation stops after the in-flight batch');
+  assert.deepEqual(cancelledEvents.filter(event=>event.cat),[],'Cancelled query emits no stale result groups');
   const parts = core.snippet('رَبِّ الْعَالَمِينَ', 'رب');
   assert.equal(core.normalize(parts.match), 'رب');
   assert.equal(core.snippet('x😀 mercy', 'mercy').match, 'mercy');
@@ -51,5 +67,5 @@ const categories = ['quran', 'hadith', 'tafsir', 'asbab', 'duas', 'names'];
   const stopped = [];
   await core.search({ q: 'mercy', cats: { hadith: true } }, load, event => stopped.push(event), () => !cancelled);
   assert.deepEqual(stopped, []);
-  console.log(JSON.stringify({ result: 'PASS', query: 'mercy', independentCounts: counts, bundledFilesRead: files.size, retryAndCancellation: 'passed' }, null, 2));
+  console.log(JSON.stringify({ result: 'PASS', query: 'mercy', independentCounts: counts, fixtureFilesRead: files.size, retryAndCancellation: 'passed', maxConcurrentLoads:maxActive, cancelledBatchLoads:cancelLoads }, null, 2));
 })().catch(error => { console.error(error); process.exitCode = 1; });

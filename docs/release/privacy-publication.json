@@ -1,0 +1,14 @@
+{
+  "checked": "2026-12-04",
+  "project_id": "appgprj_6b11c7923e708191b27a377f296be5a8",
+  "version_id": "appgprj_6b11c7923e708191b27a377f296be5a8~appgver_d2c08ce0fa3c8191886150a7fd1f68ed",
+  "commit_sha": "6a34feabf06d4a8c44ed552a25d2b675f0ce048b",
+  "deployment_id": "appgdep_6b11c813671c8191bca7c842253b2bf6",
+  "status": "succeeded",
+  "url": "https://tadabbur-privacy.superannotat-0952.chatgpt.site",
+  "audience": "public",
+  "contactEmail": "emransm877@gmail.com",
+  "scope": "Privacy policy only; not an Android app release.",
+  "validation": "Fresh unauthenticated Edge browser: HTTP200, correct policy heading and owner email, at320/1280px, no horizontal overflow or page errors. Python urllib request returned HTTP403; bot/client access differs and universal crawler acceptance is not established.",
+  "archiveHash": "sha256:02fad191266eeac9dcaf82d6281fe3c704b9e7d7476b4dcb87798e3c01e6b31a"
+}

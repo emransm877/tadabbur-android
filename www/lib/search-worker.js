@@ -1,5 +1,5 @@
 'use strict';
-importScripts('search-core.js');
+importScripts('content-cache.js', 'content-api.js', 'search-core.js');
 let currentId = 0, load = null;
 self.onmessage = async ({ data }) => {
   currentId = data.id;

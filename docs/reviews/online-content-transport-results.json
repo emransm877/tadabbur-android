@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-04",
+  "scope": "Deterministic API transport, packaging and outage/retry checks",
+  "checks": [
+    {
+      "name": "Original source and package boundaries",
+      "passed": true,
+      "originalFiles": 206
+    },
+    {
+      "name": "API failover, request coalescing and bounded timeout",
+      "passed": true
+    },
+    {
+      "name": "Offline opening and in-place retry recovery",
+      "passed": true,
+      "sameWindow": true,
+      "mainFrameNavigations": 0
+    }
+  ],
+  "externalLimits": [],
+  "passed": true
+}

@@ -1,3 +1,5 @@
+const {appOrigin}=require('./content-api-fixtures.cjs');
+const {routeContentApis}=require('./content-api-fixtures.cjs');
 const { chromium } = require('playwright-core');
 const assert = require('node:assert/strict');
 (async () => {
@@ -18,7 +20,8 @@ const assert = require('node:assert/strict');
       });
       const page = await context.newPage(), errors = [];
       page.on('pageerror', e => errors.push(e.message));
-      await page.goto('http://127.0.0.1:8765/#cover');
+      await routeContentApis(page);
+  await page.goto(appOrigin+'/#cover');
       await page.waitForFunction(() => !document.querySelector('#intro'));
       await page.locator('#startBtn').click();
       await page.locator('[data-k="1:1"]:visible').first().waitFor();
