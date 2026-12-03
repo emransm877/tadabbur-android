@@ -6,7 +6,7 @@ A Qur’an reading and reflection app with a 604-page Mushaf, English and Bengal
 
 ## Install
 
-1. Open the latest release and download **Tadabbur-1.0.0.apk** from **Assets**.
+1. Open the latest release and download **Tadabbur-1.0.1.apk** from **Assets**.
 2. Open it on your Android phone. Allow installation from your browser or file manager if Android asks.
 3. Launch **Tadabbur**. Choose a city for local prayer calculations and Qibla direction. Grant optional location and notification permissions when using those features.
 

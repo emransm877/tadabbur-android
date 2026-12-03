@@ -31,6 +31,7 @@ In another:
 
 ```powershell
 node scripts/smoke.cjs
+node scripts/intro-scroll.cjs
 ```
 
 The script uses installed Google Chrome; set `CHROME_PATH` for another installation path. It writes screenshots under `docs/screenshots/`. Playwright Core is a development dependency and is not bundled in the APK.

@@ -1,44 +1,37 @@
-# Tadabbur 1.0.0 — Android
+# Tadabbur 1.0.1 ? Smooth Intro & Clean Scrolling
 
-First signed Android release using the final supplied **Tadabbur.zip** design.
+Enjoy the full Tadabbur experience with a polished opening animation and clean, swipe-friendly content.
 
-## Download and install
+## Refined in this release
 
-Download **Tadabbur-1.0.0.apk** from the release assets and open it on your phone. Allow installation from your browser or file manager when prompted. **SHA256SUMS.txt** contains the APK checksum; **Tadabbur-1.0.0-source.zip** contains the buildable project source. The release also includes these notes and browser screenshots.
+- A steady intro screen that stays in place throughout the opening animation.
+- Clean screens throughout the app with scrollbar tracks hidden.
+- Natural swipe and wheel scrolling for reading, menus and content panels.
+- Automatic restoration of content scrolling when the intro completes.
 
-Requires Android 5.1 / API 22 or newer and a working Android System WebView. Package: `app.tadabbur.mushaf`; Android version name: `1.0`; version code: `1`. The download and repository tag use semantic version `1.0.0`.
+## Your complete reading experience
 
-## What is included
+- 604-page Qur?an Mushaf, 114 surahs and 6,236 verses.
+- English and Bengali translations, verse-linked occasions, Bukhari citations and abridged Tafsir Ibn Kathir.
+- 36,108 narrations across 10 hadith collections.
+- Prayer times, local prayer reminders, Qibla, Hijri calendar, duas, tasbih and the 99 Names.
+- Search, reading preferences, themes and reciter selection.
 
-- Final home dashboard, animated Qur’an cover, responsive navigation and bundled fonts.
-- 604-page Mushaf with 114 surahs and 6,236 verses; page turning, surah/Juz navigation and remembered reading position.
-- Bundled Saheeh International English and Muhiuddin Khan Bengali Qur’an translations.
-- Verse-linked occasions of revelation, Bukhari citations and abridged English Tafsir Ibn Kathir.
-- Local hadith library: 36,108 narrations in 10 collections, with Arabic, references and available grades.
-- Search across Qur’an, hadith, tafsir, occasions, duas and the 99 Names.
-- Prayer calculations, city selection, Qibla tools, Hijri calendar, duas, tasbih and the 99 Names.
-- Theme, translation, text size and reciter preferences.
+Core reading content is bundled offline. Connect to the internet for recitation and additional online editions and explanations. Prayer reminders use a seven-day schedule refreshed when the app opens or prayer settings change.
 
-## Internet requirements
+## Install
 
-Enjoy bundled core reading content offline. Connect to the internet for recitation, extra translations/tafsir, Bengali hadith translations and HadeethEnc explanations.
+Download **Tadabbur-1.0.1.apk** and open it on your Android phone. This update uses the same signing identity as version 1.0.0 for a compatible in-place update.
 
-## Validation
+Android minimum SDK: 22 (Android 5.1). Package: `app.tadabbur.mushaf`. Version: `1.0.1`; version code: `2`.
 
-- `assembleRelease` and `lintRelease`: passed.
-- APK alignment and v1/v2/v3 signatures: verified.
-- Data: 206 valid JSON files; 6,236 unique verses; 604 pages; 114 offline tafsir files; all hadith chunks, fonts and libraries present.
-- Browser checks at 393 × 852: home, Mushaf opening/page turning, prayer, hadith, duas, tasbih, names, calendar, Qibla navigation and verse-search flow passed without JavaScript errors or missing local assets.
-- Responsive checks at widths 360, 393, 768 and 1280: no document horizontal overflow on the checked screen.
+The release includes the signed APK, buildable source archive, SHA-256 checksums, release notes and phone-sized Chrome screenshots of the bundled design.
 
-## Prayer reminders and screenshots
+## Verified
 
-Enable local prayer notifications for the next seven days, refreshed when the app opens or prayer settings change. Explore the screenshots attached to this release, rendered from the bundled design in Chrome at a phone viewport.
+- Intro regression checks: wheel and touch scrolling stay locked during the intro; both resume after completion; repeat visits preserve scrolling.
+- Scrollbar styles: hidden on the checked app containers.
+- Browser navigation, Qur?an page turning, verse-search flow and responsive layouts: passed.
+- Android release build, lint, APK alignment and signing checks: passed.
 
-## Integrity
-
-APK SHA-256: `11468f513821e605c1a97b95ce616698dc51d1534694e76673e3ed8f92e220c0`
-
-Signing certificate SHA-256: `22188b8bd9e3edd2a11609bf5608994448fbd47539acfc516fa1626898dabfcb`
-
-Signing keys/passwords are excluded from the repository and release assets. Preserve the original signing key securely for compatible future updates. Third-party materials retain their respective rights; see the repository attribution notes.
+Third-party content retains its source attribution and applicable rights. See the repository for feature details and build instructions.
