@@ -32,6 +32,9 @@ In another:
 ```powershell
 node scripts/smoke.cjs
 node scripts/intro-scroll.cjs
+node scripts/page-turn.cjs
+node scripts/reading-features.cjs
+node scripts/arabic-race.cjs
 ```
 
 The script uses installed Google Chrome; set `CHROME_PATH` for another installation path. It writes screenshots under `docs/screenshots/`. Playwright Core is a development dependency and is not bundled in the APK.
@@ -41,3 +44,5 @@ The script uses installed Google Chrome; set `CHROME_PATH` for another installat
 The signed artifact passed compilation, Android lint, APK alignment and signature verification. Chrome checks passed for navigation, page turning, search and responsive layouts. The independent source/data review confirmed the complete local content bundle.
 
 The GitHub Actions workflow builds an unsigned release artifact for build validation. Published installable releases use the app’s dedicated signing identity.
+
+The reading integration check uses a controlled media element and native speech bridge stub to verify surah boundaries, pause/resume/stop, full Arabic payloads and control behavior. The independent source check validates exact excerpts against all 748 occasion reports.

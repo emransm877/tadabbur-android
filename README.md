@@ -16,10 +16,10 @@ Built for **Android 5.1 / API 22 or newer**, using Android System WebView. Downl
 
 | Area | Included |
 | --- | --- |
-| Qur’an | 114 surahs, 6,236 verses and 604 pages; page turning, surah/Juz navigation, reading view and remembered position |
+| Qur’an | 114 surahs, 6,236 verses and 604 pages; 3D page turns with paper sound, compact icon controls, surah/Juz navigation, reading view and remembered position |
 | Translations | Bundled Saheeh International English and Muhiuddin Khan Bengali; extra translations through public APIs |
-| Verse context | Occasions of revelation, verse-linked Bukhari narrations and abridged English Tafsir Ibn Kathir |
-| Hadith | 36,108 narrations across 10 bundled collections, with Arabic, references and available grading information |
+| Verse context | Source-excerpt occasion synopses with full reports underneath, verse-linked Bukhari narrations and abridged English Tafsir Ibn Kathir |
+| Hadith | 36,108 narrations across 10 bundled collections, with Arabic audio controls, written transliteration, references and available grading information |
 | Search | Qur’an, hadith, tafsir, occasions, duas and the 99 Names; verse/page shortcuts |
 | Prayer | City selection, calculation method and madhab settings, prayer times and local notification reminders |
 | Daily tools | Qibla direction, Hijri calendar, duas and adhkar, tasbih counter and the 99 Names |
@@ -41,11 +41,17 @@ The bundled interface rendered in Chrome at a 393 × 852 phone viewport.
 | --- | --- | --- |
 | ![99 Names](docs/screenshots/names-phone.png) | ![Calendar](docs/screenshots/calendar-phone.png) | ![Qibla](docs/screenshots/qibla-phone.png) |
 
+| Occasions | Arabic reading guide | Hadith audio & transliteration |
+| --- | --- | --- |
+| ![Occasions](docs/screenshots/occasions-phone.png) | ![Arabic guide](docs/screenshots/arabic-guide-phone.png) | ![Hadith Arabic](docs/screenshots/hadith-arabic-phone.png) |
+
 ## Offline and online
 
 Qur’an text, the two core translations, local tafsir, occasions, hadith library, duas, names, fonts and the interface are packaged in the APK. Reading them does not depend on a remote website. Prayer calculations use the selected location locally.
 
-Connect to the internet to stream EveryAyah recitations and explore extra translations, tafsir, Bengali hadith translations and HadeethEnc explanations.
+Connect to the internet to stream EveryAyah recitations through the end of the selected surah and explore extra translations, tafsir, Bengali hadith translations and HadeethEnc explanations. Pause, resume or stop from the player.
+
+For hadith and other Arabic source passages, enable an Arabic voice in Android?s text-to-speech settings, then tap **Listen to Arabic**. The written transliteration guide follows the supplied Arabic letters and vowel marks. Duas and names retain their supplied transliterations. Qur?an verse popups also offer a letter-based guide alongside recorded recitation.
 
 Enable local prayer notifications for a rolling seven-day schedule, refreshed when the app opens or relevant settings change. Qibla tools combine your selected location with supported device compass sensors.
 
