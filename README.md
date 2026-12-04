@@ -2,7 +2,7 @@
 
 A Qur’an reading and reflection app with a 604-page Mushaf, English and Bengali translations, verse-linked occasions of revelation, hadith and tafsir, using Capacitor.
 
-**Version 1.1.5** keeps the current and next prayer clearly visible on the home screen, with exact times and selected-city dates. The pair updates at prayer transitions, sunrise and midnight. After sunrise, the current card shows a clear between-prayers state.
+**Version 1.1.6** focuses the current and next prayer inside the original six-card prayer strip. The existing purple and gold highlights stay in view when you open Home or the prayer changes; manual swiping remains under your control. Overnight Isha and Fajr stay adjacent with their correct times.
 
 Includes the full animated intro, exact reading resume, dedicated surah reading and persistent Dua playback introduced in 1.1.4.
 
@@ -10,11 +10,11 @@ Includes the full animated intro, exact reading resume, dedicated surah reading 
 
 ## Google Play edition
 
-A separate Play submission build uses version 1.1.5/code 9 and Google Play In-App Updates. It excludes the GitHub APK installer, installer permission and Firebase update registration. The GitHub edition uses 1.1.5/code 9. See [the Play submission package](docs/release/play-store/README.md) for build evidence, listing assets and account submission steps.
+A separate Play submission build uses version 1.1.6/code 10 and Google Play In-App Updates. It excludes the GitHub APK installer, installer permission and Firebase update registration. The GitHub edition uses 1.1.6/code 10. See [the Play submission package](docs/release/play-store/README.md) for build evidence, listing assets and account submission steps.
 
 ## Install
 
-1. Open the latest release and download **Tadabbur-1.1.5.apk** from **Assets**.
+1. Open the latest release and download **Tadabbur-1.1.6.apk** from **Assets**.
 2. Open it on your Android phone. Allow installation from your browser or file manager if Android asks.
 3. Launch **Tadabbur**. Choose a city for local prayer calculations and Qibla direction. Grant optional location and notification permissions when using those features.
 
@@ -29,7 +29,7 @@ Built for **Android 5.1 / API 22 or newer**, using Android System WebView. Downl
 | Verse context | Source-excerpt occasion synopses with full reports underneath, verse-linked Bukhari narrations and abridged English Tafsir Ibn Kathir |
 | Hadith | 36,108 narrations across 10 online collections, with Arabic source text, references and available grading information |
 | Search | Qur’an, hadith, tafsir, occasions, duas and the 99 Names; verse/page shortcuts |
-| Prayer | Always-visible current/next cards with city-local dates, full daily schedule, calculation method and madhab settings, and local notification reminders |
+| Prayer | Current/next focus in the original prayer strip, full daily schedule, calculation method and madhab settings, and local notification reminders |
 | Daily tools | Qibla direction, Hijri calendar, duas and adhkar, tasbih counter and the 99 Names |
 | Continue reading | A 3D home card with reading-specific progress, exact Quran/hadith/Dua/context positions and recent activity shortcuts |
 | Preferences | Translation modes, text size, light/dark/system themes and reciter selection |
@@ -58,7 +58,7 @@ The bundled interface rendered in Chrome at a 393 × 852 phone viewport.
 | --- | --- |
 | ![Occasions](docs/screenshots/occasions-phone.png) | ![Hadith Arabic](docs/screenshots/hadith-arabic-phone.png) |
 
-![Current and next prayer cards](docs/screenshots/current-next-prayer.png)
+![Current and next focus in the prayer strip](docs/screenshots/current-next-prayer.png)
 
 ## Search the online library
 
@@ -90,7 +90,7 @@ Enable update alerts in About to opt into Firebase Cloud Messaging. Publishing a
 
 Checks use GitHub release metadata with an owner-controlled backup release feed when the API is unavailable. Download URLs must match the official repository and release tag. Keep `www/data/latest-release.json` synchronized with published stable assets; update or withdraw it together with a release.
 
-For installations of 1.0.0–1.0.2, download and install 1.1.5 once over the existing app. Those earlier binaries predate the update checker. Once the checker is installed, newer stable APK-ready releases can request the next update in the app when it checks online. Browser design previews remain dismissible.
+For installations of 1.0.0–1.0.2, download and install 1.1.6 once over the existing app. Those earlier binaries predate the update checker. Once the checker is installed, newer stable APK-ready releases can request the next update in the app when it checks online. Browser design previews remain dismissible.
 
 See [the review checklist](docs/REVIEW-CHECKLIST.md), [source review](docs/reviews/content-source-review.md) and [security/release review](docs/reviews/security-release-review.md) for evidence and pending release gates.
 

@@ -1,0 +1,35 @@
+{
+  "version": "1.1.6",
+  "versionCode": 10,
+  "package": "app.tadabbur.mushaf",
+  "sourceBase": "cfaa284",
+  "apkSha256": "09f88255f1b5dd431f0bf77d71ef1a37af7bbed9381a3bba308931512109c753",
+  "apkBytes": 5431184,
+  "certificateSha256": "22188b8bd9e3edd2a11609bf5608994448fbd47539acfc516fa1626898dabfcb",
+  "packagedGithubFiles": 61,
+  "nativeTests": [
+    {
+      "suite": "app.tadabbur.mushaf.UpdatePolicyTest",
+      "tests": 2
+    },
+    {
+      "suite": "com.getcapacitor.myapp.ExampleUnitTest",
+      "tests": 1
+    }
+  ],
+  "checks": [
+    "Github and Play release compile and lint",
+    "native unit tests",
+    "original signing certificate and APK v1/v2/v3 signatures",
+    "zipalign P16",
+    "exact packaged Github web comparison",
+    "only original six prayer cards; extra cards removed",
+    "75 theme/viewport focus checks",
+    "current/next focus, sunrise, midnight and overnight times",
+    "manual horizontal browsing preserved",
+    "independent source and screenshot review",
+    "browser runtime of extracted signed APK assets: six original cards, focus, dates and manual scroll"
+  ],
+  "date": "2026-12-04",
+  "timezone": "Asia/Dhaka"
+}
