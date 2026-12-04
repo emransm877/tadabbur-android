@@ -26,7 +26,7 @@ function prepare(input,output){
  // Do not offer unsupported update design previews in the store edition.
  fs.writeFileSync(htmlFile,html);
  const noticesFile=path.join(output,'data/app-notices.json'),notices=JSON.parse(fs.readFileSync(noticesFile,'utf8'));
- notices.version='1.1.2';notices.distribution='Google Play';
+ notices.version=JSON.parse(fs.readFileSync(path.resolve(__dirname,'../package.json'),'utf8')).version;notices.distribution='Google Play';
  notices.libraries=notices.libraries.filter(item=>!['AndroidX WorkManager','Firebase Cloud Messaging for Android'].includes(item.name));
  notices.libraries.push({name:'Google Play In-App Updates',version:'2.1.0',license:'Google Play Core SDK Terms of Service',url:'https://developer.android.com/guide/playcore#license',text:'Google Play In-App Updates is distributed under the Google Play Core Software Development Kit Terms of Service. The SDK provides Google Play-managed app updates. See https://developer.android.com/guide/playcore#license for the applicable terms.'});
  notices.contact.privacyUrl='https://emransm877.github.io/tadabbur-android/privacy-play.html';

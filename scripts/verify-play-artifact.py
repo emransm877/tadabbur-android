@@ -10,6 +10,8 @@ import xml.etree.ElementTree as ET
 import zipfile
 
 bundle, public, tool, receipt = map(Path, sys.argv[1:5])
+expected_version = sys.argv[5] if len(sys.argv) > 5 else '1.1.2'
+expected_code = int(sys.argv[6]) if len(sys.argv) > 6 else 6
 java_bin = Path(os.environ['JAVA_HOME']) / 'bin'
 exe = '.exe' if os.name == 'nt' else ''
 
@@ -25,8 +27,8 @@ manifest_text = run('java', '-jar', tool, 'dump', 'manifest', '--bundle=' + str(
 manifest = ET.fromstring(manifest_text)
 android = '{http://schemas.android.com/apk/res/android}'
 assert manifest.attrib['package'] == 'app.tadabbur.mushaf'
-assert manifest.attrib[android + 'versionCode'] == '6'
-assert manifest.attrib[android + 'versionName'] == '1.1.2'
+assert manifest.attrib[android + 'versionCode'] == str(expected_code)
+assert manifest.attrib[android + 'versionName'] == expected_version
 sdk = manifest.find('uses-sdk')
 assert sdk.attrib[android + 'minSdkVersion'] == '22'
 assert sdk.attrib[android + 'targetSdkVersion'] == '36'
@@ -53,7 +55,7 @@ with zipfile.ZipFile(bundle) as archive:
     assert not any(name.startswith('base/lib/') for name in names), 'Review native libraries for page-size compatibility'
     assert not any(name.endswith(('.p12', '.jks', 'google-services.json', 'tadabbur-updates-key.json')) for name in names)
 result = {
-    'package': 'app.tadabbur.mushaf', 'versionName': '1.1.2', 'versionCode': 6,
+    'package': 'app.tadabbur.mushaf', 'versionName': expected_version, 'versionCode': expected_code,
     'minSdk': 22, 'targetSdk': 36, 'aabBytes': bundle.stat().st_size,
     'aabSha256': hashlib.sha256(bundle.read_bytes()).hexdigest(), 'certificateSha256': fingerprint,
     'packagedPublicFiles': len(expected), 'permissions': sorted(permissions),

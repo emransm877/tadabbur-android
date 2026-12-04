@@ -1,0 +1,34 @@
+{
+  "version": "1.1.3",
+  "versionCode": 7,
+  "package": "app.tadabbur.mushaf",
+  "sourceBase": "fd162d2",
+  "apkSha256": "519fdd78e5a99b4b57cc0dde077f9904872aa0cbd6107be4929b87284a67f1d8",
+  "apkBytes": 5418731,
+  "certificateSha256": "22188b8bd9e3edd2a11609bf5608994448fbd47539acfc516fa1626898dabfcb",
+  "packagedGithubFiles": 61,
+  "layoutCases": 105,
+  "layoutViewports": [
+    "320x568",
+    "393x700",
+    "844x390",
+    "900x500",
+    "980x390",
+    "981x390",
+    "1280x800"
+  ],
+  "checks": [
+    "settings panel bounds and full final-control reachability in all fifteen themes",
+    "open panel resize",
+    "Github and Play release compile and lint",
+    "Github native unit tests",
+    "zipalign-P16",
+    "APK signature verification",
+    "exact packaged Github file comparison",
+    "Play bundle validation and universal APK generation",
+    "exact packaged Play file comparison",
+    "independent CSS and screenshot review"
+  ],
+  "date": "2026-12-04",
+  "timezone": "Asia/Dhaka"
+}

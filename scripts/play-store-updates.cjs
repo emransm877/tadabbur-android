@@ -4,7 +4,7 @@ const {chromium}=require('playwright-core'),{appOrigin,routeContentApis}=require
 const assets=path.resolve(process.env.TADABBUR_PLAY_ASSETS||'../../audit/play-web/public');
 for(const file of ['lib/app-updates.js','lib/native-updates.js','lib/update-designs.js','data/update-channel.json','data/latest-release.json'])assert.equal(fs.existsSync(path.join(assets,file)),false,'Play bundle excludes '+file);
 const html=fs.readFileSync(path.join(assets,'index.html'),'utf8');assert.ok(html.includes('lib/play-updates.js'));assert.ok(!html.includes('src="lib/app-updates.js"'));
-assert.equal(JSON.parse(fs.readFileSync(path.join(assets,'data/app-notices.json'))).version,'1.1.2');
+assert.equal(JSON.parse(fs.readFileSync(path.join(assets,'data/app-notices.json'))).version,require('../package.json').version);
 (async()=>{
  const browser=await chromium.launch({executablePath:process.env.CHROME_PATH||'C:/Program Files/Google/Chrome/Application/chrome.exe',headless:true});
  try{

@@ -1,11 +1,11 @@
 {
   "package": "app.tadabbur.mushaf",
-  "versionName": "1.1.2",
-  "versionCode": 6,
+  "versionName": "1.1.3",
+  "versionCode": 7,
   "minSdk": 22,
   "targetSdk": 36,
-  "aabBytes": 4351542,
-  "aabSha256": "09266cc9e05e6145087e665bb5fe3fdfe82bc9babb5f5f310edb134cabc3f582",
+  "aabBytes": 4351763,
+  "aabSha256": "6a8d763c3b4dfd290d3a771e6beeeae482293243352d59cfbdd3c6e5f890df91",
   "certificateSha256": "22188b8bd9e3edd2a11609bf5608994448fbd47539acfc516fa1626898dabfcb",
   "packagedPublicFiles": 53,
   "permissions": [

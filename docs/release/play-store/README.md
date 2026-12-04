@@ -1,6 +1,6 @@
 # Tadabbur Google Play submission package
 
-The Play edition is version **1.1.2**, version code **6**, package `app.tadabbur.mushaf`, minimum API 22 and target API 36. It uses Google Play In-App Updates and contains no direct APK installer, GitHub update scripts or Firebase messaging SDK. The GitHub edition remains version 1.1.1/code 5 with its existing update mechanisms.
+The Play edition is version **1.1.3**, version code **7**, package `app.tadabbur.mushaf`, minimum API 22 and target API 36. It uses Google Play In-App Updates and contains no direct APK installer, GitHub update scripts or Firebase messaging SDK. The GitHub edition remains version 1.1.3/code 7 with its existing update mechanisms.
 
 ## Included material
 
@@ -15,7 +15,7 @@ The 30 source/browser regression suites passed, including pinned corpus integrit
 
 1. Create/select the app in the owner's verified Play Console account. Use the accurate account identity, `emransm877@gmail.com` support address and the target audience/content rating chosen by the owner.
 2. Enroll in Play App Signing. To preserve in-place compatibility with existing GitHub installs, arrange to use the original Tadabbur app-signing key. Google may request an encrypted PEPK export using a Console-provided encryption key. The included public certificate is safe to upload; the private signing key is never included in this package. Choosing a different app-signing key changes cross-channel compatibility.
-3. Upload `Tadabbur-1.1.2-play.aab` to **Internal testing** first. Verify the Play-delivered build, updater ownership, reminders, speech, audio and location permissions through that track. Complete the pre-launch report and address actionable failures.
+3. Upload `Tadabbur-1.1.3-play.aab` to **Internal testing** first. Verify the Play-delivered build, updater ownership, reminders, speech, audio and location permissions through that track. Complete the pre-launch report and address actionable failures.
 4. Enter listing text and images, the live Play privacy URL, ads declaration, app access, content rating, target audience and Data safety answers based on actual provider practices and owner confirmations.
 5. For personal accounts subject to Google's closed-testing requirement, complete the required twelve continuous opted-in testers for fourteen days, then apply for production access. Console eligibility and review decide when production becomes available.
 6. Use a staged production rollout after access is granted, and retain an increasing version code and the app-signing identity for future releases.
