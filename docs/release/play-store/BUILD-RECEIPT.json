@@ -1,11 +1,11 @@
 {
   "package": "app.tadabbur.mushaf",
-  "versionName": "1.1.4",
-  "versionCode": 8,
+  "versionName": "1.1.5",
+  "versionCode": 9,
   "minSdk": 22,
   "targetSdk": 36,
-  "aabBytes": 4364379,
-  "aabSha256": "3f76c2e1e713c6ab86e2ec7c9d4673720b1c42a7601dc05f54f2a1a32ecfee8a",
+  "aabBytes": 4365188,
+  "aabSha256": "0d8b4dfb0d7b4c70672bbd4f350cb782c7904a63bdb9a64329dd250be0773868",
   "certificateSha256": "22188b8bd9e3edd2a11609bf5608994448fbd47539acfc516fa1626898dabfcb",
   "packagedPublicFiles": 55,
   "permissions": [
@@ -27,8 +27,7 @@
     "exact packaged Play web file comparison",
     "installer permission and GitHub update code absent",
     "Firebase Messaging/Analytics and ads SDK absent",
-    "no bundled native libraries",
-    "signed Play bundle universal APK generation"
+    "no bundled native libraries"
   ],
   "date": "2026-12-04",
   "timezone": "Asia/Dhaka"

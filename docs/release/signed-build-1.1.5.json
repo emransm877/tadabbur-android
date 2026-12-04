@@ -1,0 +1,34 @@
+{
+  "version": "1.1.5",
+  "versionCode": 9,
+  "package": "app.tadabbur.mushaf",
+  "sourceBase": "014e266",
+  "apkSha256": "660f143f723ca256c3590040512ff8d7f30253264cd288c5b4eca46bb53d9312",
+  "apkBytes": 5431184,
+  "certificateSha256": "22188b8bd9e3edd2a11609bf5608994448fbd47539acfc516fa1626898dabfcb",
+  "packagedGithubFiles": 61,
+  "nativeTests": [
+    {
+      "suite": "app.tadabbur.mushaf.UpdatePolicyTest",
+      "tests": 2
+    },
+    {
+      "suite": "com.getcapacitor.myapp.ExampleUnitTest",
+      "tests": 1
+    }
+  ],
+  "checks": [
+    "Github and Play release compile and lint",
+    "native unit tests",
+    "original signing certificate and APK v1/v2/v3 signatures",
+    "zipalign P16",
+    "exact packaged Github web comparison",
+    "75 theme/viewport prayer card checks",
+    "prayer, sunrise, overnight and selected-location midnight transitions",
+    "independent source and screenshot review",
+    "reminder scheduling regression",
+    "browser runtime of signed APK assets: current/next, sunrise, overnight, midnight and all 15 themes"
+  ],
+  "date": "2026-12-04",
+  "timezone": "Asia/Dhaka"
+}
