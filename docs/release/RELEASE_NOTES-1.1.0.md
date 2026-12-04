@@ -9,12 +9,12 @@ A refreshed reading interface with fast on-device caching, published pronunciati
 - One Dua card at a time with left/right swipe, accessible navigation buttons and a short perspective transition. Longer passages scroll inside their card. Full pill search and audio buttons.
 - Compact glowing loading ring; Retry recovers the current screen without reloading the app or replaying the intro.
 - Prayer and daily reminder controls, source notices, support contact and privacy information.
-- Official GitHub update checks after startup and in About, with randomized themed release dialogs. Download and installation remain user-controlled.
+- Official GitHub update checks at startup, resume, periodically while active, and manually in About. Newer stable releases with verified official APK downloads show a required themed notice. Download and installation remain user-controlled through Android.
 
 ## Updating existing installations
 
 Package: `app.tadabbur.mushaf`. Version name: `1.1.0`. Version code: `4`.
 
-The published 1.0.2 APK has no in-app update checker. It cannot receive a new popup remotely; users of that version need the new compatible signed APK through the release download. Once the new updater is installed, it can announce future published releases when the app checks. A release does not silently install or guarantee a push notification to every older installation.
+Install the signed 1.1.0 APK over versions 1.0.0–1.0.2 for a compatible update using the original signing identity. Those older binaries predate the update checker, so this first migration uses the release download. Version 1.1.0 includes the required-update checker for future stable APK-ready releases when it checks online.
 
-Source/API availability and publisher terms apply. This release makes no claim of Google Play, Play Protect or Chrome approval.
+Release assets include the signed APK, source archive, SHA-256 checksums and release notes. Source attribution and publisher terms remain attached to the reading content.

@@ -50,6 +50,7 @@ node scripts/mushaf-opening.cjs
 node scripts/ui-directions.cjs
 node scripts/design-settings.cjs
 node scripts/app-updates.cjs
+node scripts/required-updates.cjs
 node scripts/update-designs.cjs
 ```
 
@@ -59,7 +60,7 @@ The script uses installed Google Chrome; set `CHROME_PATH` for another installat
 
 Browser/Node checks cover navigation, page turning, search, responsive layouts, source-backed pronunciation, offline Bengali hadith, reminder scheduling with a mocked native bridge, saved design selection and update checks. See the dated review checklist for the actual results.
 
-Version 1.1.0/code 4 now passes release compilation and APK alignment. App lint has zero errors and 27 warnings; the notification plugin has zero errors and 12 warnings after a reproducible permission guard. Eight existing Capacitor core baseline findings remain documented. The unsigned APK is 4,368,289 bytes, has no ELF libraries, and contains all 56 current web assets byte for byte. Signing, actual-device runtime checks, installation/update behavior and store/browser reputation checks remain unverified. The original private signing key is unavailable, so no compatible signed update has been published. See [the build review](reviews/native-build-review.md) and [machine receipt](reviews/native-build-receipt.json).
+Version 1.1.0/code 4 passes release compilation and lint. The signed release uses the original Tadabbur certificate, preserving update compatibility with 1.0.x. APK alignment, signing schemes, package/version and packaged web assets are verified during release preparation. The earlier unsigned-build review remains a historical record; see [the signed release receipt](release/BUILD-1.1.0.md) for this publication.
 
 The GitHub Actions workflow builds an unsigned release artifact for build validation. Published installable releases use the app’s dedicated signing identity.
 

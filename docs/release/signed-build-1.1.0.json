@@ -1,0 +1,21 @@
+{
+  "version": "1.1.0",
+  "versionCode": 4,
+  "package": "app.tadabbur.mushaf",
+  "sourceBase": "70717f0",
+  "apkSha256": "913fe60189c0d0fa2c6747208e633b4aec9234693c67d6d996dbd2c25a83e17d",
+  "apkBytes": 4422444,
+  "certificateSha256": "22188b8bd9e3edd2a11609bf5608994448fbd47539acfc516fa1626898dabfcb",
+  "packagedWebFiles": 56,
+  "checks": [
+    "assembleRelease",
+    "lintRelease",
+    "zipalign-P16",
+    "apksigner-v1-v2-v3",
+    "required-update-browser-scenarios",
+    "optional-update-compatibility",
+    "packaged-web-file-byte-comparison"
+  ],
+  "date": "2026-12-04",
+  "timezone": "Asia/Dhaka"
+}

@@ -1,4 +1,5 @@
 {
   "channel": "github",
-  "repository": "emransm877/tadabbur-android"
+  "repository": "emransm877/tadabbur-android",
+  "requireLatest": true
 }
