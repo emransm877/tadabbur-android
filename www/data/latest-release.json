@@ -1,15 +1,15 @@
 {
-  "tag_name": "v1.1.5",
+  "tag_name": "v1.1.6",
   "draft": false,
   "prerelease": false,
-  "body": "# Tadabbur 1.1.5\r\n\r\nYour current and next prayer, clearly visible at a glance.\r\n\r\n- A purple Current card and gold Next card stay together above the full prayer-time strip.\r\n- Each card shows the prayer name, Arabic name, time and Today, Yesterday or Tomorrow as appropriate for the selected city.\r\n- The cards update automatically at prayer changes, sunrise and midnight.\r\n- After sunrise, a Between prayers state replaces Fajr as the current display.\r\n- Overnight Isha and next-morning Fajr use their actual dates; the daily strip highlights only matching times for that day.\r\n- Verified across all fifteen themes, five screen sizes, prayer boundaries and different device/city timezones.\r\n\r\nIncludes the full animated intro, exact Quran/hadith/Dua reading resume, dedicated surah reading and persistent chapter audio playback from 1.1.4.\r\n\r\n## Downloads\r\n\r\n**Tadabbur-1.1.5.apk** is the signed Android app. Install over your existing Tadabbur app to keep your saved settings and reading positions.\r\n\r\n**Tadabbur-1.1.5-play.aab** is the separate Google Play submission bundle for Play Console.\r\n\r\nBoth editions use version 1.1.5, build 9, and the original Tadabbur signing identity. The GitHub edition includes verified in-app updates and update alerts for eligible older installations. SHA256SUMS.txt provides the artifact checksums.\r\n",
+  "body": "# Tadabbur 1.1.6\r\n\r\nCurrent and next prayer in focus, within the original prayer strip.\r\n\r\n- The home screen uses the original six prayer-time cards, with their compact layout.\r\n- Purple marks the current prayer and gold marks the next prayer.\r\n- Opening Home, resizing the screen or reaching the next prayer brings both highlighted cards into view.\r\n- Swipe freely through the other times without the strip snapping back on each countdown tick.\r\n- Overnight Isha and next-morning Fajr stay next to each other with their actual times.\r\n- The full daily prayer schedule remains available through View all.\r\n- Verified across all fifteen themes, five screen sizes, sunrise, prayer transitions, midnight and different device/city timezones.\r\n\r\nIncludes the full animated intro, exact Quran/hadith/Dua reading resume, dedicated surah reading and persistent Dua chapter playback.\r\n\r\n## Downloads\r\n\r\n**Tadabbur-1.1.6.apk** is the signed Android app. Install over your existing Tadabbur app to keep settings and reading positions.\r\n\r\n**Tadabbur-1.1.6-play.aab** is the separate Google Play submission bundle for Play Console.\r\n\r\nBoth editions use version 1.1.6, build 10, and the original Tadabbur signing identity. The GitHub edition includes verified in-app updates and update alerts for eligible older installations. SHA256SUMS.txt provides the artifact checksums.\r\n",
   "assets": [
     {
-      "name": "Tadabbur-1.1.5.apk",
+      "name": "Tadabbur-1.1.6.apk",
       "state": "uploaded",
       "size": 5431184,
-      "browser_download_url": "https://github.com/emransm877/tadabbur-android/releases/download/v1.1.5/Tadabbur-1.1.5.apk",
-      "digest": "sha256:660f143f723ca256c3590040512ff8d7f30253264cd288c5b4eca46bb53d9312"
+      "browser_download_url": "https://github.com/emransm877/tadabbur-android/releases/download/v1.1.6/Tadabbur-1.1.6.apk",
+      "digest": "sha256:09f88255f1b5dd431f0bf77d71ef1a37af7bbed9381a3bba308931512109c753"
     }
   ]
 }
