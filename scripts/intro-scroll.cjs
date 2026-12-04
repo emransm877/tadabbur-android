@@ -43,10 +43,15 @@ const assert = require('node:assert/strict');
     assert.ok(await page.evaluate(top => scrollY > top, beforeSwipe), 'Swipe scrolling resumes after the intro');
     await page.reload({ waitUntil: 'domcontentloaded' });
     await page.waitForTimeout(250);
-    assert.equal(await page.locator('#intro').count(), 0, 'Repeat web visit skips the intro');
+    assert.equal(await page.locator('#intro').count(), 1, 'Repeat launch restores the full intro');
+    const repeatedPosition = await page.evaluate(() => scrollY);
+    await page.mouse.wheel(0, 400);
+    await page.waitForTimeout(150);
+    assert.equal(await page.evaluate(() => scrollY), repeatedPosition, 'Repeat intro keeps the restored page position locked');
+    await page.waitForFunction(() => !document.querySelector('#intro'));
     await page.mouse.wheel(0, 400);
     await page.waitForTimeout(200);
-    assert.ok(await page.evaluate(() => scrollY > 0), 'Skipped intro leaves normal scrolling enabled');
-    console.log('PASS: intro blocks wheel and touch scrolling; scrolling resumes after completion and on repeat visits.');
+    assert.ok(await page.evaluate(() => scrollY > 0), 'Normal scrolling resumes after the repeated intro');
+    console.log('PASS: full intro repeats on launch, blocks wheel and touch scrolling, and restores scrolling after completion.');
   } finally { await browser.close(); }
 })().catch(e => { console.error(e); process.exitCode = 1; });

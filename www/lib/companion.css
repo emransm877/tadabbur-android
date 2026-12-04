@@ -51,7 +51,10 @@
 .companion-counts small{display:block;font-size:9px;line-height:1.5;color:var(--muted);margin-top:5px}
 .companion-menu-links{display:flex;flex-wrap:wrap;gap:6px;grid-column:1/-1;padding:9px 4px 0;border-top:1px solid var(--line)}
 #sheet .companion-menu-links button{flex:1;min-height:38px;padding:7px 5px;background:transparent;font-size:10px;white-space:normal;border-radius:10px}
-#pop .companion-menu-links{margin-top:14px}
-#pop .companion-menu-links button{padding:8px;border:0;color:var(--accent);font:600 11px var(--f-ui);background:var(--accent-soft);border-radius:10px;cursor:pointer}
+#pop .companion-menu-links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:14px;padding:14px 0 0}
+#pop .companion-menu-links button{display:flex;align-items:center;justify-content:center;box-sizing:border-box;width:100%;min-width:0;min-height:44px;margin:0;padding:10px 8px;line-height:1.5;white-space:normal;text-align:center;border:0;color:var(--accent);font:600 11px var(--f-ui);background:var(--accent-soft);border-radius:10px;cursor:pointer}
 .companion-page button:focus-visible,.companion-details summary:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
 @media(prefers-reduced-motion:reduce){.reminder-switch span,.reminder-switch span:after{transition:none}}
+
+#pop .companion-menu-links button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+@media(max-width:360px){#pop .companion-menu-links{grid-template-columns:minmax(0,1fr)}}

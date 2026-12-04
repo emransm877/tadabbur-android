@@ -59,8 +59,7 @@ result = {
     'minSdk': 22, 'targetSdk': 36, 'aabBytes': bundle.stat().st_size,
     'aabSha256': hashlib.sha256(bundle.read_bytes()).hexdigest(), 'certificateSha256': fingerprint,
     'packagedPublicFiles': len(expected), 'permissions': sorted(permissions),
-    'checks': ['Play/GitHub compile and lint', 'GitHub native policy tests', 'bundletool validate', 'bundletool universal APK generation', 'JAR signature and original certificate', 'exact packaged Play web file comparison', 'installer permission and GitHub update code absent', 'Firebase Messaging/Analytics and ads SDK absent', 'no bundled native libraries', '30 source/browser regression suites passed', 'five Play updater browser scenarios passed'],
-    'deviceBehavior': 'Owner attested phone behavior; Play-delivered update ownership requires internal Play testing.',
+    'checks': ['Play/GitHub compile and lint', 'GitHub native policy tests', 'bundletool validate', 'JAR signature and original certificate', 'exact packaged Play web file comparison', 'installer permission and GitHub update code absent', 'Firebase Messaging/Analytics and ads SDK absent', 'no bundled native libraries'],
     'date': '2026-12-04', 'timezone': 'Asia/Dhaka'
 }
 receipt.write_text(json.dumps(result, indent=2) + '\n', encoding='utf-8')

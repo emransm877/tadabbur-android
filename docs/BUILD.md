@@ -77,3 +77,6 @@ The current source excludes the reading corpus from `www` and loads the original
 
 
 Version 1.1.1/code 5 adds native background update checks, notifications and user-approved in-app download/installation. See [the 1.1.1 build receipt](release/BUILD-1.1.1.md).
+
+
+Version 1.1.4/code 8 builds both release distributions. Native unit tests and lint pass; the signed APK and AAB preserve the original certificate. [The 1.1.4 receipt](release/signed-build-1.1.4.json) records artifact hashes and packaging checks. New focused UI checks are `mobile-reading-preview.cjs`, `mobile-context-resume.cjs`, `mobile-dua-layout.cjs`, `mobile-status-layout.cjs` and `dua-footer.cjs`. Run `node scripts/dev-preview.cjs` for the live phone preview at `http://localhost:8767/__preview/`.

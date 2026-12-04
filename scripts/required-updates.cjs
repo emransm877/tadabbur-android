@@ -25,7 +25,7 @@ const releaseFor=tag=>({tag_name:tag,draft:false,prerelease:false,body:'A newer 
    await context.addInitScript(({version,otherDialog})=>{
     localStorage.setItem('tdb.pron','"off"');localStorage.setItem('tdb.hlang','"en"');
     localStorage.setItem('tdb.update.dismissed',JSON.stringify({tag:'v1.1.0',at:Date.now()}));
-    window.__appListeners={};window.Capacitor={isNativePlatform:()=>true,Plugins:{App:{getInfo:async()=>({version}),addListener:async(name,callback)=>{window.__appListeners[name]=callback;return{remove:async()=>{}}}}}};
+    window.__appListeners={};window.Capacitor={isNativePlatform:()=>true,Plugins:{App:{getInfo:async()=>({version}),addListener:async(name,callback)=>{const previous=window.__appListeners[name];const listener=event=>{previous?.(event);callback(event)};window.__appListeners[name]=listener;return{remove:async()=>{if(window.__appListeners[name]===listener)window.__appListeners[name]=previous}}}}}};
     if(otherDialog)addEventListener('DOMContentLoaded',()=>{const other=document.createElement('dialog');other.id='otherDialog';other.textContent='Another app panel';document.body.append(other);other.showModal()});
    },{version:test.current,otherDialog:test.otherDialog});
    const page=await context.newPage(),errors=[];page.on('pageerror',error=>{errors.push(error.message);console.error('Browser:',error.message)});

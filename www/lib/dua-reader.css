@@ -3,3 +3,63 @@
 #duaQ{border-radius:999px;padding-inline:19px;min-height:48px;box-shadow:inset 0 2px 5px #21133d08,0 2px 0 var(--glass-edge)}
 .dua-audio .dua-audio-play,.dua-audio .dua-audio-stop,#duav .arabic-tools button{border-radius:999px}
 .dua-deck-active{display:flex;flex-direction:column;gap:10px;min-height:260px;overflow:hidden}.dua-deck-active>.crumbs{margin:0;flex:none;font-size:11px;white-space:nowrap;overflow:hidden}.dua-deck-active>.crumbs>span:last-child{overflow:hidden;text-overflow:ellipsis}.dua-deck-active>.vhead{margin:0;flex:none}.dua-deck-active>.vhead h1{font-size:clamp(18px,4.8vw,26px);line-height:1.3;margin:3px 0;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}.dua-deck-active>.vhead p{font-size:11px;line-height:1.5;margin:3px 0;display:-webkit-box;-webkit-line-clamp:1;-webkit-box-orient:vertical;overflow:hidden}.dua-deck-nav{display:flex;align-items:center;justify-content:space-between;gap:12px;flex:none}.dua-deck-nav button{height:44px;width:54px;border:1px solid var(--line-2);border-radius:999px;color:var(--accent);background:linear-gradient(145deg,var(--panel),var(--accent-soft));box-shadow:inset 0 1px 0 var(--glass-edge),0 3px 0 var(--line),0 5px 12px #21133d12;font-size:22px;cursor:pointer}.dua-deck-nav button:disabled{opacity:.3;cursor:default;box-shadow:none}.dua-deck-nav button:active{transform:translateY(2px)}.dua-deck-nav button:focus-visible,.dua-deck-stage:focus-visible{outline:2px solid var(--accent);outline-offset:-3px}.dua-deck-nav>span{font:600 11px var(--f-ui);letter-spacing:.05em;color:var(--muted)}.dua-deck-stage{flex:1;min-height:0;perspective:1000px;border-radius:20px;overflow:hidden;padding:2px 2px 5px;touch-action:pan-y}.dua-deck-stage>.dua{height:100%;margin:0;overflow-y:auto;overflow-x:hidden;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:var(--line-2) transparent;transform-origin:50% 50%;backface-visibility:hidden}.dua-deck-stage>.dua[hidden]{display:none}.dua-deck-source{display:none}
+/* A compact phone reader leaves the viewport to the published dua, with controls at thumb level. */
+#duav #duaBody:not(.dua-deck-active)>.vhead{display:grid;grid-template-columns:minmax(0,1fr);gap:18px}
+#duav .dua-search-field{min-width:0!important;width:100%;max-width:none}
+#duav .dua-search-field>label{display:block;margin-bottom:8px}
+#duav .dua-chapter-search{display:flex;align-items:center;gap:11px;width:100%;min-height:48px;box-sizing:border-box;padding:0 16px;border:1px solid var(--line-2);border-radius:999px;background:var(--panel);box-shadow:inset 0 2px 5px #21133d08,0 2px 0 var(--glass-edge)}
+#duav .dua-chapter-search>svg{flex:none;width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.8;color:var(--muted)}
+#duav .dua-chapter-search:focus-within{border-color:var(--accent);outline:2px solid var(--accent-soft);outline-offset:2px}
+#duav .dua-chapter-search #duaQ{flex:1;min-width:0;width:100%;min-height:48px;padding:0;border:0;border-radius:999px;background:transparent;box-shadow:none;outline:0;font:400 15px var(--f-ui);color:var(--fg)}
+#duav #duaBody.dua-deck-active{gap:8px;min-height:0;box-sizing:border-box;padding:0;overflow:hidden}
+#duav #duaBody>.dua-reader-heading{display:grid;grid-template-columns:44px minmax(0,1fr);align-items:center;gap:10px;flex:none;min-height:48px;margin:0;padding:0;border:0;background:transparent;box-shadow:none;text-align:start}
+#duav .dua-reader-back{display:grid;place-items:center;width:44px;height:44px;min-height:44px;padding:0;border:1px solid var(--line-2);border-radius:50%;background:var(--panel);color:var(--fg);cursor:pointer}
+#duav .dua-reader-back svg,#duav .dua-reader-title summary>svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+#duav .dua-reader-title{position:relative;min-width:0;margin:0;border:0;background:transparent}
+#duav .dua-reader-title>summary{display:grid;grid-template-columns:minmax(0,1fr) 20px;align-items:center;gap:8px;min-height:48px;padding:0 4px;list-style:none;cursor:pointer;text-align:start}
+#duav .dua-reader-title>summary::-webkit-details-marker{display:none}
+#duav .dua-reader-title-lines{display:block;min-width:0}
+#duav .dua-reader-title .eyebrow{margin:0 0 2px;font:600 10px/1.3 var(--f-ui);letter-spacing:.1em;color:var(--muted)}
+#duav .dua-reader-title h1{display:block;margin:0;font:700 16px/1.4 var(--f-ui);letter-spacing:-.02em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;text-align:start}
+#duav .dua-reader-title[open]>summary>svg{transform:rotate(180deg)}
+#duav .dua-reader-chapter-info{position:absolute;z-index:5;inset:calc(100% + 7px) 0 auto;max-height:min(240px,45dvh);overflow:auto;padding:15px;border:1px solid var(--line-2);border-radius:16px;background:var(--panel);box-shadow:0 12px 32px #18132c24;color:var(--fg);font:400 14px/1.7 var(--f-ui)}
+#duav .dua-reader-chapter-info>b{display:block;font-size:15px;line-height:1.6}
+#duav .dua-reader-chapter-info>p{margin:8px 0 0;font-size:14px;line-height:1.8}
+#duav .dua-reader-back:focus-visible,#duav .dua-reader-title>summary:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+#duav #duaBody>.dua-deck-stage{flex:1 1 0;min-height:0;margin:0;padding:2px 2px 4px;border-radius:22px}
+#duav #duaBody>.dua-deck-stage>article.dua{box-sizing:border-box;min-height:0;height:100%;margin:0;padding:18px 16px;border-radius:20px;overflow-y:auto;overflow-x:hidden;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+#duav .dua-deck-stage>article.dua::-webkit-scrollbar{display:none;width:0;height:0}
+#duav .dua-deck-stage>article.dua>.ar{font-size:clamp(28px,8vw,32px);line-height:1.95;overflow-wrap:anywhere}
+#duav .dua-deck-stage>article.dua>.tr{font-size:16px;line-height:1.8}
+#duav .dua-deck-stage .dua-published-pronunciation p{font-size:15px;line-height:1.9}
+#duav #duaBody>.dua-deck-nav{flex:none;gap:12px;min-height:44px;margin:0;padding:0 2px}
+#duav .dua-deck-nav button{min-width:48px;width:48px;min-height:44px;height:44px}
+#duav .dua-deck-nav>span{font-size:12px;letter-spacing:0}
+@media(max-height:450px) and (orientation:landscape){#duav #duaBody.dua-deck-active{position:relative;gap:6px}#duav #duaBody>.dua-reader-heading{box-sizing:border-box;min-height:44px;padding-right:188px}#duav .dua-reader-title>summary{min-height:44px}#duav .dua-reader-title .eyebrow{display:none}#duav #duaBody>.dua-deck-nav{position:absolute;top:0;right:0;width:176px;height:44px;gap:6px;padding:0}#duav .dua-deck-nav button{min-width:44px;width:44px}#duav .dua-deck-nav>span{font-size:11px}#duav .dua-deck-stage>article.dua>.ar{font-size:28px;line-height:1.85}#duav #duaBody>.dua-deck-stage>article.dua{padding:12px 18px}}
+/* One original recording player stays between Previous and Next while the text scrolls independently. */
+#duav #duaBody>.dua-deck-nav{position:relative;gap:8px;align-items:flex-start;min-height:60px;padding:0 2px}
+#duav #duaBody>.dua-deck-nav>[data-dua-prev],#duav #duaBody>.dua-deck-nav>[data-dua-next]{flex:none;min-width:44px;width:44px;height:44px;margin:0}
+#duav .dua-deck-footer-center{position:relative;flex:1;min-width:0;min-height:60px}
+#duav .dua-deck-player{min-width:0;width:100%}
+#duav #duaBody .dua-deck-player>.dua-audio{position:relative;box-sizing:border-box;min-width:0;width:100%;min-height:60px;margin:0;padding:0;border:0;border-radius:0;background:transparent;box-shadow:none}
+#duav .dua-deck-player .dua-audio-heading{display:none}
+#duav .dua-deck-player .dua-audio-controls{display:flex;gap:6px;min-width:0;height:44px}
+#duav #duaBody .dua-deck-player .dua-audio-controls>button{display:grid;place-items:center;flex:none;min-width:44px;width:44px;height:44px;min-height:44px;margin:0;padding:0;border-radius:50%}
+#duav .dua-deck-player .dua-audio-play>span{display:none}
+#duav .dua-deck-player .dua-audio-play svg,#duav .dua-deck-player .dua-audio-stop svg{width:17px;height:17px}
+#duav #duaBody .dua-deck-player input[data-dua-seek]{box-sizing:border-box;flex:1 1 0;min-width:0;width:0;height:44px;margin:0;padding:0;cursor:pointer}
+#duav .dua-deck-player .dua-audio-time{height:16px;margin:0;text-align:right;font:500 10px/16px var(--f-ui);white-space:nowrap}
+#duav .dua-deck-count{position:absolute;bottom:0;left:0;color:var(--muted);font:600 10px/16px var(--f-ui);white-space:nowrap;pointer-events:none}
+#duav .dua-deck-player .dua-audio-status:not(:empty){position:absolute;bottom:calc(100% + 8px);left:0;right:0;z-index:4;max-height:70px;overflow:auto;margin:0;padding:8px 10px;border:1px solid var(--line-2);border-radius:12px;background:var(--panel);box-shadow:0 4px 16px #18132c20;font-size:12px;line-height:1.5}
+#duav .dua-deck-player .dua-audio.is-loading .dua-audio-play{opacity:.65}
+#duav .dua-audio-unavailable{display:flex;align-items:center;justify-content:center;min-height:44px;margin:0;color:var(--muted);font:500 12px/1.4 var(--f-ui);text-align:center}
+@media(max-height:450px) and (orientation:landscape){
+ #duav #duaBody>.dua-reader-heading{position:absolute;left:0;bottom:0;width:200px;min-height:44px;padding:0;gap:8px}
+ #duav .dua-reader-chapter-info{inset:auto 0 calc(100% + 7px)}
+ #duav #duaBody>.dua-deck-nav{position:relative;top:auto;right:auto;width:calc(100% - 212px);min-height:44px;height:44px;margin-left:212px;gap:6px;padding:0}
+ #duav .dua-deck-footer-center{box-sizing:border-box;min-height:44px;height:44px;padding-left:70px}
+ #duav #duaBody .dua-deck-player>.dua-audio{min-height:44px;height:44px}
+ #duav .dua-deck-count{display:flex;align-items:center;top:0;bottom:auto;width:64px;height:44px;font-size:10px}
+ #duav .dua-deck-player .dua-audio-time{position:absolute;left:50px;right:50px;bottom:0;height:13px;text-align:center;font-size:10px;line-height:13px}
+ #duav #duaBody .dua-deck-player input[data-dua-seek]{padding-bottom:12px}
+}

@@ -17,7 +17,7 @@ for(const item of evidence.items){
  assert.equal(media.audio[item.id].source,item.source[item.audioSelection.sourceLanguage].url,'Recording provenance: '+item.id);
 }
 for(const id of [72,149,153])assert.equal(media.audio[id].url,evidence.items.find(item=>item.id===id).audioSelection.httpsUrl,'Documented metadata conflict: '+id);
-const report={date:'2026-12-04',scope:'Frozen published text and metadata, explicit provider fixtures, actual Edge Audio decoding of genuine publisher recording1; no native-phone/audio-acoustic certification',mappedRecordings:267,checks:[]};
+const report={date:'2026-12-04',scope:'Frozen published text and metadata, explicit provider fixtures, actual browser Audio decoding of genuine publisher recording1; no native-phone/audio-acoustic certification',mappedRecordings:267,checks:[]};
 const record=message=>{report.checks.push(message);console.log('PASS: '+message)};
 (async()=>{
  const browser=await chromium.launch({executablePath:process.env.CHROME_PATH||'C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe',headless:true});
@@ -27,13 +27,14 @@ const record=message=>{report.checks.push(message);console.log('PASS: '+message)
   let offline=false;const recordingRequests=[],blockedRequests=[];
   await context.route(/^https:\/\//,route=>{if(offline){blockedRequests.push(route.request().url());return route.abort()}return route.fallback()});
   await context.route(sampleUrl,route=>{recordingRequests.push(route.request().url());return offline?route.abort():route.fulfill({status:200,headers:{'access-control-allow-origin':'*'},contentType:'audio/mpeg',body:sample})});
+  await context.route(media.audio[2].url,route=>route.abort()); // Continuous playback requests the next source; playback mechanics are covered by dua-footer.cjs.
   await context.addInitScript(()=>{
    localStorage.setItem('tdb.tr','"both"');
    const OriginalAudio=window.Audio;window.__duaTestAudio=[];
    window.Audio=function(...args){const audio=new OriginalAudio(...args);window.__duaTestAudio.push(audio);return audio};
   });
   const page=await context.newPage(),errors=[];page.on('pageerror',error=>errors.push(error.message));page.setDefaultTimeout(20000);
-  const visit=async chapter=>{await page.goto(appOrigin+'/#duas-'+chapter);await page.locator('#dua-'+source.chapters.find(item=>item.id===chapter).items[0].id).waitFor();await page.waitForFunction(()=>!document.querySelector('#intro'))};
+  const visit=async chapter=>{const first=source.chapters.find(item=>item.id===chapter).items[0].id;await page.goto(appOrigin+'/#duas-'+chapter);await page.locator('#dua-'+first).waitFor({state:'attached'});await page.waitForFunction(()=>!document.querySelector('#intro'));await page.evaluate(id=>TadabburDuas.reveal(id),first);await page.locator('#dua-'+first).waitFor()};
   // Check every real chapter's original Arabic and every source-supplied Latin field.
   let latinCount=0,checked=0;
   for(const chapter of source.chapters){
@@ -45,7 +46,7 @@ const record=message=>{report.checks.push(message);console.log('PASS: '+message)
     const guide=card.locator('.dua-published-pronunciation p');
     if(review.tlClassification==='contains-source-phonetics'){assert.equal(await guide.textContent(),item.tl,'Published complete Latin field: '+item.id);latinCount++}
     else assert.equal(await guide.count(),0,'No fabricated phonetic guide: '+item.id);
-    assert.equal(await card.locator('[data-dua-player="'+item.id+'"]').count(),1);
+    assert.equal(await page.locator('[data-dua-player="'+item.id+'"]').count(),1,'One original player, active controls in the persistent footer: '+item.id);
     checked++;
    }
   }
@@ -71,10 +72,10 @@ const record=message=>{report.checks.push(message);console.log('PASS: '+message)
   assert.deepEqual(recordingRequests,[sampleUrl]);
   for(const width of [320,393]){
    await page.setViewportSize({width,height:852});
-   assert.equal(await play.locator('span').innerText(),'Pause');
-   assert.ok(await play.evaluate(el=>el.scrollWidth<=el.clientWidth),'Pause label fits at'+width+'px');
-   assert.ok(await play.evaluate(el=>{const button=el.getBoundingClientRect(),label=el.querySelector('span').getBoundingClientRect();return label.left>=button.left&&label.right<=button.right}),'Pause text stays inside button at'+width+'px');
-   assert.ok(await page.locator('#dua-1 .dua-audio-controls').evaluate(el=>el.scrollWidth<=el.clientWidth),'Audio controls fit at'+width+'px');
+   assert.equal(await play.getAttribute('aria-label'),'Pause Arabic dua audio');
+   assert.equal(await play.getAttribute('aria-pressed'),'true');
+   assert.ok(await play.evaluate(el=>{const button=el.getBoundingClientRect();return button.width>=44&&button.height>=44&&el.scrollWidth<=el.clientWidth}),'Accessible Pause control fits44px target at'+width+'px');
+   assert.ok(await page.locator('.dua-deck-player .dua-audio-controls').evaluate(el=>el.scrollWidth<=el.clientWidth),'Footer audio controls fit at'+width+'px');
    await play.scrollIntoViewIfNeeded();await page.screenshot({path:'docs/screenshots/dua-playing-'+width+'.png'});
   }
   await play.click();await stopped();
@@ -87,17 +88,17 @@ const record=message=>{report.checks.push(message);console.log('PASS: '+message)
   await stop.click();await stopped();assert.equal(await stop.isDisabled(),true);
   assert.ok(await page.evaluate(()=>window.__duaTestAudio.every(audio=>audio.paused&&!audio.getAttribute('src'))),'Stop clears actual audio');
   await play.click();await playing();await page.locator('[data-dua-seek="1"]').evaluate(el=>{el.value='995';el.dispatchEvent(new Event('input',{bubbles:true}))});
-  await page.waitForFunction(()=>window.__duaTestAudio.every(audio=>audio.paused&&!audio.getAttribute('src')));
+  await page.waitForFunction(()=>document.querySelector('#dua-2')?.hidden===false);await page.evaluate(()=>TadabburDuas.stop());await visit(1);
   await play.click();await playing();await page.goto(appOrigin+'/#home');await page.locator('#homev.on').waitFor();
   assert.ok(await page.evaluate(()=>window.__duaTestAudio.every(audio=>audio.paused&&!audio.getAttribute('src'))),'Navigation stops the recording');
-  record('Genuine recording decodes/advances; Play/Pause/Resume/Seek/Stop/natural-ended/navigation work; Pause label fits320/393px.');
+  record('Genuine recording decodes/advances; footer Play/Pause/Resume/Seek/Stop/next-dua-on-ended/navigation work; controls fit320/393px.');
   await visit(1);offline=true;const before=recordingRequests.length;
-  await page.reload();await page.locator('[data-dua-play="1"]').waitFor();await play.click();await playing();
+  await page.reload();await page.waitForFunction(()=>!document.querySelector('#intro'));await page.locator('[data-dua-play="1"]').waitFor();await play.click();await playing();
   await page.waitForFunction(()=>window.__duaTestAudio.some(audio=>audio.src.startsWith('blob:')&&audio.currentTime>0.03));
   assert.equal(recordingRequests.length,before,'Reloaded cached recording replays without any audio-provider request');
   assert.ok(blockedRequests.every(url=>/^https:\/\/api\.alquran\.cloud\/v1\/(?:juz\/\d+|quran)\/en\.transliteration$/.test(url)),'No visited Dua content or recording needs a provider request');report.unvisitedStartupGuideRequestsBlocked=blockedRequests;
   assert.equal(await page.locator('#intro').count(),0);await stop.click();
-  assert.deepEqual(errors,[]);record('Full reload and offline replay use genuine persisted Dua audio without an audio-provider request or intro; unrelated startup guide attempts are recorded separately.');
+  assert.deepEqual(errors,[]);record('Full reload retains the original launch intro; offline replay uses genuine persisted Dua audio without an audio-provider request. Unrelated startup guide attempts are recorded separately.');
   report.passed=true;
  }finally{await browser.close()}
 })().catch(error=>{report.passed=false;report.error=error.stack;console.error(error);process.exitCode=1}).finally(()=>fs.writeFileSync('docs/reviews/dua-reader-results.json',JSON.stringify(report,null,2)+'\n'));

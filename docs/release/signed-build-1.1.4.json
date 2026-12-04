@@ -1,0 +1,33 @@
+{
+  "version": "1.1.4",
+  "versionCode": 8,
+  "package": "app.tadabbur.mushaf",
+  "sourceBase": "5ddedfa",
+  "apkSha256": "f45a9f397c4414fb4cef9737882b5acacda1c09f3b5a1025057ff4073591b365",
+  "apkBytes": 5431184,
+  "certificateSha256": "22188b8bd9e3edd2a11609bf5608994448fbd47539acfc516fa1626898dabfcb",
+  "packagedGithubFiles": 61,
+  "nativeTests": [
+    {
+      "suite": "app.tadabbur.mushaf.UpdatePolicyTest",
+      "tests": 2
+    },
+    {
+      "suite": "com.getcapacitor.myapp.ExampleUnitTest",
+      "tests": 1
+    }
+  ],
+  "checks": [
+    "Github and Play release compile and lint",
+    "Github native unit tests",
+    "APK v1/v2/v3 signature verification with original certificate",
+    "zipalign P16",
+    "exact packaged Github web comparison",
+    "new activity resume and persistent Dua player included",
+    "release manifest and update services",
+    "independent source and mobile playback review",
+    "browser runtime checks of assets extracted from signed APK: intro, surah-only, exact reading resume and persistent Dua playback"
+  ],
+  "date": "2026-12-04",
+  "timezone": "Asia/Dhaka"
+}
