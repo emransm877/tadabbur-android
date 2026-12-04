@@ -23,7 +23,7 @@ const release={tag_name:'v1.0.10',draft:false,prerelease:false,html_url:'https:/
    const page=await context.newPage(),errors=[];page.on('pageerror',e=>errors.push(e.message));
    await page.route('**/data/update-channel.json',route=>route.fulfill({json:{channel:'github',repository:'emransm877/tadabbur-android',requireLatest:false}}));
    let requests=0;await page.route(endpoint,route=>{requests++;return test.fail?route.abort():test.limited?route.fulfill({status:403,headers:{'x-ratelimit-reset':String(Math.floor(Date.now()/1000)+600)},contentType:'application/json',body:'{"message":"API rate limit exceeded"}'}):route.fulfill({status:200,headers:{etag:'"release-test"'},contentType:'application/json',body:JSON.stringify(test.release)})});
-   await routeContentApis(page);
+   await routeContentApis(page);await context.route('https://raw.githubusercontent.com/emransm877/tadabbur-android/main/www/data/latest-release.json',route=>route.fulfill({status:404,json:{message:'No fallback in this fixture'}}));
    await context.route('https://api.alquran.cloud/**',route=>route.fulfill({status:503,json:{message:'Pronunciation provider intentionally disabled in updater tests'}}));
    await page.goto(appOrigin+'/#about');await page.waitForFunction(()=>!document.querySelector('#intro'));await page.waitForFunction(()=>Boolean(window.TadabburUpdates));await page.evaluate(()=>{if(typeof go==='function')go('about')});await page.locator('[data-check-update]').waitFor();
    await page.waitForFunction(()=>document.querySelector('[data-update-status]')?.dataset.state!=='checking');
@@ -43,7 +43,7 @@ const release={tag_name:'v1.0.10',draft:false,prerelease:false,html_url:'https:/
     await page.locator('[data-check-update]').click();await page.locator('.app-update-dialog[open]').waitFor();assert.notEqual(await page.locator('.app-update-dialog').getAttribute('data-update-design'),assignedDesign,'New release chooses a different random style');await page.keyboard.press('Escape');
    }else{
     assert.equal(await page.locator('.app-update-dialog[open]').count(),0);const state=await page.locator('[data-update-status]').getAttribute('data-state');assert.equal(state,test.fail||test.limited?'error':test.name==='preparing'?'preparing':['invalid','prerelease'].includes(test.name)?'unavailable':'current');
-    if(test.limited){await page.locator('[data-check-update]').click();assert.equal(requests,1,'Rate-limit cooldown prevents repeated server requests');assert.equal(await page.locator('.update-release-link').getAttribute('href'),'https://github.com/emransm877/tadabbur-android/releases/latest')}
+    if(test.limited){await page.locator('[data-check-update]').click();assert.equal(requests,1,'Rate-limit cooldown prevents repeated server requests');assert.equal(await page.locator('a.update-release-link').getAttribute('href'),'https://github.com/emransm877/tadabbur-android/releases/latest')}
    }
    assert.deepEqual(errors,[]);await context.close();console.log('PASS: update '+test.name);
   }

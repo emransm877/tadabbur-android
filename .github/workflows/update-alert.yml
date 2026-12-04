@@ -1,0 +1,43 @@
+name: Publish official update feed and push alert
+
+on:
+  release:
+    types: [published, edited, unpublished, deleted]
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: Latest stable release tag to announce
+        required: true
+      dry_run:
+        description: Validate without changing the feed or sending notifications
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: tadabbur-update-delivery
+  cancel-in-progress: false
+
+jobs:
+  announce:
+    if: github.event_name == 'workflow_dispatch' || github.event.action != 'published' || (!github.event.release.draft && !github.event.release.prerelease)
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: main
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Verify published APK, refresh backup feed and notify opted-in older apps
+        run: node scripts/publish-update-alert.cjs
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RELEASE_TAG: ${{ inputs.tag || github.event.release.tag_name }}
+          DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run && 'true' || 'false' }}
+          REFRESH_ONLY: ${{ github.event_name == 'release' && github.event.action != 'published' && 'true' || 'false' }}
+          FIREBASE_SERVICE_ACCOUNT_JSON: ${{ secrets.FIREBASE_SERVICE_ACCOUNT_JSON }}

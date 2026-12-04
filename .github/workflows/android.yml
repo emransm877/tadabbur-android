@@ -14,6 +14,10 @@ jobs:
       - uses: actions/setup-java@v4
         with: { distribution: temurin, java-version: 17 }
       - run: npm ci
+      - name: Restore Firebase Android configuration
+        env:
+          GOOGLE_SERVICES_JSON: ${{ secrets.GOOGLE_SERVICES_JSON }}
+        run: node -e "if(process.env.GOOGLE_SERVICES_JSON)require('fs').writeFileSync('android/app/google-services.json',process.env.GOOGLE_SERVICES_JSON)"
       - name: Prepare pinned test snapshots outside the app bundle
         run: node scripts/prepare-content-fixtures.cjs --original
       - name: Verify search against exact source snapshots

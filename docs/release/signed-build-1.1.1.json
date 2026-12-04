@@ -1,0 +1,32 @@
+{
+  "version": "1.1.1",
+  "versionCode": 5,
+  "package": "app.tadabbur.mushaf",
+  "sourceBase": "b5e66dd",
+  "apkSha256": "b3ca24405cf2aa6f64ca528b4bd1ac48779ec9542a552886730b9b1ea2cc612c",
+  "apkBytes": 5414472,
+  "certificateSha256": "22188b8bd9e3edd2a11609bf5608994448fbd47539acfc516fa1626898dabfcb",
+  "packagedWebFiles": 57,
+  "firebaseProject": "tadabbur-c1357",
+  "firebaseAuthorization": "HTTP v1 validate_only accepted; no test notification delivered",
+  "androidDeviceDeliveryObserved": false,
+  "checks": [
+    "assembleRelease",
+    "lintRelease",
+    "testReleaseUnitTest (2)",
+    "zipalign-P16",
+    "apksigner-v1-v2-v3",
+    "required-update-browser-scenarios",
+    "optional-update-compatibility",
+    "native-update-browser-integration",
+    "reconnect-and-fallback-browser-scenarios",
+    "update-sender-scenarios (11)",
+    "intro-scroll",
+    "packaged-web-byte-comparison",
+    "packaged-Firebase-resources-and-native-classes",
+    "private-key-exclusion",
+    "independent-source-review"
+  ],
+  "date": "2026-12-04",
+  "timezone": "Asia/Dhaka"
+}

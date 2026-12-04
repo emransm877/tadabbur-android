@@ -1,20 +1,21 @@
-# Tadabbur 1.1.0
+# Tadabbur 1.1.1
 
-A refreshed reading interface with fast on-device caching, published pronunciation guides and full-Dua recordings.
+Stay connected to every new Tadabbur release with more ways to discover, download and install official updates.
 
-- Fifteen app themes, updated Home and Tasbih screens, original Quran cover artwork and a smoother opening transition.
-- Source-preserving online Quran, hadith and tafsir editions. Previously opened JSON, pronunciation images and requested Dua recordings use a bounded 64 MiB device cache. New uncached content needs a connection.
-- Quran pronunciation in English and Bengali from published sources; Bengali and English hadith translations where supplied. No generated religious text or generated transliteration.
-- Full-Dua Arabic recordings, published Latin-letter guides where supplied, and source Quran guides for mapped Quran readings.
-- One Dua card at a time with left/right swipe, accessible navigation buttons and a short perspective transition. Longer passages scroll inside their card. Full pill search and audio buttons.
-- Compact glowing loading ring; Retry recovers the current screen without reloading the app or replaying the intro.
-- Prayer and daily reminder controls, source notices, support contact and privacy information.
-- Official GitHub update checks at startup, resume, periodically while active, and manually in About. Newer stable releases with verified official APK downloads show a required themed notice. Download and installation remain user-controlled through Android.
+- Firebase push update alerts with explicit opt-in, automatic GitHub release announcements and a verified current-release check before notification. Installed-version topics avoid redundant alerts.
+- Connected background update checks on Android, retained across device restarts, with a dedicated App updates notification channel.
+- Update alerts and verified-download notifications open the update controls on both fresh launches and an already-running app.
+- Checks at launch, resume, reconnect, every five minutes while active, and through Check for updates in About. Foreground metadata is cached for fifteen minutes; background work is scheduled hourly by Android.
+- Required themed update notices, navigation badges and an update banner make a newer official version easy to find.
+- Tap to download inside the app, see progress and let Android resume a transfer after connectivity returns. Tap Install update when ready, with Android's approval screen and installation-source settings when needed.
+- APK checks cover package name, version name and code, original signing identity, file size and published SHA-256 when supplied. The release is checked again before installation.
+- An official backup release feed supports discovery when the GitHub API is unavailable. Download in browser and Share the update link provide additional ways to get the release.
+- Notification permission and settings controls are available in About. Every download and installation starts with a user action.
 
-## Updating existing installations
+Includes the full 1.1 reading experience: the original Quran cover and 604-page Mushaf, fifteen themes, English and Bengali source pronunciation, Quran, hadith and tafsir reading, verse-linked occasions of revelation, full-Dua recordings and swipe cards, prayer tools and on-demand device caching.
 
-Package: `app.tadabbur.mushaf`. Version name: `1.1.0`. Version code: `4`.
+Package: `app.tadabbur.mushaf` · Version: `1.1.1` · Version code: `5`.
 
-Install the signed 1.1.0 APK over versions 1.0.0–1.0.2 for a compatible update using the original signing identity. Those older binaries predate the update checker, so this first migration uses the release download. Version 1.1.0 includes the required-update checker for future stable APK-ready releases when it checks online.
+Install over your existing Tadabbur app using the original signing identity. Users on 1.1.0 can discover this release through its existing update checker. For 1.0.0–1.0.2, install the signed APK once to add update discovery.
 
-Release assets include the signed APK, source archive, SHA-256 checksums and release notes. Source attribution and publisher terms remain attached to the reading content.
+Release assets include the signed APK, source archive, checksums, release notes, build receipt and update preview screenshots.

@@ -29,7 +29,7 @@ const releaseFor=tag=>({tag_name:tag,draft:false,prerelease:false,body:'A newer 
     if(otherDialog)addEventListener('DOMContentLoaded',()=>{const other=document.createElement('dialog');other.id='otherDialog';other.textContent='Another app panel';document.body.append(other);other.showModal()});
    },{version:test.current,otherDialog:test.otherDialog});
    const page=await context.newPage(),errors=[];page.on('pageerror',error=>{errors.push(error.message);console.error('Browser:',error.message)});
-   await routeContentApis(page);
+   await routeContentApis(page);await context.route('https://raw.githubusercontent.com/emransm877/tadabbur-android/main/www/data/latest-release.json',route=>route.fulfill({status:404,json:{message:'No fallback in this fixture'}}));
    await context.route('https://api.alquran.cloud/**',route=>route.fulfill({status:503,json:{message:'Pronunciation provider intentionally disabled in updater tests'}}));
    let calls=0;
    await page.route(endpoint,route=>{calls++;return test.offline?route.abort():test.notFound?route.fulfill({status:404,json:{message:'No release'}}):test.limited?route.fulfill({status:429,headers:{'retry-after':'600'},json:{message:'rate limit'}}):route.fulfill({status:200,json:test.release})});
@@ -90,7 +90,7 @@ const releaseFor=tag=>({tag_name:tag,draft:false,prerelease:false,body:'A newer 
   }
   const context=await browser.newContext({viewport:{width:393,height:852},reducedMotion:'no-preference'});
   await context.addInitScript(()=>{localStorage.setItem('tdb.pron','"off"');localStorage.setItem('tdb.hlang','"en"');window.Capacitor={isNativePlatform:()=>true,Plugins:{App:{getInfo:async()=>({version:'1.1.0'}),addListener:async()=>({remove:async()=>{}})}}}});
-  const page=await context.newPage();await routeContentApis(page);
+  const page=await context.newPage();await routeContentApis(page);await context.route('https://raw.githubusercontent.com/emransm877/tadabbur-android/main/www/data/latest-release.json',route=>route.fulfill({status:404,json:{message:'No fallback in this fixture'}}));
   await context.route('https://api.alquran.cloud/**',route=>route.fulfill({status:503,json:{message:'Pronunciation disabled in updater test'}}));
   let pending=false,respond,arrived;let next=releaseFor('v1.1.0');
   await page.route(endpoint,async route=>{if(pending)await new Promise(resolve=>{respond=resolve;arrived()});await route.fulfill({status:200,json:next})});

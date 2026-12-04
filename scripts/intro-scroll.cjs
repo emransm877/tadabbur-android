@@ -6,8 +6,10 @@ const assert = require('node:assert/strict');
   const browser = await chromium.launch({ executablePath: process.env.CHROME_PATH || 'C:/Program Files/Google/Chrome/Application/chrome.exe', headless: true });
   try {
     const context = await browser.newContext({ viewport: { width: 393, height: 852 }, isMobile: true, hasTouch: true, reducedMotion: 'no-preference' });
+    await context.addInitScript(() => localStorage.setItem('tdb.pron', '"off"'));
     const page = await context.newPage();
     await routeContentApis(page);
+    await context.route('https://api.alquran.cloud/**', route => route.fulfill({status:503,json:{message:'Pronunciation disabled in intro layout test'}}));
   await page.goto(appOrigin+'/', { waitUntil: 'domcontentloaded' });
     await page.locator('#intro').waitFor({ state: 'visible' });
     const scrollbars = await page.evaluate(() => [...document.querySelectorAll('html,body,.rail,.bp-body,.peek,.db')].map(el => ({ element: el.id || el.tagName, width: getComputedStyle(el).scrollbarWidth })));

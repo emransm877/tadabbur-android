@@ -9,6 +9,7 @@ The project packages application code, fonts, metadata and notices. The online-o
 - Other fonts: Plus Jakarta Sans, JetBrains Mono, Noto Naskh Arabic and Noto Sans Bengali retain their upstream rights.
 - Qur’an, translations, hadith, occasions, tafsir and duas: preserve the application’s edition/source attribution. Separate rights may apply to each dataset and translation.
 - EveryAyah audio, HadeethEnc and public Qur’an/hadith/tafsir API services retain their respective rights and terms.
+- AndroidX WorkManager 2.10.5 and Firebase Cloud Messaging 24.1.2 use Apache-2.0; notices are included in About. Firebase Messaging is pinned to preserve Android API 22 compatibility.
 - Playwright Core is development-only tooling and is excluded from the APK.
 
 Each third-party work keeps its upstream attribution and applicable license terms.

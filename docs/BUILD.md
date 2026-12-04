@@ -4,7 +4,7 @@
 
 Node.js 22.17+ (CI uses Node 22), npm, JDK 17 and Android SDK platform 36 with licenses accepted. Set `JAVA_HOME` and `ANDROID_HOME`. The source pins Gradle 8.11.1 with its distribution checksum, Android Gradle Plugin 8.10.1, and Capacitor core/Android/CLI 6.2.4.
 
-On 2026-12-04 the owner authorized compilation and release preparation for version 1.1.0 (version code 4), superseding the earlier compilation hold. Phone installation remains a separate action. SDK 36 is available at `D:/DevEnvironments/MovieBoxAndroidTV/sdk`; JDK 17 is installed locally. Build/signing results are recorded separately when completed.
+On 2026-12-04 the owner authorized compilation and release preparation for version 1.1.0 (version code 4), superseding the earlier compilation hold. Phone installation remains a separate action. SDK 36 is available at `C:/Users/Emran Hossain/AppData/Local/Android/Sdk`; JDK 17 is installed locally. Build/signing results are recorded separately when completed.
 
 ## Build
 
@@ -51,6 +51,8 @@ node scripts/ui-directions.cjs
 node scripts/design-settings.cjs
 node scripts/app-updates.cjs
 node scripts/required-updates.cjs
+node scripts/update-delivery.cjs
+node scripts/update-alert-sender.cjs
 node scripts/update-designs.cjs
 ```
 
@@ -71,3 +73,6 @@ Search verification independently scans 201 bundled content files and compares e
 ## Online candidate verification
 
 The current source excludes the reading corpus from `www` and loads the original editions online. Archived test snapshots live outside the APK web directory. `node scripts/final-review.cjs` runs 22 explicit source/fixture/transport browser suites. To verify actual providers separately in PowerShell, set `$env:RUN_LIVE_INTEGRATION="1"` and run `node scripts/online-content.cjs`. Keep real-network results separate from fixture passes; image/source service availability may change. New pronunciation fallback checks run through `scripts/online-image-fallback.cjs` and `scripts/online-pronunciation-recovery.cjs`. Nothing in these commands compiles, syncs or installs Android.
+
+
+Version 1.1.1/code 5 adds native background update checks, notifications and user-approved in-app download/installation. See [the 1.1.1 build receipt](release/BUILD-1.1.1.md).

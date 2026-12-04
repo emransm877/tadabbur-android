@@ -2,13 +2,13 @@
 
 A Qur’an reading and reflection app with a 604-page Mushaf, English and Bengali translations, verse-linked occasions of revelation, hadith and tafsir, using Capacitor.
 
-**Version 1.1.0** brings the redesigned interface, API-based reading, on-demand device caching and required update notices for future official releases. The APK is signed with Tadabbur's original release identity.
+**Version 1.1.1** adds Firebase push and background update alerts, verified in-app APK downloads, Android installation approval, reconnect checks and an official backup release feed. The APK is signed with Tadabbur's original release identity.
 
 [Download the APK](https://github.com/emransm877/tadabbur-android/releases/latest) · [Release notes](RELEASE_NOTES.md) · [Build instructions](docs/BUILD.md)
 
 ## Install
 
-1. Open the latest release and download **Tadabbur-1.1.0.apk** from **Assets**.
+1. Open the latest release and download **Tadabbur-1.1.1.apk** from **Assets**.
 2. Open it on your Android phone. Allow installation from your browser or file manager if Android asks.
 3. Launch **Tadabbur**. Choose a city for local prayer calculations and Qibla direction. Grant optional location and notification permissions when using those features.
 
@@ -73,9 +73,15 @@ The prior corpus was moved unchanged into ignored `test-fixtures/content/data/`,
 
 Quran pronunciation uses published source editions, not a generated letter conversion. Bengali guides retain the publisher’s original image pixels and reflow them for phone reading. Full hadith and tafsir Arabic passages retain device read-aloud; labels, grades, collectors and counters have no injected audio controls. Device speech is distinct from recorded Quran recitation. Dua cards include published Latin-letter guides where supplied, and source Quran pronunciation in English/Bengali for mapped Quran readings. Full-Dua recordings come from HisnMuslim chapter APIs; only requested recordings are downloaded and cached. Missing or misfiled pronunciation is never filled with generated text.
 
-The Android/desktop app checks the official GitHub release on launch, resume and periodically while active, with cached checks between network requests. About also offers a manual check. When a newer stable release has a verified official APK download, a required notice opens after the intro and directs the user to that APK. Android then asks the user to approve installation. Version comparison, download origin, repository, release tag and APK readiness are checked before a required notice appears. A withdrawn or unavailable release clears its notice and cached metadata.
+The app checks the official GitHub release at launch, resume, reconnect, periodically while active and manually in About. Android also schedules connected background checks every hour, retained across reboots. With notification permission, updates and verified completed downloads appear in the dedicated App updates notification channel. A notification tap opens update controls, including when the app is already running. Android controls background timing.
 
-For installations of 1.0.0–1.0.2, download and install 1.1.0 once over the existing app. Those earlier binaries predate the update checker. Once 1.1.0 is installed, newer stable APK-ready releases can request the next update in the app when it checks online. Browser design previews remain dismissible.
+Newer stable APK-ready releases show a required themed notice, update badges and an update banner. Tap Download update for an Android-managed download with progress and connection recovery, then Install update to approve installation through Android. The app verifies APK size, optional published SHA-256, package, version name/code and the installed signing identity. Release availability is checked again before installation. A browser download and shareable official release link are also available.
+
+Enable update alerts in About to opt into Firebase Cloud Messaging. Publishing a stable official APK release automatically updates the backup feed and sends a data-only push to older opted-in installs. The app checks the actual current release before showing its notification. Turn off push alerts removes messaging registration; background polling remains available. Firebase registration and Android configuration are kept in encrypted GitHub Actions secrets. See [Firebase setup and delivery](docs/release/FIREBASE-UPDATES.md).
+
+Checks use GitHub release metadata with an owner-controlled backup release feed when the API is unavailable. Download URLs must match the official repository and release tag. Keep `www/data/latest-release.json` synchronized with published stable assets; update or withdraw it together with a release.
+
+For installations of 1.0.0–1.0.2, download and install 1.1.1 once over the existing app. Those earlier binaries predate the update checker. Once the checker is installed, newer stable APK-ready releases can request the next update in the app when it checks online. Browser design previews remain dismissible.
 
 See [the review checklist](docs/REVIEW-CHECKLIST.md), [source review](docs/reviews/content-source-review.md) and [security/release review](docs/reviews/security-release-review.md) for evidence and pending release gates.
 
@@ -83,7 +89,7 @@ Enable local prayer notifications for a rolling seven-day schedule, refreshed wh
 
 ## Privacy and permissions
 
-Start reading directly. Reading preferences and location selections are stored locally. The manifest declares internet, location, notifications, vibration, wake lock, boot reception and exact-alarm scheduling for the corresponding features. Online content and audio connect to the named third-party services.
+Start reading directly. Reading preferences and location selections are stored locally. The manifest declares internet, location, notifications, vibration, wake lock, boot reception, user-approved APK installation and exact-alarm scheduling for the corresponding features. Online content and audio connect to the named third-party services.
 
 ## Sources and rights
 
