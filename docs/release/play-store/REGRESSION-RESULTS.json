@@ -1,0 +1,179 @@
+{
+  "date": "2026-12-04",
+  "scope": "Source and desktop Chrome browser regression; deterministic pinned API fixtures. Phone behavior is user-certified, not tested here.",
+  "suites": 30,
+  "passed": 30,
+  "failed": 0,
+  "fixtureIntegrity": {
+    "originalCorpusFiles": 206,
+    "frozenPronunciationAndHadithFiles": 6246,
+    "generatedOrReligiousTextChanged": false
+  },
+  "checks": [
+    {
+      "name": "app-updates",
+      "passed": true,
+      "seconds": 10.2
+    },
+    {
+      "name": "content-cache",
+      "passed": true,
+      "seconds": 1.1
+    },
+    {
+      "name": "design-settings",
+      "passed": true,
+      "seconds": 20.5
+    },
+    {
+      "name": "dua-deck",
+      "passed": true,
+      "seconds": 4.7
+    },
+    {
+      "name": "dua-reader",
+      "passed": true,
+      "seconds": 7.9
+    },
+    {
+      "name": "dua-references",
+      "passed": true,
+      "seconds": 2.5
+    },
+    {
+      "name": "fast-content",
+      "passed": true,
+      "seconds": 5.6
+    },
+    {
+      "name": "hadith-languages",
+      "passed": true,
+      "seconds": 2.3
+    },
+    {
+      "name": "intro-scroll",
+      "passed": true,
+      "seconds": 4.1
+    },
+    {
+      "name": "mushaf-opening",
+      "passed": true,
+      "seconds": 10.8
+    },
+    {
+      "name": "online-content",
+      "passed": true,
+      "seconds": 2.1
+    },
+    {
+      "name": "online-content-live",
+      "passed": true,
+      "seconds": 7.8
+    },
+    {
+      "name": "online-image-fallback",
+      "passed": true,
+      "seconds": 1.8
+    },
+    {
+      "name": "online-pronunciation-recovery",
+      "passed": true,
+      "seconds": 1.6
+    },
+    {
+      "name": "page-turn",
+      "passed": true,
+      "seconds": 14.8
+    },
+    {
+      "name": "play-store-updates",
+      "passed": true,
+      "seconds": 6.1
+    },
+    {
+      "name": "privacy-policy",
+      "passed": true,
+      "seconds": 1.2
+    },
+    {
+      "name": "pronunciation-languages",
+      "passed": true,
+      "seconds": 3.9
+    },
+    {
+      "name": "quran-pronunciation",
+      "passed": true,
+      "seconds": 7.8
+    },
+    {
+      "name": "reading-features",
+      "passed": true,
+      "seconds": 3.7
+    },
+    {
+      "name": "reminders",
+      "passed": true,
+      "seconds": 4.2
+    },
+    {
+      "name": "required-updates",
+      "passed": true,
+      "seconds": 16.8
+    },
+    {
+      "name": "search-core",
+      "passed": true,
+      "seconds": 5.8
+    },
+    {
+      "name": "search-ui",
+      "passed": true,
+      "seconds": 40.7
+    },
+    {
+      "name": "smoke",
+      "passed": true,
+      "seconds": 11.6
+    },
+    {
+      "name": "source-integrity",
+      "passed": true,
+      "seconds": 1.2
+    },
+    {
+      "name": "ui-directions",
+      "passed": true,
+      "seconds": 104.4
+    },
+    {
+      "name": "update-alert-sender",
+      "passed": true,
+      "seconds": 0.1
+    },
+    {
+      "name": "update-delivery",
+      "passed": true,
+      "seconds": 5.5
+    },
+    {
+      "name": "update-designs",
+      "passed": true,
+      "seconds": 23.5
+    }
+  ],
+  "adaptations": [
+    "Test-only preload redirects hardcoded legacy8767 URLs to8769, hardcoded Edge toChrome, and screenshots/reports outsidegit.",
+    "prepare fixture download batch24 instead of5; all pinned SHA256 checks preserved.",
+    "Legacy ui-directions uses TadabburDuas.reveal before scrolling final card, reflecting current single-card deck. Assertions unchanged."
+  ],
+  "exclusions": [
+    "No Gradle/native build or phone test performed by this agent. User certified phone behavior separately.",
+    "No production push, release publication or live Firebase send performed. Sender tests use mocked endpoints.",
+    "studio-review depends on an external design studio outside the product bundle; product15-theme ui-directions tested all themes.",
+    "Mutation/download authoring scripts and final-review aggregate were not rerun: relevant constituent tests/provisioning covered directly."
+  ],
+  "initialFailuresResolved": [
+    "Five first-attempt fixture/timing/legacy-Dua-deck failures reran successfully after preparation/test-onlyadaptation.",
+    "Privacy source-copy mismatch was fixed by root and privacy suite reran successfully."
+  ]
+}

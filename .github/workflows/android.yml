@@ -25,8 +25,10 @@ jobs:
       - run: npm run sync
       - name: Build and lint unsigned release APK
         working-directory: android
-        run: chmod +x gradlew && ./gradlew assembleRelease lintRelease --no-daemon
+        run: chmod +x gradlew && ./gradlew assembleGithubRelease lintGithubRelease testGithubReleaseUnitTest bundlePlayRelease lintPlayRelease --no-daemon
       - uses: actions/upload-artifact@v4
         with:
           name: Tadabbur-unsigned-release
-          path: android/app/build/outputs/apk/release/app-release-unsigned.apk
+          path: |
+            android/app/build/outputs/apk/github/release/app-github-release-unsigned.apk
+            android/app/build/outputs/bundle/playRelease/app-play-release.aab

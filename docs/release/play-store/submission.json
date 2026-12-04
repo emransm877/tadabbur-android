@@ -1,0 +1,22 @@
+{
+  "packageName": "app.tadabbur.mushaf",
+  "versionName": "1.1.2",
+  "versionCode": 6,
+  "distribution": "Google Play",
+  "defaultLanguage": "en-US",
+  "suggestedCategory": "BOOKS_AND_REFERENCE",
+  "supportEmail": "emransm877@gmail.com",
+  "privacyPolicyUrl": "https://emransm877.github.io/tadabbur-android/privacy-play.html",
+  "adsPresentInReviewedBuild": false,
+  "appAccountRequired": false,
+  "recommendedFirstTrack": "internal",
+  "productionStatus": "Prepare internal testing before requesting production access",
+  "ownerDeviceConfirmation": "Owner stated the phone behavior is good; this is an owner attestation, not an agent-observed Play delivery test.",
+  "ownerDecisions": [
+    "Play Console account identity and verification",
+    "Content distribution rights confirmation",
+    "Final target audience and content rating questionnaire",
+    "Final Data safety form based on provider handling and all distributed versions",
+    "Play App Signing enrollment and cross-channel signing identity"
+  ]
+}

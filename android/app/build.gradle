@@ -16,6 +16,25 @@ android {
             ignoreAssetsPattern '!.svn:!.git:!.ds_store:!*.scc:.*:!CVS:!thumbs.db:!picasa.ini:!*~'
         }
     }
+    flavorDimensions "distribution"
+    productFlavors {
+        github {
+            dimension "distribution"
+            versionCode 5
+            versionName "1.1.1"
+        }
+        play {
+            dimension "distribution"
+            versionCode 6
+            versionName "1.1.2"
+        }
+    }
+    sourceSets {
+        // AGP asset merging does not honor main.assets.exclude consistently. Never expose raw public/ here.
+        main.assets.setSrcDirs([layout.buildDirectory.dir('generated/commonAssets')])
+        github.assets.srcDir layout.buildDirectory.dir('generated/githubAssets')
+        play.assets.srcDir layout.buildDirectory.dir('generated/playAssets')
+    }
     buildTypes {
         release {
             minifyEnabled false
@@ -32,8 +51,9 @@ repositories {
 
 dependencies {
     // 24.1.2 retains Android API 22 support; newer major versions raise the minimum SDK.
-    implementation "com.google.firebase:firebase-messaging:24.1.2"
-    implementation "androidx.work:work-runtime:2.10.5"
+    githubImplementation "com.google.firebase:firebase-messaging:24.1.2"
+    githubImplementation "androidx.work:work-runtime:2.10.5"
+    playImplementation "com.google.android.play:app-update:2.1.0"
     implementation fileTree(include: ['*.jar'], dir: 'libs')
     implementation "androidx.appcompat:appcompat:$androidxAppCompatVersion"
     implementation "androidx.coordinatorlayout:coordinatorlayout:$androidxCoordinatorLayoutVersion"
@@ -46,6 +66,34 @@ dependencies {
 }
 
 apply from: 'capacitor.build.gradle'
+
+// Keep Capacitor's common configuration/plugin files while packaging a distribution-specific web bundle.
+def commonAssets = tasks.register('prepareCommonAssets', Sync) {
+    from 'src/main/assets'
+    exclude 'public/**'
+    includeEmptyDirs = false
+    into layout.buildDirectory.dir('generated/commonAssets')
+}
+def githubWebAssets = tasks.register('prepareGithubWebAssets', Sync) {
+    from 'src/main/assets/public'
+    into layout.buildDirectory.dir('generated/githubAssets/public')
+}
+def playWebAssets = tasks.register('preparePlayWebAssets', Exec) {
+    inputs.dir file('../../www')
+    inputs.file file('../../scripts/prepare-play-assets.cjs')
+    inputs.file file('../../docs/policies/privacy-play.html')
+    outputs.dir layout.buildDirectory.dir('generated/playAssets/public')
+    commandLine 'node', file('../../scripts/prepare-play-assets.cjs').absolutePath,
+        file('../../www').absolutePath, layout.buildDirectory.dir('generated/playAssets/public').get().asFile.absolutePath
+}
+tasks.configureEach { task ->
+    if (task.name == 'preBuild' || task.name.contains('Github') || task.name.contains('Play')) task.dependsOn commonAssets
+    // AGP lint/model tasks read source-set assets directly, in addition to merge-assets tasks.
+    if (task.name.contains('Github') && task.name != 'prepareGithubWebAssets') task.dependsOn githubWebAssets
+    if (task.name.contains('Play') && task.name != 'preparePlayWebAssets') task.dependsOn playWebAssets
+    // Google Services is configured for the direct GitHub distribution only.
+    if (task.name ==~ /processPlay.*GoogleServices/) task.enabled = false
+}
 
 try {
     def servicesJSON = file('google-services.json')

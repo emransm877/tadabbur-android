@@ -6,6 +6,10 @@ A Qur’an reading and reflection app with a 604-page Mushaf, English and Bengal
 
 [Download the APK](https://github.com/emransm877/tadabbur-android/releases/latest) · [Release notes](RELEASE_NOTES.md) · [Build instructions](docs/BUILD.md)
 
+## Google Play edition
+
+A separate Play submission build uses version 1.1.2/code 6 and Google Play In-App Updates. It excludes the GitHub APK installer, installer permission and Firebase update registration. The GitHub edition remains 1.1.1/code 5. See [the Play submission package](docs/release/play-store/README.md) for build evidence, listing assets and account submission steps.
+
 ## Install
 
 1. Open the latest release and download **Tadabbur-1.1.1.apk** from **Assets**.

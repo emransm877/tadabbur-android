@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Privacy policy for Tadabbur: local reading settings, optional location, reminders, online content, speech and update checks.">
+  <title>Tadabbur Privacy Policy</title>
+  <style>
+    :root{color-scheme:light;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;color:#252238;background:#f7f6fb}
+    *{box-sizing:border-box}body{margin:0;padding:32px 18px}main{max-width:760px;margin:auto;padding:36px;background:white;border:1px solid #e4e0ed;border-radius:18px}
+    h1{font-size:2rem;line-height:1.2;margin:0 0 12px}h2{font-size:1.18rem;margin:30px 0 10px}p,li{line-height:1.7}p{margin:10px 0}a{color:#49339b;overflow-wrap:anywhere}a:focus-visible{outline:3px solid #967ade;outline-offset:4px}.date{color:#625a73}footer{border-top:1px solid #e4e0ed;margin-top:30px;padding-top:16px;font-size:.92rem}
+    @media(max-width:480px){body{padding:12px}main{padding:24px 20px}h1{font-size:1.75rem}}
+  </style>
+</head>
+<body>
+<main>
+  <h1>Tadabbur Privacy Policy</h1>
+  <p class="date">Last updated: 4 December 2026</p>
+  <p>This policy describes Tadabbur, the Quran and hadith reading app maintained through the GitHub account <a href="https://github.com/emransm877">emransm877</a> and the <a href="https://github.com/emransm877/tadabbur-android">Tadabbur project repository</a>. It covers the app’s own behavior; external websites and device services have their own privacy practices.</p>
+
+  <h2>Reading and settings on your device</h2>
+  <p>No Tadabbur account is required. Reading position, reading and design preferences, selected city or coordinates, and reminder choices are saved in app storage on your device. Quran text, translations, hadith, tafsir, duas and pronunciation guides load from public online JSON APIs and image endpoints. Reading corpora are not packaged in this candidate. Fetched reading content, pronunciation images and Dua recordings you request are saved on your device in a bounded cache so previously opened material can load quickly, including when the provider is temporarily unavailable. The cache is filled on demand; the app does not package or automatically download a complete reading library. Older items may be evicted. New uncached content needs a connection. Mutable sources are checked for updates after the cache freshness period when read from storage; cached content can remain visible while that check runs. Browser, operating-system and provider HTTP caching may also apply. The app does not include advertising or analytics SDKs in the reviewed source.</p>
+
+  <h2>Optional location and notifications</h2>
+  <p>You can choose a city manually. If you use device location, Android asks for permission. The app uses the resulting coordinates locally for prayer-time and Qibla calculations; the app does not intentionally send those coordinates to its content or update providers. You can revoke location permission in Android settings.</p>
+  <p>Prayer alerts and daily reminders use Android notification permission and local scheduling. Reminder preferences do not grant permission. Scheduling verse and hadith reminders requires online retrieval of source content; already scheduled notification bodies remain stored by Android until delivery or cancellation. Android alarm access, battery management and device settings affect delivery. Notification previews may reveal religious content or your selected city on the lock screen; you control notification visibility in Android settings.</p>
+
+  <h2>Online content and connection information</h2>
+  <p>Features you open request Quran text and translations, hadith, tafsir, pronunciation, duas, explanations or recorded recitation. Current providers include HisnMuslim (Dua recordings), EveryAyah, HadeethEnc, jsDelivr-hosted Quran/tafsir/hadith datasets, GitHub-hosted original-edition snapshots, AlQuran Cloud and the quran.sayed.app Bengali pronunciation image service. Requests identify the content requested and expose ordinary connection details, such as IP address and request time, to the relevant provider. A content request can indicate which religious passage or edition you chose. No Tadabbur reading-history database is uploaded with those requests.</p>
+  <p>Relevant services: <a href="https://everyayah.com/">EveryAyah</a>, <a href="https://hadeethenc.com/">HadeethEnc</a>, <a href="https://www.jsdelivr.com/terms/privacy-policy">jsDelivr privacy policy</a> and <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub privacy statement</a>. Their retention and processing practices apply to their own services; Tadabbur does not set their log-retention periods.</p>
+
+  <h2>Arabic read-aloud</h2>
+  <p>Read-aloud passes the original Arabic passage to your selected device speech provider. Depending on the voice and provider, processing may happen locally or through that provider’s network service. Its privacy settings and terms apply. Tadabbur does not request microphone permission for this feature. Recorded Quran recitation is a separate audio-streaming feature. Dua audio plays publisher recordings from HisnMuslim and stores requested recordings in the same bounded device cache; it does not synthesize the recording.</p>
+
+  <h2>Update checks and external links</h2>
+  <p>Android and desktop launch checks, and manual checks, contact GitHub’s public release API for the official Tadabbur repository. GitHub receives ordinary connection metadata. The app does not attach your reading history, location, reminder choices, account credentials or an access token to this request. Installed-version comparison happens locally.</p>
+  <p>The Android app also checks for releases in periodic connected background work and can show update notifications with your permission. If the GitHub release API is unavailable, it checks the project’s release feed on raw.githubusercontent.com. Update requests do not include reading history or location.</p>
+  <p>If you choose Enable update alerts, Firebase Cloud Messaging registers this installation and subscribes it to Tadabbur update topics, including a version topic that avoids announcing the installed version again. Google receives installation and messaging identifiers, app version and ordinary connection information for push delivery. These messages carry app release information, not reading history, prayer location or religious reading content. Turn off push alerts in About to unsubscribe and delete the app’s messaging token. Android notification settings also control visible alerts. No Firebase Analytics SDK is included. See <a href="https://firebase.google.com/support/privacy">Firebase privacy information</a>.</p>
+  <p>When you tap Download update, Android downloads the official APK into app storage. Tadabbur checks its package, version and signing identity before offering installation. Android asks you to approve installation; downloading and installation are never started silently. You can also download through your browser or share the official release link. External support, source and release links are governed by the destination service’s privacy practices.</p>
+
+  <h2>Retention, deletion and security</h2>
+  <p>Local choices and saved reading content are removed when you clear the app’s storage or uninstall it; cached items may also be evicted automatically. Operating-system backup may retain or restore settings according to your device and backup-provider settings. Manage those backups through the operating system or backup provider. Tadabbur does not operate an app-account service or a developer-hosted reading-history database.</p>
+  <p>The app uses HTTPS for configured online requests and disables cleartext/mixed-content traffic in its Android configuration. Device speech processing and external websites have their own safeguards. No security measure guarantees absolute protection.</p>
+  <p>If you submit a GitHub issue, GitHub hosts that issue and applies its own retention and deletion controls. Do not put personal or sensitive information into a public issue. The project maintainer cannot directly delete independent providers’ connection logs or operating-system backups.</p>
+
+  <h2>Privacy inquiries</h2>
+  <p>For support or privacy requests, email <a href="mailto:emransm877@gmail.com">emransm877@gmail.com</a>. Include only the information needed to explain your request. Do not send passwords or identity documents.</p>
+  <p>For general feedback, you may also use the <a href="https://github.com/emransm877/tadabbur-android/issues/new">Tadabbur issue tracker</a>. This is a public channel and normally requires a GitHub account. State the topic without including private information, location, reading history or identity documents. Use the email contact above for inquiries that should not be public.</p>
+
+  <h2>Policy changes</h2>
+  <p>This policy will be updated when the app’s data practices change. Check the date above and the project’s release notes for the version you use.</p>
+  <footer>Tadabbur · Project maintainer on GitHub: emransm877</footer>
+</main>
+</body>
+</html>

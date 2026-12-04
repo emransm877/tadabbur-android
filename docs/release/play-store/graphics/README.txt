@@ -1,0 +1,1 @@
+Store assets: icon 512x512; feature graphic 1024x500; phone screenshots 1080x1920. Screenshots show the actual Play web interface with explicit pinned publisher-data fixtures and a mocked current Play update status. They are not Android device captures. No synthetic religious text is inserted.
